@@ -1,0 +1,12 @@
+2025/12/24-10:03:49.245 17be Reusing MANIFEST /home/vedu/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.dropbox.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/24-10:03:49.246 17be Recovering log #10
+2025/12/24-10:03:49.257 17be Reusing old log /home/vedu/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.dropbox.com_0.indexeddb.leveldb/000010.log 
+2025/12/24-10:03:51.119 17cb Level-0 table #15: started
+2025/12/24-10:03:51.139 17cb Level-0 table #15: 986223 bytes OK
+2025/12/24-10:03:51.175 17cb Delete type=0 #10
+2025/12/24-10:03:54.468 17be Compacting 1@1 + 1@2 files
+2025/12/24-10:03:54.479 17be Generated table #16@1: 175 keys, 20515 bytes
+2025/12/24-10:03:54.479 17be Compacted 1@1 + 1@2 files => 20515 bytes
+2025/12/24-10:03:54.493 17be compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/12/24-10:03:54.493 17be Delete type=2 #12
+2025/12/24-10:03:54.493 17be Delete type=2 #15

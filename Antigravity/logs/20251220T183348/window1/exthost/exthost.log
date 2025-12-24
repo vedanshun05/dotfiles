@@ -1,0 +1,48 @@
+2025-12-20 18:33:50.520 [info] Extension host with pid 6764 started
+2025-12-20 18:33:50.520 [info] Skipping acquiring lock for /home/vedu/.config/Antigravity/User/workspaceStorage/b6ed52149e3fbd98de79ea5388efaf7c.
+2025-12-20 18:33:50.535 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: google.antigravity
+2025-12-20 18:33:50.569 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*', root cause: google.antigravity
+2025-12-20 18:33:50.604 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-12-20 18:33:50.646 [info] ExtensionService#_doActivateExtension google.antigravity, startup: true, activationEvent: '*'
+2025-12-20 18:33:53.917 [info] ExtensionService#_doActivateExtension google.antigravity-browser-launcher, startup: false, activationEvent: 'onStartupFinished'
+2025-12-20 18:33:53.953 [info] Extension host terminating: renderer closed the MessagePort
+2025-12-20 18:33:53.959 [info] Extension host with pid 6764 exiting with code 0
+2025-12-20 18:33:54.748 [info] Extension host with pid 7140 started
+2025-12-20 18:33:54.749 [info] Skipping acquiring lock for /home/vedu/.config/Antigravity/User/workspaceStorage/b6ed52149e3fbd98de79ea5388efaf7c.
+2025-12-20 18:33:54.796 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: google.antigravity
+2025-12-20 18:33:54.849 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*', root cause: google.antigravity
+2025-12-20 18:33:54.887 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-12-20 18:33:54.936 [info] ExtensionService#_doActivateExtension google.antigravity, startup: true, activationEvent: '*'
+2025-12-20 18:33:55.444 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-12-20 18:33:55.530 [info] Extension host terminating: renderer closed the MessagePort
+2025-12-20 18:33:55.539 [error] ProxyResolver#addCertificatesV1 Canceled: Canceled
+	at new VJ (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:117663)
+	at LR.U (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:122274)
+	at r.<computed>.s.charCodeAt.r.<computed> (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:119768)
+	at Ay.loadCertificates (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:74722)
+	at Object.loadAdditionalCertificates (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:203:23221)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:723:53
+	at Generator.next (<anonymous>)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:35:71
+	at new Promise (<anonymous>)
+	at __awaiter (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:31:12)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:722:43
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:724:16
+	at Generator.next (<anonymous>)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:35:71
+	at new Promise (<anonymous>)
+	at __awaiter (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:31:12)
+	at getOrLoadAdditionalCertificates (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:720:12)
+	at addCertificatesToOptionsV1 (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:699:9)
+	at resolveProxyWithRequest (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:114:9)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:346:77
+	at new Promise (<anonymous>)
+	at PacProxyAgent.resolveP [as resolver] (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:346:54)
+	at PacProxyAgent.<anonymous> (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/agent.js:74:37)
+	at Generator.next (<anonymous>)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/agent.js:8:71
+	at new Promise (<anonymous>)
+	at __awaiter (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/agent.js:4:12)
+	at PacProxyAgent.connect (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/agent.js:56:16)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/agent-base/dist/index.js:132:30
+2025-12-20 18:33:55.539 [info] Extension host with pid 7140 exiting with code 0

@@ -1,0 +1,279 @@
+{
+  "version": 3,
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "request_35c98b70-b5c0-451c-9677-34033585f38d",
+      "message": {
+        "text": "create a script for shaders to choose and toggle hyprshade",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 58
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 59
+            },
+            "text": "create a script for shaders to choose and toggle hyprshade",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "value": "Here's a script to choose and toggle hyprshade shaders:\n\n````bash\n#!/bin/bash\n\n# Directory containing shaders\nSHADER_DIR=\"$HOME/.config/hypr/shaders\"\nCURRENT_SHADER_FILE=\"/tmp/current_hyprshade\"\n\n# Get list of available shaders\nget_shaders() {\n    if [ -d \"$SHADER_DIR\" ]; then\n        find \"$SHADER_DIR\" -type f \\( -name \"*.glsl\" -o -name \"*.frag\" \\) -printf \"%f\\n\" | sort\n    else\n        echo \"blue-light-filter\"\n        echo \"vibrance\"\n        echo \"grayscale\"\n    fi\n}\n\n# Toggle shader on/off\ntoggle_shader() {\n    if hyprshade current &>/dev/null; then\n        hyprshade off\n        echo \"Shader: OFF\"\n        rm -f \"$CURRENT_SHADER_FILE\"\n    else\n        if [ -f \"$CURRENT_SHADER_FILE\" ]; then\n            SHADER=$(cat \"$CURRENT_SHADER_FILE\")\n        else\n            SHADER=\"blue-light-filter\"\n        fi\n        hyprshade on \"$SHADER\"\n        echo \"Shader: $SHADER\"\n    fi\n}\n\n# Select and apply shader\nselect_shader() {\n    SHADERS=$(get_shaders)\n    SELECTED=$(echo \"$SHADERS\" | wofi --dmenu --prompt \"Select Shader\" || echo \"$SHADERS\" | rofi -dmenu -p \"Select Shader\")\n    \n    if [ -n \"$SELECTED\" ]; then\n        # Remove extension if present\n        SHADER_NAME=\"${SELECTED%.glsl}\"\n        SHADER_NAME=\"${SHADER_NAME%.frag}\"\n        \n        hyprshade on \"$SHADER_NAME\"\n        echo \"$SHADER_NAME\" > \"$CURRENT_SHADER_FILE\"\n        echo \"Applied: $SHADER_NAME\"\n    fi\n}\n\n# Main logic\ncase \"$1\" in\n    toggle)\n        toggle_shader\n        ;;\n    select)\n        select_shader\n        ;;\n    off)\n        hyprshade off\n        rm -f \"$CURRENT_SHADER_FILE\"\n        ;;\n    *)\n        echo \"Usage: $0 {toggle|select|off}\"\n        echo \"  toggle - Toggle current shader on/off\"\n        echo \"  select - Open menu to select shader\"\n        echo \"  off    - Turn off shader\"\n        exit 1\n        ;;\nesac\n````\n\nMake the script executable:\n\n```bash\nchmod +x ~/.config/hypr/toggle_shader.sh\n```\n\nAdd keybindings to your ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/hypr/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/hypr/hyprland.conf",
+            "external": "file:///home/vedu/.config/hypr/hyprland.conf",
+            "path": "/home/vedu/.config/hypr/hyprland.conf",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": ":\n\n````conf\n// ...existing code...\n# Shader controls\nbind = $mainMod SHIFT, S, exec, ~/.config/hypr/toggle_shader.sh select\nbind = $mainMod, S, exec, ~/.config/hypr/toggle_shader.sh toggle\n// ...existing code...\n````\n\n**Usage:**\n- `Super + Shift + S`: Open menu to select shader\n- `Super + S`: Toggle current shader on/off\n- `./toggle_shader.sh off`: Turn off shader\n\nThe script uses wofi or rofi for the selection menu. Install hyprshade if not already installed:\n\n```bash\nyay -S hyprshade\n```",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/hypr/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.0",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1765835477568,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_786e653f-8ec3-40cf-8103-7f9b04c1b12b",
+      "result": {
+        "timings": {
+          "firstProgress": 1980,
+          "totalElapsed": 12061
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "#!/bin/bash\n\n# Directory containing shaders\nSHADER_DIR=\"$HOME/.config/hypr/shaders\"\nCURRENT_SHADER_FILE=\"/tmp/current_hyprshade\"\n\n# Get list of available shaders\nget_shaders() {\n    if [ -d \"$SHADER_DIR\" ]; then\n        find \"$SHADER_DIR\" -type f \\( -name \"*.glsl\" -o -name \"*.frag\" \\) -printf \"%f\\n\" | sort\n    else\n        echo \"blue-light-filter\"\n        echo \"vibrance\"\n        echo \"grayscale\"\n    fi\n}\n\n# Toggle shader on/off\ntoggle_shader() {\n    if hyprshade current &>/dev/null; then\n        hyprshade off\n        echo \"Shader: OFF\"\n        rm -f \"$CURRENT_SHADER_FILE\"\n    else\n        if [ -f \"$CURRENT_SHADER_FILE\" ]; then\n            SHADER=$(cat \"$CURRENT_SHADER_FILE\")\n        else\n            SHADER=\"blue-light-filter\"\n        fi\n        hyprshade on \"$SHADER\"\n        echo \"Shader: $SHADER\"\n    fi\n}\n\n# Select and apply shader\nselect_shader() {\n    SHADERS=$(get_shaders)\n    SELECTED=$(echo \"$SHADERS\" | wofi --dmenu --prompt \"Select Shader\" || echo \"$SHADERS\" | rofi -dmenu -p \"Select Shader\")\n    \n    if [ -n \"$SELECTED\" ]; then\n        # Remove extension if present\n        SHADER_NAME=\"${SELECTED%.glsl}\"\n        SHADER_NAME=\"${SHADER_NAME%.frag}\"\n        \n        hyprshade on \"$SHADER_NAME\"\n        echo \"$SHADER_NAME\" > \"$CURRENT_SHADER_FILE\"\n        echo \"Applied: $SHADER_NAME\"\n    fi\n}\n\n# Main logic\ncase \"$1\" in\n    toggle)\n        toggle_shader\n        ;;\n    select)\n        select_shader\n        ;;\n    off)\n        hyprshade off\n        rm -f \"$CURRENT_SHADER_FILE\"\n        ;;\n    *)\n        echo \"Usage: $0 {toggle|select|off}\"\n        echo \"  toggle - Toggle current shader on/off\"\n        echo \"  select - Open menu to select shader\"\n        echo \"  off    - Turn off shader\"\n        exit 1\n        ;;\nesac\n",
+              "language": "bash",
+              "markdownBeforeBlock": "Here's a script to choose and toggle hyprshade shaders:\n\n"
+            },
+            {
+              "code": "chmod +x ~/.config/hypr/toggle_shader.sh\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\nMake the script executable:\n\n"
+            },
+            {
+              "code": "// ...existing code...\n# Shader controls\nbind = $mainMod SHIFT, S, exec, ~/.config/hypr/toggle_shader.sh select\nbind = $mainMod, S, exec, ~/.config/hypr/toggle_shader.sh toggle\n// ...existing code...\n",
+              "language": "conf",
+              "markdownBeforeBlock": "\nAdd keybindings to your :\n\n"
+            },
+            {
+              "code": "yay -S hyprshade\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\n**Usage:**\n- `Super + Shift + S`: Open menu to select shader\n- `Super + S`: Toggle current shader on/off\n- `./toggle_shader.sh off`: Turn off shader\n\nThe script uses wofi or rofi for the selection menu. Install hyprshade if not already installed:\n\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "Here's a script to choose and toggle hyprshade shaders:\n\n````bash\n// filepath: ~/.config/hypr/toggle_shader.sh\n#!/bin/bash\n\n# Directory containing shaders\nSHADER_DIR=\"$HOME/.config/hypr/shaders\"\nCURRENT_SHADER_FILE=\"/tmp/current_hyprshade\"\n\n# Get list of available shaders\nget_shaders() {\n    if [ -d \"$SHADER_DIR\" ]; then\n        find \"$SHADER_DIR\" -type f \\( -name \"*.glsl\" -o -name \"*.frag\" \\) -printf \"%f\\n\" | sort\n    else\n        echo \"blue-light-filter\"\n        echo \"vibrance\"\n        echo \"grayscale\"\n    fi\n}\n\n# Toggle shader on/off\ntoggle_shader() {\n    if hyprshade current &>/dev/null; then\n        hyprshade off\n        echo \"Shader: OFF\"\n        rm -f \"$CURRENT_SHADER_FILE\"\n    else\n        if [ -f \"$CURRENT_SHADER_FILE\" ]; then\n            SHADER=$(cat \"$CURRENT_SHADER_FILE\")\n        else\n            SHADER=\"blue-light-filter\"\n        fi\n        hyprshade on \"$SHADER\"\n        echo \"Shader: $SHADER\"\n    fi\n}\n\n# Select and apply shader\nselect_shader() {\n    SHADERS=$(get_shaders)\n    SELECTED=$(echo \"$SHADERS\" | wofi --dmenu --prompt \"Select Shader\" || echo \"$SHADERS\" | rofi -dmenu -p \"Select Shader\")\n    \n    if [ -n \"$SELECTED\" ]; then\n        # Remove extension if present\n        SHADER_NAME=\"${SELECTED%.glsl}\"\n        SHADER_NAME=\"${SHADER_NAME%.frag}\"\n        \n        hyprshade on \"$SHADER_NAME\"\n        echo \"$SHADER_NAME\" > \"$CURRENT_SHADER_FILE\"\n        echo \"Applied: $SHADER_NAME\"\n    fi\n}\n\n# Main logic\ncase \"$1\" in\n    toggle)\n        toggle_shader\n        ;;\n    select)\n        select_shader\n        ;;\n    off)\n        hyprshade off\n        rm -f \"$CURRENT_SHADER_FILE\"\n        ;;\n    *)\n        echo \"Usage: $0 {toggle|select|off}\"\n        echo \"  toggle - Toggle current shader on/off\"\n        echo \"  select - Open menu to select shader\"\n        echo \"  off    - Turn off shader\"\n        exit 1\n        ;;\nesac\n````\n\nMake the script executable:\n\n```bash\nchmod +x ~/.config/hypr/toggle_shader.sh\n```\n\nAdd keybindings to your `hyprland.conf`:\n\n````conf\n// filepath: ~/.config/hypr/hyprland.conf\n// ...existing code...\n# Shader controls\nbind = $mainMod SHIFT, S, exec, ~/.config/hypr/toggle_shader.sh select\nbind = $mainMod, S, exec, ~/.config/hypr/toggle_shader.sh toggle\n// ...existing code...\n````\n\n**Usage:**\n- `Super + Shift + S`: Open menu to select shader\n- `Super + S`: Toggle current shader on/off\n- `./toggle_shader.sh off`: Turn off shader\n\nThe script uses wofi or rofi for the selection menu. Install hyprshade if not already installed:\n\n```bash\nyay -S hyprshade\n```",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "a96ee7cf-8d46-426e-999d-fa1f3efc6b63"
+            }
+          ],
+          "modelMessageId": "50ac81f4-042b-492d-b177-d93e799560cf",
+          "responseId": "e0dae23d-aa1a-46b3-bd60-efd53a6ee5bd",
+          "sessionId": "888c5d4c-39c9-4c9a-9373-9ea0b1f1a609",
+          "agentId": "github.copilot.default"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-dad1d9ef-6e74-4969-bd08-39db16bcf12b"
+        }
+      ],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1765835490874
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    }
+  ],
+  "sessionId": "fc19cd01-db85-44f9-96c7-e0758906bee7",
+  "creationDate": 1765835365437,
+  "lastMessageDate": 1765835477569,
+  "customTitle": "Hyprshade shader toggle script creation",
+  "hasPendingEdits": false,
+  "contrib": {
+    "chatDynamicVariableModel": []
+  },
+  "attachments": [],
+  "mode": {
+    "id": "agent",
+    "kind": "agent"
+  },
+  "selectedModel": {
+    "identifier": "copilot/claude-sonnet-4.5",
+    "metadata": {
+      "extension": {
+        "value": "GitHub.copilot-chat",
+        "_lower": "github.copilot-chat"
+      },
+      "id": "claude-sonnet-4.5",
+      "vendor": "copilot",
+      "name": "Claude Sonnet 4.5",
+      "family": "claude-sonnet-4.5",
+      "detail": "1x",
+      "tooltip": "Claude Sonnet 4.5 (claude-sonnet-4.5) is counted at a 1x rate.",
+      "version": "claude-sonnet-4.5",
+      "maxInputTokens": 127805,
+      "maxOutputTokens": 16000,
+      "auth": {
+        "providerLabel": "GitHub Copilot Chat",
+        "accountLabel": "vedanshun05"
+      },
+      "isDefault": false,
+      "isUserSelectable": true,
+      "modelPickerCategory": {
+        "label": "Premium Models",
+        "order": 1
+      },
+      "capabilities": {
+        "vision": true,
+        "toolCalling": true,
+        "agentMode": true
+      }
+    }
+  },
+  "inputText": "",
+  "selections": [
+    {
+      "startLineNumber": 1,
+      "startColumn": 1,
+      "endLineNumber": 1,
+      "endColumn": 1,
+      "selectionStartLineNumber": 1,
+      "selectionStartColumn": 1,
+      "positionLineNumber": 1,
+      "positionColumn": 1
+    }
+  ]
+}

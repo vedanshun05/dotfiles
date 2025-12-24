@@ -1,0 +1,343 @@
+{
+	"epic_fa4240e57a3c46b39f169041b7811293": {
+		"id": "55748979141061514",
+		"game_id": "53610910400467738",
+		"platform_id": "epic",
+		"external_id": "fa4240e57a3c46b39f169041b7811293",
+		"dlcs_ids": [],
+		"dlcs": [],
+		"parent_id": null,
+		"supported_operating_systems": [
+			{
+				"slug": "windows",
+				"name": "Windows"
+			}
+		],
+		"available_languages": [
+			{
+				"code": "en-US"
+			}
+		],
+		"first_release_date": null,
+		"game": {
+			"id": "53610910400467738",
+			"parent_id": null,
+			"dlcs_ids": [
+				"57102169883513735",
+				"57102182365956743",
+				"57102340702246159",
+				"57655285751574400"
+			],
+			"first_release_date": "2023-02-10T00:00:00+0000",
+			"releases": [
+				{
+					"id": "55358251435433125",
+					"platform_id": "steam",
+					"external_id": "990080",
+					"release_per_platform_id": "steam_990080",
+					"availability": 0
+				},
+				{
+					"id": "55748979141061514",
+					"platform_id": "epic",
+					"external_id": "fa4240e57a3c46b39f169041b7811293",
+					"release_per_platform_id": "epic_fa4240e57a3c46b39f169041b7811293",
+					"availability": 0
+				},
+				{
+					"id": "56110906544110210",
+					"platform_id": "psn",
+					"external_id": "CUSA12771_00",
+					"release_per_platform_id": "psn_CUSA12771_00",
+					"availability": 0
+				},
+				{
+					"id": "56224895273256188",
+					"platform_id": "humble",
+					"external_id": "hogwartslegacy_row_steam",
+					"release_per_platform_id": "humble_hogwartslegacy_row_steam",
+					"availability": 0
+				},
+				{
+					"id": "56224895300340400",
+					"platform_id": "humble",
+					"external_id": "hogwartslegacy_preorderbonus_steam",
+					"release_per_platform_id": "humble_hogwartslegacy_preorderbonus_steam",
+					"availability": 0
+				},
+				{
+					"id": "56301992037383313",
+					"platform_id": "humble",
+					"external_id": "hogwartslegacy_apac_steam",
+					"release_per_platform_id": "humble_hogwartslegacy_apac_steam",
+					"availability": 0
+				},
+				{
+					"id": "57399429882492360",
+					"platform_id": "test",
+					"external_id": "Hogwarts Legacy",
+					"release_per_platform_id": "test_Hogwarts Legacy",
+					"availability": 0
+				},
+				{
+					"id": "57399466840265526",
+					"platform_id": "atari",
+					"external_id": "Hogwarts Legacy",
+					"release_per_platform_id": "atari_Hogwarts Legacy",
+					"availability": 0
+				},
+				{
+					"id": "59027612823693574",
+					"platform_id": "xboxone",
+					"external_id": "1693340366",
+					"release_per_platform_id": "xboxone_1693340366",
+					"availability": 0
+				},
+				{
+					"id": "53610910400467738",
+					"platform_id": "generic",
+					"external_id": "53610910400467738",
+					"release_per_platform_id": "generic_53610910400467738",
+					"availability": 1
+				}
+			],
+			"title": {
+				"*": "Hogwarts Legacy",
+				"en-US": "Hogwarts Legacy"
+			},
+			"sorting_title": {
+				"*": "Hogwarts Legacy",
+				"en-US": "Hogwarts Legacy"
+			},
+			"type": "game",
+			"developers_ids": [
+				"51141231126100034"
+			],
+			"developers": [
+				{
+					"id": "51141231126100034",
+					"name": "Avalanche Software",
+					"slug": "avalanche-software"
+				}
+			],
+			"publishers_ids": [
+				"51152954305508009"
+			],
+			"publishers": [
+				{
+					"id": "51152954305508009",
+					"name": "Portkey Games",
+					"slug": "portkey-games"
+				}
+			],
+			"genres_ids": [
+				"51071842242881003",
+				"51071842251704278"
+			],
+			"genres": [
+				{
+					"id": "51071842242881003",
+					"name": {
+						"*": "Role-playing (RPG)",
+						"en-US": "Role-playing (RPG)"
+					},
+					"slug": "role-playing-rpg"
+				},
+				{
+					"id": "51071842251704278",
+					"name": {
+						"*": "Adventure",
+						"en-US": "Adventure"
+					},
+					"slug": "adventure"
+				}
+			],
+			"themes_ids": [
+				"51071842227872529",
+				"51071842231533391",
+				"51071842246739768"
+			],
+			"themes": [
+				{
+					"id": "51071842227872529",
+					"name": {
+						"*": "Open world",
+						"en-US": "Open world"
+					},
+					"slug": "open-world"
+				},
+				{
+					"id": "51071842231533391",
+					"name": {
+						"*": "Action",
+						"en-US": "Action"
+					},
+					"slug": "action"
+				},
+				{
+					"id": "51071842246739768",
+					"name": {
+						"*": "Fantasy",
+						"en-US": "Fantasy"
+					},
+					"slug": "fantasy"
+				}
+			],
+			"screenshots": [
+				{
+					"url_format": "https://images.gog.com/e750cae5a147b39ca964db75adaa7cebbd9e3161a25f38b73e285a48e4472226{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/fd1dac97288a15387d83ef17da3df7d1fc0d933f5a09616186ad3075e985932b{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/feef732a602d422bb550f118b9370817b129ee8a6759b0900bb78b69fea60042{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/f140711797cffa0e9335ca08504a178245d63ad55254c3f5d4ede4cadce4c002{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/290a741a584309bea79e703c5fdc0f57c5a3174ab7b377bfbf603592eeb79d67{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/b3e58a1509811a1c48eb81eb40b63e437226f31504a88595f7f46e5b3a448e70{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/99bfc1b2d34d4e9b3dee626905435aad21d346803b239b16df3ca5bc54410c29{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/2954512d012c1a781cfc8e04fc65e9d48c675568cc70535968b633693c5ae18b{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/c942484f4a5ed77ed90f8687e565893704f7248431cf6c94edc8e6819a15261e{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/47005be103b38a8fdf94668611a5cadd782814bb0951e35bb4d895273baadcc4{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/9ea8d870d067ce78c81fc7097fd1aebadec7e0e8750f5b1f5bd932b987a5d00b{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/e04042b33962044de1bbf7261f630a51e43a137ea6d9bc86cfd2215ba714a6c4{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/48f631e35e86a2b3c5ecc11063c95547070dbeb37069edbff8e7b3e5673faefb{formatter}.{ext}?namespace=gamesdb"
+				},
+				{
+					"url_format": "https://images.gog.com/7fc40969ead8999174f7fe5888eab2398479f6e68e59c1532f55fdd909bb1087{formatter}.{ext}?namespace=gamesdb"
+				}
+			],
+			"videos": [
+				{
+					"provider": "youtube",
+					"video_id": "BsC-Rl9GYy0",
+					"thumbnail_id": "BsC-Rl9GYy0",
+					"name": "Announcement Trailer"
+				},
+				{
+					"provider": "youtube",
+					"video_id": "2AZmuZNu5LA",
+					"thumbnail_id": "2AZmuZNu5LA",
+					"name": "Gameplay Trailer"
+				},
+				{
+					"provider": "youtube",
+					"video_id": "64gYTiV-LAk",
+					"thumbnail_id": "64gYTiV-LAk",
+					"name": "Trailer"
+				},
+				{
+					"provider": "youtube",
+					"video_id": "TFp1vsPz2H4",
+					"thumbnail_id": "TFp1vsPz2H4",
+					"name": "Trailer"
+				},
+				{
+					"provider": "youtube",
+					"video_id": "WS4qPq20aVo",
+					"thumbnail_id": "WS4qPq20aVo",
+					"name": "Dev Diary"
+				},
+				{
+					"provider": "youtube",
+					"video_id": "lutoaYeUVhw",
+					"thumbnail_id": "lutoaYeUVhw",
+					"name": "Trailer"
+				}
+			],
+			"artworks": [
+				{
+					"url_format": "https://images.gog.com/f7779e4bb039c3d43515c1b65d088a5d74281f19edf560b3bf19082559a0a5a9{formatter}.{ext}?namespace=gamesdb"
+				}
+			],
+			"summary": {
+				"*": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books. Now you can take control of the action and be at the center of your own adventure in the wizarding world. Embark on a journey through familiar and new locations as you explore and discover fantastic beasts, customize your character and craft potions, master spell casting, upgrade talents, and become the wizard you want to be. Discover the feeling of living at Hogwarts as you make allies, battle Dark wizards, and ultimately decide the fate of the wizarding world. Your legacy is what you make of it.",
+				"en-US": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books. Now you can take control of the action and be at the center of your own adventure in the wizarding world. Embark on a journey through familiar and new locations as you explore and discover fantastic beasts, customize your character and craft potions, master spell casting, upgrade talents, and become the wizard you want to be. Discover the feeling of living at Hogwarts as you make allies, battle Dark wizards, and ultimately decide the fate of the wizarding world. Your legacy is what you make of it."
+			},
+			"visible_in_library": true,
+			"aggregated_rating": 84.8889,
+			"game_modes": [
+				{
+					"id": "53051895165351137",
+					"name": "Single player",
+					"slug": "single-player"
+				}
+			],
+			"horizontal_artwork": {
+				"url_format": "https://images.gog.com/e1feceae1248466f9d820e0d46b9aaa3e5811c7984afe6ec2c618782cfb88697{formatter}.{ext}?namespace=gamesdb"
+			},
+			"background": {
+				"url_format": "https://images.gog.com/e1feceae1248466f9d820e0d46b9aaa3e5811c7984afe6ec2c618782cfb88697{formatter}.{ext}?namespace=gamesdb"
+			},
+			"vertical_cover": {
+				"url_format": "https://images.gog.com/e47dffc82dba6f14316211d5c089beaef877e344191a2b11bb4e2a74549c5c16{formatter}.{ext}?namespace=gamesdb"
+			},
+			"cover": {
+				"url_format": "https://images.gog.com/e47dffc82dba6f14316211d5c089beaef877e344191a2b11bb4e2a74549c5c16{formatter}.{ext}?namespace=gamesdb"
+			},
+			"logo": {
+				"url_format": "https://images.gog.com/3e57de9b6f8ceefa32af20d16ec75ee0211c4a996ff8c61cbb5e2f9fd97baecd{formatter}.{ext}?namespace=gamesdb"
+			},
+			"icon": {
+				"url_format": "https://images.gog.com/63129f1174b74b4d0d973d6080a849f344e0f2f5def6fc17b50432a16f5cae9f{formatter}.{ext}?namespace=gamesdb"
+			},
+			"square_icon": {
+				"url_format": "https://images.gog.com/f7779e4bb039c3d43515c1b65d088a5d74281f19edf560b3bf19082559a0a5a9{formatter}.{ext}?namespace=gamesdb"
+			},
+			"global_popularity_all_time": 0,
+			"global_popularity_current": 0,
+			"slug": "hogwarts-legacy"
+		},
+		"title": {
+			"*": "Hogwarts Legacy",
+			"en-US": "Hogwarts Legacy"
+		},
+		"sorting_title": {
+			"*": "Hogwarts Legacy",
+			"en-US": "Hogwarts Legacy"
+		},
+		"type": "game",
+		"summary": {
+			"*": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books. Now you can take control of the action and be at the center of your own adventure in the wizarding world. Embark on a journey through familiar and new locations as you explore and discover fantastic beasts, customize your character and craft potions, master spell casting, upgrade talents, and become the wizard you want to be. Discover the feeling of living at Hogwarts as you make allies, battle Dark wizards, and ultimately decide the fate of the wizarding world. Your legacy is what you make of it.",
+			"en-US": "Hogwarts Legacy is an immersive, open-world action RPG set in the world first introduced in the Harry Potter books. Now you can take control of the action and be at the center of your own adventure in the wizarding world. Embark on a journey through familiar and new locations as you explore and discover fantastic beasts, customize your character and craft potions, master spell casting, upgrade talents, and become the wizard you want to be. Discover the feeling of living at Hogwarts as you make allies, battle Dark wizards, and ultimately decide the fate of the wizarding world. Your legacy is what you make of it."
+		},
+		"videos": [],
+		"game_modes": [
+			{
+				"id": "53051895165351137",
+				"name": "Single player",
+				"slug": "single-player"
+			}
+		],
+		"icon": {
+			"url_format": "https://images.gog.com/63129f1174b74b4d0d973d6080a849f344e0f2f5def6fc17b50432a16f5cae9f{formatter}.{ext}?namespace=gamesdb"
+		},
+		"logo": {
+			"url_format": "https://images.gog.com/3e57de9b6f8ceefa32af20d16ec75ee0211c4a996ff8c61cbb5e2f9fd97baecd{formatter}.{ext}?namespace=gamesdb"
+		},
+		"etag": "W/\"fc4429ac833748f0bfde3bcfc74b3616\""
+	},
+	"__timestamp": {
+		"epic_fa4240e57a3c46b39f169041b7811293": "Tue Dec 16 2025 17:29:01 GMT+0530 (India Standard Time)"
+	}
+}

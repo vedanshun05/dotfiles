@@ -1,0 +1,73 @@
+2025-12-18 13:21:27.514 [info] [main] Log level: Info
+2025-12-18 13:21:27.514 [info] [main] Validating found git in: "git"
+2025-12-18 13:21:27.514 [info] [main] Using git "2.52.0" from "git"
+2025-12-18 13:21:27.514 [info] [Model][doInitialScan] Initial repository scan started
+2025-12-18 13:21:27.514 [info] > git rev-parse --show-toplevel [221ms]
+2025-12-18 13:21:27.514 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [6ms]
+2025-12-18 13:21:27.514 [info] [Model][openRepository] Opened repository (path): /home/vedu/Work/Term 6/Intro To Spring Boot/SpringBoot-RideShare
+2025-12-18 13:21:27.514 [info] [Model][openRepository] Opened repository (real path): /home/vedu/Work/Term 6/Intro To Spring Boot/SpringBoot-RideShare
+2025-12-18 13:21:27.514 [info] [Model][openRepository] Opened repository (kind): repository
+2025-12-18 13:21:27.529 [info] > git config --get commit.template [11ms]
+2025-12-18 13:21:27.531 [info] > git rev-parse --show-toplevel [5ms]
+2025-12-18 13:21:27.540 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/appmod/java-upgrade-20251208173506 refs/remotes/appmod/java-upgrade-20251208173506 [4ms]
+2025-12-18 13:21:27.541 [info] > git rev-parse --show-toplevel [2ms]
+2025-12-18 13:21:27.556 [info] > git status -z -uall [9ms]
+2025-12-18 13:21:27.556 [info] > git rev-parse --show-toplevel [12ms]
+2025-12-18 13:21:27.560 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2025-12-18 13:21:27.571 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/appmod/java-upgrade-20251208173506 refs/remotes/appmod/java-upgrade-20251208173506 [5ms]
+2025-12-18 13:21:27.573 [info] > git rev-parse --show-toplevel [14ms]
+2025-12-18 13:21:27.582 [info] > git config --get --local branch.appmod/java-upgrade-20251208173506.vscode-merge-base [9ms]
+2025-12-18 13:21:27.585 [info] > git config --get commit.template [15ms]
+2025-12-18 13:21:27.602 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [17ms]
+2025-12-18 13:21:27.607 [info] > git rev-parse --show-toplevel [25ms]
+2025-12-18 13:21:27.608 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-12-18 13:21:27.612 [info] > git merge-base refs/heads/appmod/java-upgrade-20251208173506 refs/remotes/origin/appmod/java-upgrade-20251208173506 [6ms]
+2025-12-18 13:21:27.676 [info] > git diff --name-status -z --diff-filter=ADMR 7a841796fde609ae111e2a388fdd94d269be733e...refs/remotes/origin/appmod/java-upgrade-20251208173506 [61ms]
+2025-12-18 13:21:27.676 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/appmod/java-upgrade-20251208173506 refs/remotes/appmod/java-upgrade-20251208173506 [64ms]
+2025-12-18 13:21:27.712 [info] > git status -z -uall [7ms]
+2025-12-18 13:21:27.712 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-12-18 13:21:28.040 [info] > git check-ignore -v -z --stdin [2ms]
+2025-12-18 13:21:36.647 [info] > git config --get commit.template [4ms]
+2025-12-18 13:21:36.647 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/appmod/java-upgrade-20251208173506 refs/remotes/appmod/java-upgrade-20251208173506 [1ms]
+2025-12-18 13:21:36.653 [info] > git status -z -uall [3ms]
+2025-12-18 13:21:36.653 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-12-18 13:21:50.877 [info] [main] Log level: Info
+2025-12-18 13:21:50.877 [info] [main] Validating found git in: "git"
+2025-12-18 13:21:50.877 [info] [main] Using git "2.52.0" from "git"
+2025-12-18 13:21:50.877 [info] [Model][doInitialScan] Initial repository scan started
+2025-12-18 13:21:50.877 [info] > git rev-parse --show-toplevel [233ms]
+2025-12-18 13:21:50.877 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-18 13:21:50.877 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-12-18 13:21:50.902 [info] > git rev-parse --show-toplevel [2ms]
+2025-12-18 13:21:50.902 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-18 13:21:52.080 [info] > git rev-parse --show-toplevel [1ms]
+2025-12-18 13:21:52.080 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-18 13:21:53.837 [info] [main] Log level: Info
+2025-12-18 13:21:53.837 [info] [main] Validating found git in: "git"
+2025-12-18 13:21:53.837 [info] [main] Using git "2.52.0" from "git"
+2025-12-18 13:21:53.837 [info] [Model][doInitialScan] Initial repository scan started
+2025-12-18 13:21:53.837 [info] > git rev-parse --show-toplevel [260ms]
+2025-12-18 13:21:53.837 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-18 13:21:53.837 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-12-18 13:21:53.859 [info] > git rev-parse --show-toplevel [1ms]
+2025-12-18 13:21:53.859 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-18 13:21:54.246 [info] > git rev-parse --show-toplevel [1ms]
+2025-12-18 13:21:54.246 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-18 13:21:55.088 [info] > git rev-parse --show-toplevel [1ms]
+2025-12-18 13:21:55.088 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-18 13:22:01.340 [info] > git rev-parse --show-toplevel [48ms]
+2025-12-18 13:22:01.352 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-18 13:22:56.156 [info] > git rev-parse --show-toplevel [4434ms]
+2025-12-18 13:22:56.156 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-18 13:23:13.741 [info] > git rev-parse --show-toplevel [1ms]
+2025-12-18 13:23:13.741 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).

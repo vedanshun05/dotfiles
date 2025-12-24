@@ -1,0 +1,6 @@
+2025/12/14-23:16:57.126 483c Creating DB /home/vedu/.config/chromium/Default/IndexedDB/https_www.flipkart.com_0.indexeddb.leveldb since it was missing.
+2025/12/14-23:16:57.153 483c Reusing MANIFEST /home/vedu/.config/chromium/Default/IndexedDB/https_www.flipkart.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/14-23:16:59.188 483c Level-0 table #5: started
+2025/12/14-23:16:59.195 483c Level-0 table #5: 393 bytes OK
+2025/12/14-23:16:59.209 483c Delete type=0 #3
+2025/12/14-23:16:59.209 483c Manual compaction at level-0 from (begin) .. (end); will stop at (end)

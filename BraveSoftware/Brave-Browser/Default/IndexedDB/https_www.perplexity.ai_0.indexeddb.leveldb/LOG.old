@@ -1,0 +1,70 @@
+2025/12/24-10:03:01.360 17cc Reusing MANIFEST /home/vedu/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.perplexity.ai_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/24-10:03:01.360 17cc Recovering log #498
+2025/12/24-10:03:01.369 17cc Reusing old log /home/vedu/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.perplexity.ai_0.indexeddb.leveldb/000498.log 
+2025/12/24-10:07:01.377 17be Level-0 table #504: started
+2025/12/24-10:07:01.439 17be Level-0 table #504: 1884478 bytes OK
+2025/12/24-10:07:01.454 17be Delete type=0 #498
+2025/12/24-10:07:03.068 17be Level-0 table #506: started
+2025/12/24-10:07:03.088 17be Level-0 table #506: 1358795 bytes OK
+2025/12/24-10:07:03.102 17be Delete type=0 #503
+2025/12/24-10:07:03.241 17be Level-0 table #508: started
+2025/12/24-10:07:03.259 17be Level-0 table #508: 1364458 bytes OK
+2025/12/24-10:07:03.274 17be Delete type=0 #505
+2025/12/24-10:07:22.786 17c9 Compacting 1@1 + 2@2 files
+2025/12/24-10:07:22.812 17c9 Generated table #509@1: 389 keys, 2111851 bytes
+2025/12/24-10:07:22.823 17c9 Generated table #510@1: 502 keys, 297697 bytes
+2025/12/24-10:07:22.823 17c9 Compacted 1@1 + 2@2 files => 2409548 bytes
+2025/12/24-10:07:22.837 17c9 compacted to: files[ 2 0 2 0 0 0 0 ]
+2025/12/24-10:07:22.837 17c9 Delete type=2 #500
+2025/12/24-10:07:22.837 17c9 Delete type=2 #501
+2025/12/24-10:07:22.837 17c9 Delete type=2 #504
+2025/12/24-10:07:24.221 17bc Compacting 2@0 + 0@1 files
+2025/12/24-10:07:24.236 17bc Generated table #511@0: 360 keys, 50652 bytes
+2025/12/24-10:07:24.236 17bc Compacted 2@0 + 0@1 files => 50652 bytes
+2025/12/24-10:07:24.251 17bc compacted to: files[ 0 1 2 0 0 0 0 ]
+2025/12/24-10:07:24.251 17bc Delete type=2 #506
+2025/12/24-10:07:24.251 17bc Delete type=2 #508
+2025/12/24-10:07:33.958 17be Level-0 table #513: started
+2025/12/24-10:07:33.984 17be Level-0 table #513: 4042026 bytes OK
+2025/12/24-10:07:33.999 17be Delete type=0 #507
+2025/12/24-10:07:40.714 17bc Level-0 table #515: started
+2025/12/24-10:07:40.783 17bc Level-0 table #515: 4165061 bytes OK
+2025/12/24-10:07:40.800 17bc Delete type=0 #512
+2025/12/24-10:07:47.917 17bc Compacting 2@0 + 1@1 files
+2025/12/24-10:07:47.936 17bc Generated table #516@0: 1212 keys, 93844 bytes
+2025/12/24-10:07:47.936 17bc Compacted 2@0 + 1@1 files => 93844 bytes
+2025/12/24-10:07:47.950 17bc compacted to: files[ 0 1 2 0 0 0 0 ]
+2025/12/24-10:07:47.951 17bc Delete type=2 #511
+2025/12/24-10:07:47.951 17bc Delete type=2 #513
+2025/12/24-10:07:47.951 17bc Delete type=2 #515
+2025/12/24-10:07:48.942 17bc Level-0 table #518: started
+2025/12/24-10:07:48.967 17bc Level-0 table #518: 4185709 bytes OK
+2025/12/24-10:07:48.982 17bc Delete type=0 #514
+2025/12/24-10:07:50.128 17c9 Level-0 table #520: started
+2025/12/24-10:07:50.146 17be Current memtable full; waiting...
+2025/12/24-10:07:50.154 17c9 Level-0 table #520: 4182120 bytes OK
+2025/12/24-10:07:50.169 17c9 Delete type=0 #517
+2025/12/24-10:07:50.170 17c9 Level-0 table #522: started
+2025/12/24-10:07:50.185 17be Current memtable full; waiting...
+2025/12/24-10:07:50.191 17c9 Level-0 table #522: 4163112 bytes OK
+2025/12/24-10:07:50.206 17c9 Delete type=0 #519
+2025/12/24-10:07:50.207 17c9 Level-0 table #524: started
+2025/12/24-10:07:50.222 17be Current memtable full; waiting...
+2025/12/24-10:07:50.228 17c9 Level-0 table #524: 4165520 bytes OK
+2025/12/24-10:07:50.242 17c9 Delete type=0 #521
+2025/12/24-10:07:50.242 17c9 Compacting 4@0 + 1@1 files
+2025/12/24-10:07:50.243 17c9 Level-0 table #527: started
+2025/12/24-10:07:50.254 17be Current memtable full; waiting...
+2025/12/24-10:07:50.264 17c9 Level-0 table #527: 4205981 bytes OK
+2025/12/24-10:07:50.279 17c9 Delete type=0 #523
+2025/12/24-10:07:50.280 17c9 Level-0 table #529: started
+2025/12/24-10:07:50.301 17c9 Level-0 table #529: 4180416 bytes OK
+2025/12/24-10:07:50.316 17c9 Delete type=0 #525
+2025/12/24-10:07:50.330 17c9 Generated table #526@0: 2684 keys, 198997 bytes
+2025/12/24-10:07:50.330 17c9 Compacted 4@0 + 1@1 files => 198997 bytes
+2025/12/24-10:07:50.344 17c9 compacted to: files[ 2 1 2 0 0 0 0 ]
+2025/12/24-10:07:50.344 17c9 Delete type=2 #516
+2025/12/24-10:07:50.344 17c9 Delete type=2 #518
+2025/12/24-10:07:50.344 17c9 Delete type=2 #520
+2025/12/24-10:07:50.344 17c9 Delete type=2 #522
+2025/12/24-10:07:50.344 17c9 Delete type=2 #524

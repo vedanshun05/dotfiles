@@ -1,0 +1,258 @@
+{
+  "version": 3,
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "request_42d23fa2-3dc5-43c0-bab3-b9aab540473f",
+      "message": {
+        "text": "how to always show fastfetch when opening terminal",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 50
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 51
+            },
+            "text": "how to always show fastfetch when opening terminal",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "kind": "thinking",
+          "value": "The user is asking how to configure their system so that fastfetch always runs when they open a terminal. This is a common setup task that involves adding a command to their shell's configuration file.\n\nI should:\n1. First determine what shell they're using\n2. Explain how to add fastfetch to their shell configuration file (.bashrc, .zshrc, etc.)\n\nLet me check what shell they might be using by looking at their environment. I can also provide general instructions for common shells.\n\nThis is a straightforward question that I can answer directly with instructions. I don't need to modify any files in the workspace - I just need to provide guidance.",
+          "id": "1765869218714",
+          "generatedTitle": "Determined shell type and explained configuration steps."
+        },
+        {
+          "kind": "thinking",
+          "value": "",
+          "id": "hPPP2t3uejtdt1CK/2t9/ymcfCXVBw9BsnEv4b7z63/0P3+Ad1gIQI21BMJEjYs+F264n4AAKnldZ66ZSz0nx1bU96D9OYGbQm8Hzyum5PSrGJVfrfnr7R+Ffz9o74EPyGX8CWGaXljqQuGhpEJt7sE/U+OkNle7mtFnf1I+mVNw8eyhYwOwXB0Y2+Jc1l8N60V825vDNbOG+HRYt3garm0x25rEnoMJr3WhnZHIv2Hkg8j0IJ6rU4wY6PvMJ24+ouSv2gnkXFAEcg1P0IlcU/f4uZ1wFKFd3qwN0SoiWUNfsMRrRe8xCffkyRsWJrisYf5FGCljQXB3TTFcJWAZ6e+LPUJEYolBmirkLAHJjwFvh2mdj8Id3ZRFEX/EPDZQGMDhj8oJl4PpyHdAotZXmegCvRarkW0YxNaAMUmWjwHU/sGX1MBRPz0L78eb8jtqoRakS+STUeoO+vG92PuQLa13nutGJ+xJcgdzSGyHE2/w1tyzogjxXOvQW699xD5f9zKKaH0M2z6H74oxBVmKo2MaY/vtrvDz4iAQhAOj6Khx5yUbC4Q30vp17c6pT1lOlM7qP5CCm5yd3vHxrfce8T6SiEtyyivG1bklzzjJg4ST3R0KluI8WjKxzZmoWVYVxM+vVO+ljZJCBOWbzU12zF39nqPGjB+eUBuvBI87W+xKrvc0j3mCSg6rx+C7tzDgZ+dXDW0yDKzAPgSUeOUOApt/3PSx0Y1S+29g4JEBekom4qCdu6JMVSNq0JsA4TIWm31xpqw6htyt7JurD5VpotJLjhzfuPop2oe8U/Chrxbcd1klUAYA8Vj1F99vEQLqqIu4jZ7lt7dbBMIh5nh/rdsj9rZbLvwFCCZERAIqVqBaUKQ98NWTYUGY3nwHRzHT4ArYYjE0YpDeVl4NkYhRqqn8EzC6DrYrgs0QiZHI/Sf/chYHfVn56bmgN+Qrlq35DOIZQEdSrqyQ5RqHLlBUnxS0i4wDMHuzQXaZ4epAytCa188lvnwsyZ7sKsdquEfw9UhRIFCA7p3aceNmhZslSo9/8VYwy/RUb1aSm4y2nqraXRmvAqQijBTaUZYMfRHKQyyZEQyQSfK5+lD5eHGVJqCQgfY2K8ANURjoH4/7897lPKVeWvDe3Xvi21D6dwVYdYOVrdKoum1eQN69HbNdeJpi2r0qbhvtW3TaQi+Srwe7P/sCKn9mkZKEFuawYUR0sI0vUTLyjfayhacs0o2EB2Cu1HTh/P6c2ipPnJ4iwCd3CamBIwn5Ad8ka3JMiF3fFZENAAL26EaOSRcA71dzc4E+7m0Mgxt8j0CewoohRyM2dzVDujJ9xIc+uNC3ZWq+dVI3OGBR77Msw9hyaeDzWpuNHB3wdphXBZo1DjkkRkGHoExTlYOYCYFVFHFKQHJrvmE0EoMqYFpgKsGYj3HMycdM1UaoUpewKG4qVhUNtjtB+26YwMhxIBsk7i+7lF8l2PoZPRcRSLBXFvvoF/K6sBa0gIVgRj2izFIBh7H75SvoQUNw2Q/eGF4MfAuAFtiiywlFEi05bkIScmDVvziO3Y1dMxbVXUwwiJ6XEr5a+3/ctjcwcfpItdhlNhYfb6EKV5K786lkkwoXupsiimsi+U0LGWgp6EOaTPY8or9Qt6oPwvwHXjCh2JAs5w372PAuDUw8d+85ANLOnrlWgIGUU5XKS7wwin01cC8KSMj6+XYGRS/QC26dXuR5yuQKF+BzuVMFoZGpj3mLus8iHhdB9ejeM/NL1LJLOxprsgV19YXtuush2FMSL/AnqIxXoPd4D/dm992jA/NUJoOpAmRyzOMnnVzSQNoc5qzpjHYe"
+        },
+        {
+          "kind": "thinking",
+          "value": "",
+          "id": "",
+          "metadata": {
+            "vscodeReasoningDone": true,
+            "stopReason": "text"
+          }
+        },
+        {
+          "value": "To make fastfetch run automatically when you open a terminal, add it to your shell configuration file:\n\n**For Bash** (most common):\n```bash\necho 'fastfetch' >> ~/.bashrc\n```\n\n**For Zsh**:\n```bash\necho 'fastfetch' >> ~/.zshrc\n```\n\n**For Fish**:\n```bash\necho 'fastfetch' >> ~/.config/fish/config.fish\n```\n\nAfter adding it, either restart your terminal or reload the config:\n- Bash: `source ~/.bashrc`\n- Zsh: `source ~/.zshrc`\n- Fish: `source ~/.config/fish/config.fish`\n\nIf you want to specify a custom config file from your workspace, use:\n```bash\necho 'fastfetch --config ~/.config/fastfetch/config.jsonc' >> ~/.bashrc\n```\n\nWould you like me to help you identify which shell you're using or add this configuration for you?",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/fastfetch/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.0",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.editsAgent",
+        "description": "Edit files in your workspace in agent mode",
+        "when": "config.chat.agent.enabled",
+        "metadata": {
+          "themeIcon": {
+            "id": "tools"
+          },
+          "hasFollowups": false,
+          "supportIssueReporting": false
+        },
+        "name": "agent",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent"
+        ],
+        "slashCommands": [
+          {
+            "name": "list"
+          }
+        ],
+        "disambiguation": []
+      },
+      "timestamp": 1765869215841,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_4f6c90ac-d9a5-49e5-a9b8-fb4138b56597",
+      "result": {
+        "timings": {
+          "firstProgress": 6517,
+          "totalElapsed": 8750
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "echo 'fastfetch' >> ~/.bashrc\n",
+              "language": "bash",
+              "markdownBeforeBlock": "To make fastfetch run automatically when you open a terminal, add it to your shell configuration file:\n\n**For Bash** (most common):\n"
+            },
+            {
+              "code": "echo 'fastfetch' >> ~/.zshrc\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\n**For Zsh**:\n"
+            },
+            {
+              "code": "echo 'fastfetch' >> ~/.config/fish/config.fish\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\n**For Fish**:\n"
+            },
+            {
+              "code": "echo 'fastfetch --config ~/.config/fastfetch/config.jsonc' >> ~/.bashrc\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\nAfter adding it, either restart your terminal or reload the config:\n- Bash: `source ~/.bashrc`\n- Zsh: `source ~/.zshrc`\n- Fish: `source ~/.config/fish/config.fish`\n\nIf you want to specify a custom config file from your workspace, use:\n"
+            }
+          ],
+          "renderedUserMessage": [
+            {
+              "type": 1,
+              "text": "<context>\nThe current date is December 16, 2025.\n<todoList>\nError: todoList is required for write operation\n</todoList>\n\n</context>\n<reminderInstructions>\nWhen using the replace_string_in_file tool, include 3-5 lines of unchanged code before and after the string you want to replace, to make it unambiguous which part of the file should be edited.\nFor maximum efficiency, whenever you plan to perform multiple independent edit operations, invoke them simultaneously using multi_replace_string_in_file tool rather than sequentially. This will greatly improve user's cost and time efficiency leading to a better user experience. Do not announce which tool you're using (for example, avoid saying \"I'll implement all the changes using multi_replace_string_in_file\").\nDo NOT create a new markdown file to document each change or summarize your work unless specifically requested by the user.\n\n</reminderInstructions>\n<userRequest>\nhow to always show fastfetch when opening terminal\n</userRequest>\n"
+            },
+            {
+              "type": 3,
+              "cacheType": "ephemeral"
+            }
+          ],
+          "renderedGlobalContext": [
+            {
+              "type": 1,
+              "text": "<environment_info>\nThe user's current OS is: Linux\n</environment_info>\n<workspace_info>\nI am working in a workspace with the following folders:\n- /home/vedu/.config/fastfetch \nI am working in a workspace that has the following structure:\n```\nconfig.jsonc\nconfig.jsonc.bak.1765477061\nconfig1.jsonc\ngifs/\npngs/\n```\nThis is the state of the context at this point in the conversation. The view of the workspace structure may be truncated. You can use tools to collect more context if needed.\n</workspace_info>\n"
+            },
+            {
+              "type": 3,
+              "cacheType": "ephemeral"
+            }
+          ],
+          "cacheKey": "file:///home/vedu/.config/fastfetch",
+          "toolCallRounds": [
+            {
+              "response": "To make fastfetch run automatically when you open a terminal, add it to your shell configuration file:\n\n**For Bash** (most common):\n```bash\necho 'fastfetch' >> ~/.bashrc\n```\n\n**For Zsh**:\n```bash\necho 'fastfetch' >> ~/.zshrc\n```\n\n**For Fish**:\n```bash\necho 'fastfetch' >> ~/.config/fish/config.fish\n```\n\nAfter adding it, either restart your terminal or reload the config:\n- Bash: `source ~/.bashrc`\n- Zsh: `source ~/.zshrc`\n- Fish: `source ~/.config/fish/config.fish`\n\nIf you want to specify a custom config file from your workspace, use:\n```bash\necho 'fastfetch --config ~/.config/fastfetch/config.jsonc' >> ~/.bashrc\n```\n\nWould you like me to help you identify which shell you're using or add this configuration for you?",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "7f350cd8-35b7-41f8-b2fc-9e2dd066d679",
+              "thinking": {
+                "id": "hPPP2t3uejtdt1CK/2t9/ymcfCXVBw9BsnEv4b7z63/0P3+Ad1gIQI21BMJEjYs+F264n4AAKnldZ66ZSz0nx1bU96D9OYGbQm8Hzyum5PSrGJVfrfnr7R+Ffz9o74EPyGX8CWGaXljqQuGhpEJt7sE/U+OkNle7mtFnf1I+mVNw8eyhYwOwXB0Y2+Jc1l8N60V825vDNbOG+HRYt3garm0x25rEnoMJr3WhnZHIv2Hkg8j0IJ6rU4wY6PvMJ24+ouSv2gnkXFAEcg1P0IlcU/f4uZ1wFKFd3qwN0SoiWUNfsMRrRe8xCffkyRsWJrisYf5FGCljQXB3TTFcJWAZ6e+LPUJEYolBmirkLAHJjwFvh2mdj8Id3ZRFEX/EPDZQGMDhj8oJl4PpyHdAotZXmegCvRarkW0YxNaAMUmWjwHU/sGX1MBRPz0L78eb8jtqoRakS+STUeoO+vG92PuQLa13nutGJ+xJcgdzSGyHE2/w1tyzogjxXOvQW699xD5f9zKKaH0M2z6H74oxBVmKo2MaY/vtrvDz4iAQhAOj6Khx5yUbC4Q30vp17c6pT1lOlM7qP5CCm5yd3vHxrfce8T6SiEtyyivG1bklzzjJg4ST3R0KluI8WjKxzZmoWVYVxM+vVO+ljZJCBOWbzU12zF39nqPGjB+eUBuvBI87W+xKrvc0j3mCSg6rx+C7tzDgZ+dXDW0yDKzAPgSUeOUOApt/3PSx0Y1S+29g4JEBekom4qCdu6JMVSNq0JsA4TIWm31xpqw6htyt7JurD5VpotJLjhzfuPop2oe8U/Chrxbcd1klUAYA8Vj1F99vEQLqqIu4jZ7lt7dbBMIh5nh/rdsj9rZbLvwFCCZERAIqVqBaUKQ98NWTYUGY3nwHRzHT4ArYYjE0YpDeVl4NkYhRqqn8EzC6DrYrgs0QiZHI/Sf/chYHfVn56bmgN+Qrlq35DOIZQEdSrqyQ5RqHLlBUnxS0i4wDMHuzQXaZ4epAytCa188lvnwsyZ7sKsdquEfw9UhRIFCA7p3aceNmhZslSo9/8VYwy/RUb1aSm4y2nqraXRmvAqQijBTaUZYMfRHKQyyZEQyQSfK5+lD5eHGVJqCQgfY2K8ANURjoH4/7897lPKVeWvDe3Xvi21D6dwVYdYOVrdKoum1eQN69HbNdeJpi2r0qbhvtW3TaQi+Srwe7P/sCKn9mkZKEFuawYUR0sI0vUTLyjfayhacs0o2EB2Cu1HTh/P6c2ipPnJ4iwCd3CamBIwn5Ad8ka3JMiF3fFZENAAL26EaOSRcA71dzc4E+7m0Mgxt8j0CewoohRyM2dzVDujJ9xIc+uNC3ZWq+dVI3OGBR77Msw9hyaeDzWpuNHB3wdphXBZo1DjkkRkGHoExTlYOYCYFVFHFKQHJrvmE0EoMqYFpgKsGYj3HMycdM1UaoUpewKG4qVhUNtjtB+26YwMhxIBsk7i+7lF8l2PoZPRcRSLBXFvvoF/K6sBa0gIVgRj2izFIBh7H75SvoQUNw2Q/eGF4MfAuAFtiiywlFEi05bkIScmDVvziO3Y1dMxbVXUwwiJ6XEr5a+3/ctjcwcfpItdhlNhYfb6EKV5K786lkkwoXupsiimsi+U0LGWgp6EOaTPY8or9Qt6oPwvwHXjCh2JAs5w372PAuDUw8d+85ANLOnrlWgIGUU5XKS7wwin01cC8KSMj6+XYGRS/QC26dXuR5yuQKF+BzuVMFoZGpj3mLus8iHhdB9ejeM/NL1LJLOxprsgV19YXtuush2FMSL/AnqIxXoPd4D/dm992jA/NUJoOpAmRyzOMnnVzSQNoc5qzpjHYe",
+                "text": "The user is asking how to configure their system so that fastfetch always runs when they open a terminal. This is a common setup task that involves adding a command to their shell's configuration file.\n\nI should:\n1. First determine what shell they're using\n2. Explain how to add fastfetch to their shell configuration file (.bashrc, .zshrc, etc.)\n\nLet me check what shell they might be using by looking at their environment. I can also provide general instructions for common shells.\n\nThis is a straightforward question that I can answer directly with instructions. I don't need to modify any files in the workspace - I just need to provide guidance."
+              }
+            }
+          ],
+          "modelMessageId": "b3837db8-3151-45f8-bbd5-ff2d0d24118b",
+          "responseId": "c75bf79d-d292-43fe-acd8-9afadccdda8d",
+          "sessionId": "e5871890-cc35-47dd-adb5-c4c859a2e42a",
+          "agentId": "github.copilot.editsAgent"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-ce99d6fc-2a63-47db-8e76-242c94296e6d"
+        },
+        {
+          "suggestionId": "sgt-c58d0c74-cf66-478f-9d68-58e294caaa4a"
+        },
+        {
+          "suggestionId": "sgt-e2df5478-d8dc-4645-9f59-2170e7e93177"
+        },
+        {
+          "suggestionId": "sgt-569699d9-3d33-4be0-9f66-8dfdc31e8a43"
+        }
+      ],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1765869224638
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    }
+  ],
+  "sessionId": "0c6b6d1f-0aa7-410a-8554-3b2a4862ecbf",
+  "creationDate": 1765869096025,
+  "lastMessageDate": 1765869215842,
+  "customTitle": "Automatically running fastfetch in terminal on startup",
+  "hasPendingEdits": false,
+  "contrib": {
+    "chatDynamicVariableModel": []
+  },
+  "attachments": [],
+  "mode": {
+    "id": "agent",
+    "kind": "agent"
+  },
+  "selectedModel": {
+    "identifier": "copilot/claude-sonnet-4.5",
+    "metadata": {
+      "extension": {
+        "value": "GitHub.copilot-chat",
+        "_lower": "github.copilot-chat"
+      },
+      "id": "claude-sonnet-4.5",
+      "vendor": "copilot",
+      "name": "Claude Sonnet 4.5",
+      "family": "claude-sonnet-4.5",
+      "detail": "1x",
+      "tooltip": "Claude Sonnet 4.5 (claude-sonnet-4.5) is counted at a 1x rate.",
+      "version": "claude-sonnet-4.5",
+      "maxInputTokens": 127805,
+      "maxOutputTokens": 16000,
+      "auth": {
+        "providerLabel": "GitHub Copilot Chat",
+        "accountLabel": "vedanshun05"
+      },
+      "isDefault": false,
+      "isUserSelectable": true,
+      "modelPickerCategory": {
+        "label": "Premium Models",
+        "order": 1
+      },
+      "capabilities": {
+        "vision": true,
+        "toolCalling": true,
+        "agentMode": true
+      }
+    }
+  },
+  "inputText": "",
+  "selections": [
+    {
+      "startLineNumber": 1,
+      "startColumn": 1,
+      "endLineNumber": 1,
+      "endColumn": 1,
+      "selectionStartLineNumber": 1,
+      "selectionStartColumn": 1,
+      "positionLineNumber": 1,
+      "positionColumn": 1
+    }
+  ]
+}

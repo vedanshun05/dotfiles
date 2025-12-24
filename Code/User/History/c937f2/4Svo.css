@@ -1,0 +1,180 @@
+/**
+ * Material You (Aether Variant) — GTK4/Adwaita Custom Styling
+ * Dynamic theme using Matugen color tokens
+ */
+
+/* Core Material Tokens */
+@define-color background #231918;
+@define-color foreground #f1dedc;
+
+@define-color black #1a1110;
+@define-color red #ffb4ab;
+@define-color green #584419;
+@define-color yellow #5d3f3c;
+@define-color blue #ffb4ab;
+@define-color magenta #e7bdb8;
+@define-color cyan #e0c38c;
+@define-color white #423735;
+@define-color bright_black #534341;
+@define-color bright_red #93000a;
+@define-color bright_green #e0c38c;
+@define-color bright_yellow #e7bdb8;
+@define-color bright_blue #73332e;
+@define-color bright_magenta #5d3f3c;
+@define-color bright_cyan #904a44;
+@define-color bright_white #1a1110;
+
+/* Material-inspired Accent System */
+@define-color accent_bg_color @blue;
+@define-color accent_fg_color @background;
+@define-color accent_color @cyan;
+
+/* Window + Foreground Layers */
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+
+/* Surfaces & Containers */
+@define-color view_bg_color @black;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @black;
+@define-color sidebar_fg_color @foreground;
+@define-color sidebar_backdrop_color @black;
+@define-color sidebar_shade_color @black;
+
+@define-color headerbar_bg_color alpha(@background, 1);
+@define-color headerbar_fg_color @foreground;
+@define-color headerbar_backdrop_color @black;
+@define-color headerbar_shade_color @black;
+
+@define-color card_bg_color alpha(@foreground, 0.05);
+@define-color card_fg_color @foreground;
+
+@define-color popover_bg_color @black;
+@define-color popover_fg_color @foreground;
+
+/* Feedback States (Material Color Roles) */
+@define-color destructive_bg_color @red;
+@define-color destructive_fg_color @background;
+
+@define-color success_bg_color @green;
+@define-color success_fg_color @background;
+
+@define-color warning_bg_color @yellow;
+@define-color warning_fg_color @background;
+
+@define-color error_bg_color @red;
+@define-color error_fg_color @background;
+
+@define-color dialog_bg_color @background;
+@define-color dialog_fg_color @foreground;
+
+@define-color borders alpha(@foreground, 0.1);
+
+/* GTK3 Legacy Variable Support */
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @black;
+@define-color theme_selected_bg_color @blue;
+@define-color theme_selected_fg_color @background;
+@define-color insensitive_bg_color @background;
+@define-color insensitive_fg_color @bright_black;
+@define-color insensitive_base_color @black;
+@define-color theme_unfocused_fg_color @foreground;
+@define-color theme_unfocused_text_color @foreground;
+@define-color theme_unfocused_bg_color @background;
+@define-color theme_unfocused_base_color @black;
+@define-color theme_unfocused_selected_bg_color @blue;
+@define-color theme_unfocused_selected_fg_color @background;
+@define-color unfocused_insensitive_color @bright_black;
+@define-color unfocused_borders alpha(@foreground, 0.1);
+
+@define-color warning_color @yellow;
+@define-color error_color @red;
+@define-color success_color @green;
+@define-color destructive_color @red;
+
+/* Content Area Colors */
+@define-color content_view_bg @black;
+@define-color text_view_bg @black;
+
+/* GtkMessageDialog */
+messagedialog {
+    background-color: @dialog_bg_color;
+}
+messagedialog label {
+    color: @dialog_fg_color;
+    font-size: 14pt;
+    font-weight: bold;
+}
+messagedialog .secondary-text {
+    font-size: 10pt;
+    font-style: italic;
+}
+messagedialog button {
+    background-color: @black;
+    color: @foreground;
+    border: 1px solid @bright_black;
+    padding: 10px;
+}
+messagedialog button:hover {
+    background-color: @blue;
+}
+
+/* Banner + Alerts */
+banner revealer widget {
+    background: @bright_black;
+    padding: 5px;
+    color: @foreground;
+}
+
+alertdialog.background {
+    background-color: @dialog_bg_color;
+    color: @dialog_fg_color;
+}
+alertdialog .titlebar {
+    background-color: @headerbar_bg_color;
+    color: @headerbar_fg_color;
+}
+alertdialog box {
+    background-color: @dialog_bg_color;
+}
+alertdialog label {
+    color: @dialog_fg_color;
+}
+
+/* File Chooser */
+filechooser .dialog-action-box {
+    border-top: 1px solid @bright_black;
+}
+filechooser .dialog-action-box:backdrop {
+    border-top-color: @black;
+}
+filechooser #pathbarbox {
+    border-bottom: 1px solid @bright_black;
+}
+filechooserbutton:drop(active) {
+    box-shadow: none;
+    border-color: @black;
+}
+
+/* Toasts */
+toast {
+    background-color: @black;
+    color: @foreground;
+}
+toast button.circular.flat.image-button:hover {
+    color: @background;
+    background-color: @red;
+}
+
+/* SVG Icon Tint */
+/* .svg-icon {
+    filter: invert(79%) sepia(18%) saturate(611%) hue-rotate(192deg)
+        brightness(103%) contrast(94%); */
+/* } */
+
+/* Hyprland-style: No rounding */
+* {
+    border-radius: 2px;
+}

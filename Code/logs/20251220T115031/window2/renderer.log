@@ -1,0 +1,18 @@
+2025-12-20 11:51:45.678 [info] Started local extension host with pid 5831.
+2025-12-20 11:51:46.027 [info] MCP Registry configured: https://api.mcp.github.com
+2025-12-20 11:51:46.044 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-12-20 11:51:46.491 [error] [Extension Host] (node:5831) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-12-20 11:51:46.491 [error] [Extension Host] (node:5831) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-12-20 11:51:46.752 [error] chatParticipant must be declared in package.json: claude-code
+2025-12-20 11:51:48.263 [info] [perf] Render performance baseline is 13ms
+2025-12-20 11:51:48.685 [error] Failed to fetch MCP registry providers Server returned 404
+2025-12-20 11:51:55.013 [info] Started local extension host with pid 5990.
+2025-12-20 11:51:55.567 [info] MCP Registry configured: https://api.mcp.github.com
+2025-12-20 11:51:55.636 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-12-20 11:51:55.983 [error] [Extension Host] (node:5990) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-12-20 11:51:55.984 [error] [Extension Host] (node:5990) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-12-20 11:51:56.484 [error] chatParticipant must be declared in package.json: claude-code
+2025-12-20 11:51:57.437 [error] Failed to fetch MCP registry providers Server returned 404
+2025-12-20 11:51:57.607 [info] [perf] Render performance baseline is 12ms

@@ -1,0 +1,152 @@
+2025-12-22 12:51:48.103 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-12-22 12:51:48.103 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-12-22 12:51:48.103 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-12-22 12:51:48.103 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-12-22 12:51:48.141 [info] Logged in as vedanshun05
+2025-12-22 12:51:48.145 [info] Using the Electron fetcher.
+2025-12-22 12:51:48.206 [error] Copilot extension not found
+2025-12-22 12:51:48.223 [info] Creating node-pty shim: source=/opt/visual-studio-code/resources/app/node_modules/node-pty/build/Release, dest=/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/prebuilds/linux-x64
+2025-12-22 12:51:48.223 [info] Creating ripgrep shim: source=/opt/visual-studio-code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2025-12-22 12:51:48.226 [info] Found 1 entries to copy: pty.node
+2025-12-22 12:51:48.228 [info] Found 1 entries to copy: rg
+2025-12-22 12:51:48.629 [info] Got Copilot token for vedanshun05
+2025-12-22 12:51:48.629 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-22 12:51:48.637 [info] activationBlocker from 'languageModelAccess' took for 447ms
+2025-12-22 12:51:48.689 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-22 12:51:48.689 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-12-22 12:51:48.697 [info] Registering default platform agent...
+2025-12-22 12:51:48.698 [info] [code-referencing] Public code references are enabled.
+2025-12-22 12:51:48.698 [info] activationBlocker from 'conversationFeature' took for 511ms
+2025-12-22 12:51:48.704 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2025-12-22 12:51:48.705 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2025-12-22 12:51:48.737 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-12-22 12:51:49.568 [info] Fetched model metadata in 1370ms df4bf3d0-d402-45d8-9ae1-29cc6fd6733b
+2025-12-22 12:51:49.797 [info] Latest entry: ccreq:latest.copilotmd
+2025-12-22 12:51:49.798 [info] ccreq:6d8bbdf7.copilotmd | markdown
+2025-12-22 12:51:56.726 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-12-22 12:51:56.738 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-12-22 12:51:56.738 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-12-22 12:51:56.738 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-12-22 12:51:56.775 [info] Logged in as vedanshun05
+2025-12-22 12:51:56.777 [info] Using the Electron fetcher.
+2025-12-22 12:51:56.845 [error] Copilot extension not found
+2025-12-22 12:51:56.855 [info] Creating node-pty shim: source=/opt/visual-studio-code/resources/app/node_modules/node-pty/build/Release, dest=/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/prebuilds/linux-x64
+2025-12-22 12:51:56.855 [info] Creating ripgrep shim: source=/opt/visual-studio-code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2025-12-22 12:51:56.862 [info] Found 1 entries to copy: pty.node
+2025-12-22 12:51:56.862 [info] Found 1 entries to copy: rg
+2025-12-22 12:51:57.510 [info] Got Copilot token for vedanshun05
+2025-12-22 12:51:57.510 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-22 12:51:57.516 [info] activationBlocker from 'languageModelAccess' took for 690ms
+2025-12-22 12:51:57.552 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-22 12:51:57.553 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-12-22 12:51:57.561 [info] Registering default platform agent...
+2025-12-22 12:51:57.561 [info] [code-referencing] Public code references are enabled.
+2025-12-22 12:51:57.561 [info] activationBlocker from 'conversationFeature' took for 738ms
+2025-12-22 12:51:57.567 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2025-12-22 12:51:57.569 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2025-12-22 12:51:57.756 [info] Fetched model metadata in 921ms dc590aff-efda-408c-bf31-b24acdb4ba49
+2025-12-22 12:51:57.760 [info] Latest entry: ccreq:latest.copilotmd
+2025-12-22 12:51:57.761 [info] ccreq:d45c834e.copilotmd | markdown
+2025-12-22 12:51:57.789 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-12-22 12:52:10.947 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:10.947 [info] request done: requestId: [efa14aa6-66c8-4305-a84c-4a741cbed543] model deployment ID: []
+2025-12-22 12:52:10.949 [info] ccreq:74b76473.copilotmd | success | copilot-nes-oct | 548ms | [XtabProvider]
+2025-12-22 12:52:10.953 [info] ccreq:e2813763.copilotmd | markdown
+2025-12-22 12:52:11.798 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:11.798 [info] request done: requestId: [d49aa15f-29ad-4875-a22d-4cae605e9797] model deployment ID: []
+2025-12-22 12:52:11.799 [info] ccreq:ed622247.copilotmd | success | copilot-nes-oct | 577ms | [XtabProvider]
+2025-12-22 12:52:11.800 [info] ccreq:0e6f413f.copilotmd | markdown
+2025-12-22 12:52:11.800 [info] ccreq:7461b676.copilotmd | markdown
+2025-12-22 12:52:12.825 [info] request done: requestId: [933755eb-9614-4613-b3fb-8ce2dba94f7a] model deployment ID: []
+2025-12-22 12:52:13.569 [info] ccreq:69f4ad2b.copilotmd | markdown
+2025-12-22 12:52:13.631 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:13.631 [info] request done: requestId: [209d47fd-d3c3-45fa-b406-17e8212afca8] model deployment ID: []
+2025-12-22 12:52:13.632 [info] ccreq:ba617945.copilotmd | success | copilot-nes-oct | 608ms | [XtabProvider]
+2025-12-22 12:52:15.963 [info] ccreq:555f2353.copilotmd | markdown
+2025-12-22 12:52:16.010 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:16.010 [info] request done: requestId: [7ce057c2-1025-40c8-adef-1fe55fac6af5] model deployment ID: []
+2025-12-22 12:52:16.010 [info] ccreq:a9b2de0b.copilotmd | success | copilot-nes-oct | 617ms | [XtabProvider]
+2025-12-22 12:52:16.834 [info] ccreq:9bd02495.copilotmd | markdown
+2025-12-22 12:52:16.835 [info] request done: requestId: [cbffcf64-42e9-4c08-b2ef-6274aabd3ee5] model deployment ID: []
+2025-12-22 12:52:17.499 [info] ccreq:b48245df.copilotmd | markdown
+2025-12-22 12:52:17.499 [info] ccreq:69c26554.copilotmd | markdown
+2025-12-22 12:52:17.609 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:17.609 [info] request done: requestId: [ac2f42cc-2d7b-4dfa-9747-c808854447c8] model deployment ID: []
+2025-12-22 12:52:17.610 [info] ccreq:21ddb03a.copilotmd | success | copilot-nes-oct | 576ms | [XtabProvider]
+2025-12-22 12:52:17.964 [warning] [relatedFiles] unknown language jsonc
+2025-12-22 12:52:18.346 [info] ccreq:b2efcf18.copilotmd | markdown
+2025-12-22 12:52:18.654 [info] [fetchCompletions] Request b4195e14-2110-4a41-9fa3-2a41e80b4ba9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 306.7944459999999ms
+2025-12-22 12:52:18.718 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-22 12:52:19.292 [info] ccreq:c9e61a18.copilotmd | markdown
+2025-12-22 12:52:19.299 [info] ccreq:b9485a2d.copilotmd | markdown
+2025-12-22 12:52:19.462 [info] ccreq:8973fed7.copilotmd | markdown
+2025-12-22 12:52:20.360 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:20.360 [info] request done: requestId: [1d041649-d87e-43dc-bb0f-29270d6fe12f] model deployment ID: []
+2025-12-22 12:52:20.360 [info] ccreq:d0dfc353.copilotmd | success | copilot-nes-oct | 537ms | [XtabProvider]
+2025-12-22 12:52:21.361 [info] ccreq:32443b7a.copilotmd | markdown
+2025-12-22 12:52:28.896 [info] ccreq:b4294e3e.copilotmd | markdown
+2025-12-22 12:52:29.923 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:29.924 [info] request done: requestId: [4ceb335c-c955-4513-8b5f-833f48924dc7] model deployment ID: []
+2025-12-22 12:52:29.925 [info] ccreq:fb12079f.copilotmd | success | copilot-nes-oct | 630ms | [XtabProvider]
+2025-12-22 12:52:29.926 [info] ccreq:4a49f54d.copilotmd | markdown
+2025-12-22 12:52:29.926 [info] ccreq:a43e4fc8.copilotmd | markdown
+2025-12-22 12:52:30.638 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:30.638 [info] request done: requestId: [8a1990f5-35d0-4cd1-a0e5-4289daa0de3f] model deployment ID: []
+2025-12-22 12:52:30.640 [info] ccreq:fe782bea.copilotmd | success | copilot-nes-oct | 513ms | [XtabProvider]
+2025-12-22 12:52:30.641 [info] ccreq:e51c134d.copilotmd | markdown
+2025-12-22 12:52:30.641 [info] ccreq:c2342aa9.copilotmd | markdown
+2025-12-22 12:52:30.641 [info] ccreq:7f8feb69.copilotmd | markdown
+2025-12-22 12:52:31.562 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:31.562 [info] request done: requestId: [045093da-91c9-4ffe-be15-822a8087757e] model deployment ID: []
+2025-12-22 12:52:31.562 [info] ccreq:4cda6866.copilotmd | success | copilot-nes-oct | 534ms | [XtabProvider]
+2025-12-22 12:52:31.564 [info] ccreq:d2d2c949.copilotmd | markdown
+2025-12-22 12:52:32.379 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:32.379 [info] request done: requestId: [99596a35-e35d-44d9-b127-5ab8162b47bd] model deployment ID: []
+2025-12-22 12:52:32.380 [info] ccreq:ca42da79.copilotmd | success | copilot-nes-oct | 617ms | [XtabProvider]
+2025-12-22 12:52:33.382 [info] ccreq:3d9500ee.copilotmd | markdown
+2025-12-22 12:52:34.999 [info] [fetchCompletions] Request 99d94842-af17-4c5d-864e-f15dd2d9aa3f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 443.7405680000011ms
+2025-12-22 12:52:35.115 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-22 12:52:35.288 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:35.288 [info] request done: requestId: [57825003-f5f9-43f3-a49d-81d5bae2e378] model deployment ID: []
+2025-12-22 12:52:35.289 [info] ccreq:3a904602.copilotmd | success | copilot-nes-oct | 532ms | [XtabProvider]
+2025-12-22 12:52:35.289 [info] ccreq:8e872f27.copilotmd | markdown
+2025-12-22 12:52:35.421 [info] [fetchCompletions] Request fc86bd4e-74f0-469f-a223-7d5b16dfc5c2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 296.9990719999987ms
+2025-12-22 12:52:35.487 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-22 12:52:56.021 [info] [fetchCompletions] Request da378d80-e87d-4af0-bc46-e5d7dd6c50c5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 413.9076019999993ms
+2025-12-22 12:52:56.283 [info] [fetchCompletions] Request e5d41ce7-3af3-4f63-8151-a35053f69582 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 277.7720679999984ms
+2025-12-22 12:52:56.491 [info] [fetchCompletions] Request 705cad4c-4d73-4fd3-8759-a601794df920 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 269.8563539999959ms
+2025-12-22 12:52:56.835 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:56.835 [info] request done: requestId: [ceb893f3-eae1-447e-b8ea-d1de619aff0d] model deployment ID: []
+2025-12-22 12:52:56.836 [info] ccreq:2d6dbad8.copilotmd | success | copilot-nes-oct | 832ms | [XtabProvider]
+2025-12-22 12:52:56.837 [info] ccreq:dc70791b.copilotmd | markdown
+2025-12-22 12:52:56.837 [info] ccreq:7ae7854f.copilotmd | markdown
+2025-12-22 12:52:56.837 [info] ccreq:23ab286a.copilotmd | markdown
+2025-12-22 12:52:56.838 [info] ccreq:49a7566c.copilotmd | markdown
+2025-12-22 12:52:56.862 [info] [fetchCompletions] Request 68721ef7-fd67-4220-beb7-bfcda94eb4d0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 297.862678999998ms
+2025-12-22 12:52:57.231 [info] [fetchCompletions] Request a89b6ed0-8f89-4e1d-a456-84fc6ade9058 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 302.4506489999985ms
+2025-12-22 12:52:57.304 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-22 12:52:57.602 [info] [fetchCompletions] Request c5b57bbb-d832-4db3-8633-bbb8a7aff70c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 279.4393360000031ms
+2025-12-22 12:52:57.650 [info] ccreq:d772430b.copilotmd | markdown
+2025-12-22 12:52:57.664 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-22 12:52:57.752 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:52:57.752 [info] request done: requestId: [4dd4aba3-1f4a-4be2-b769-5cdf4d158335] model deployment ID: []
+2025-12-22 12:52:57.753 [info] ccreq:6ce3c0d2.copilotmd | success | copilot-nes-oct | 654ms | [XtabProvider]
+2025-12-22 12:52:58.320 [info] [fetchCompletions] Request 9276c41c-96ed-4238-995b-e262165687a0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 287.3630540000013ms
+2025-12-22 12:52:58.387 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-22 12:52:58.804 [info] ccreq:ba7c3e5e.copilotmd | markdown
+2025-12-22 12:52:58.804 [info] ccreq:c40682b9.copilotmd | markdown
+2025-12-22 12:52:58.804 [info] request done: requestId: [44b7e97d-8f61-47ef-a8bd-e1473f891c8e] model deployment ID: []
+2025-12-22 12:52:58.804 [info] ccreq:c84e48bf.copilotmd | unknown | copilot-nes-oct | 570ms | [XtabProvider]
+2025-12-22 12:52:58.940 [info] [fetchCompletions] Request 6215dc21-3f4a-473a-b5e5-27785153df3e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 340.7855290000007ms
+2025-12-22 12:52:59.036 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-22 12:52:59.316 [info] [fetchCompletions] Request 41c658a9-ab91-42cb-8296-acdd03ca8637 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 273.6472250000006ms
+2025-12-22 12:52:59.367 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-22 12:52:59.564 [info] request done: requestId: [5f6f9b9f-557a-49f4-a786-b2c18a943a96] model deployment ID: []
+2025-12-22 12:52:59.744 [info] [fetchCompletions] Request 48dfe78b-1a77-452e-bfd8-6c98146027d6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 313.92266299999756ms
+2025-12-22 12:52:59.845 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-22 12:53:00.224 [info] [fetchCompletions] Request cc223a84-166c-4f9e-82c4-0ccff7c70548 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 291.0725209999946ms
+2025-12-22 12:53:00.318 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-22 12:53:02.158 [info] message 0 returned. finish reason: [stop]
+2025-12-22 12:53:02.158 [info] request done: requestId: [d61867e2-b0a7-435d-9d54-7c7460dd283c] model deployment ID: []
+2025-12-22 12:53:02.159 [info] ccreq:8ac2c9b7.copilotmd | success | copilot-nes-oct | 573ms | [XtabProvider]
+2025-12-22 12:53:03.159 [info] ccreq:b4ff0b29.copilotmd | markdown

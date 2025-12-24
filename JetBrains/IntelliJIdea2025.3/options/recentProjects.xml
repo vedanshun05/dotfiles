@@ -1,0 +1,48 @@
+<application>
+  <component name="RecentProjectsManager">
+    <option name="additionalInfo">
+      <map>
+        <entry key="$USER_HOME$/Downloads/Antigravity">
+          <value>
+            <RecentProjectMetaInfo displayName="Antigravity">
+              <option name="buildTimestamp" value="1765240537000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="8" />
+              </option>
+              <option name="projectOpenTimestamp" value="1765240537000" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/.cache/JetBrains/IntelliJIdea2025.3/demo/IdeaLearningProject">
+          <value>
+            <RecentProjectMetaInfo frameTitle="IdeaLearningProject" hidden="true" projectWorkspaceId="36izZGrFAr2flUMBp2S6hzoZr67">
+              <option name="activationTimestamp" value="1765504299903" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="IU-253.28294.334" />
+              <option name="buildTimestamp" value="1764949020000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="0" />
+              </option>
+              <frame x="6" y="45" width="1906" height="1028" />
+              <option name="productionCode" value="IU" />
+              <option name="projectOpenTimestamp" value="1765504233755" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/Work/Term 6/Intro To Spring Boot/SpringBoot-RideShare">
+          <value>
+            <RecentProjectMetaInfo opened="true" projectWorkspaceId="36ze4xHs8yZPbAY51KzDcrqOyn4">
+              <option name="activationTimestamp" value="1766020510952" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="IU-253.28294.334" />
+              <option name="buildTimestamp" value="1764949020000" />
+              <option name="productionCode" value="IU" />
+              <option name="projectOpenTimestamp" value="1766013640150" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="lastOpenedProject" value="$USER_HOME$/Work/Term 6/Intro To Spring Boot/SpringBoot-RideShare" />
+  </component>
+</application>

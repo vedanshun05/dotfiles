@@ -1,0 +1,14 @@
+2025/12/18-05:24:55.905 2c549 Creating DB /home/vedu/.config/MongoDB Compass/Local Storage/leveldb since it was missing.
+2025/12/18-05:24:55.950 2c549 Reusing MANIFEST /home/vedu/.config/MongoDB Compass/Local Storage/leveldb/MANIFEST-000001
+2025/12/18-05:59:58.144 2c548 Level-0 table #5: started
+2025/12/18-05:59:58.171 2c548 Level-0 table #5: 15910 bytes OK
+2025/12/18-05:59:58.186 2c548 Delete type=0 #3
+2025/12/18-06:32:58.139 2c549 Level-0 table #7: started
+2025/12/18-06:32:58.222 2c549 Level-0 table #7: 15558 bytes OK
+2025/12/18-06:32:58.237 2c549 Delete type=0 #4
+2025/12/18-07:05:58.134 2c549 Level-0 table #9: started
+2025/12/18-07:05:58.153 2c549 Level-0 table #9: 15555 bytes OK
+2025/12/18-07:05:58.168 2c549 Delete type=0 #6
+2025/12/18-07:38:58.139 2c549 Level-0 table #11: started
+2025/12/18-07:38:58.152 2c549 Level-0 table #11: 15556 bytes OK
+2025/12/18-07:38:58.166 2c549 Delete type=0 #8

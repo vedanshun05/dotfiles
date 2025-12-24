@@ -1,0 +1,104 @@
+2025-12-24 09:56:01.280 [info] [main] Log level: Info
+2025-12-24 09:56:01.280 [info] [main] Validating found git in: "git"
+2025-12-24 09:56:01.280 [info] [main] Using git "2.52.0" from "git"
+2025-12-24 09:56:01.280 [info] [Model][doInitialScan] Initial repository scan started
+2025-12-24 09:56:01.280 [info] > git rev-parse --show-toplevel [6ms]
+2025-12-24 09:56:01.280 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [2ms]
+2025-12-24 09:56:01.280 [info] [Model][openRepository] Opened repository (path): /home/vedu/.config/hypr
+2025-12-24 09:56:01.280 [info] [Model][openRepository] Opened repository (real path): /home/vedu/.config/hypr
+2025-12-24 09:56:01.280 [info] [Model][openRepository] Opened repository (kind): repository
+2025-12-24 09:56:01.287 [info] > git rev-parse --show-toplevel [1ms]
+2025-12-24 09:56:01.288 [info] > git config --get commit.template [5ms]
+2025-12-24 09:56:01.296 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [4ms]
+2025-12-24 09:56:01.298 [info] [Model][openRepository] Opened repository (path): /home/vedu/.config/hypr/hyprbars-styles
+2025-12-24 09:56:01.298 [info] [Model][openRepository] Opened repository (real path): /home/vedu/.config/hypr/hyprbars-styles
+2025-12-24 09:56:01.298 [info] [Model][openRepository] Opened repository (kind): repository
+2025-12-24 09:56:01.305 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/Main refs/remotes/Main [10ms]
+2025-12-24 09:56:01.306 [info] > git rev-parse --show-toplevel [1ms]
+2025-12-24 09:56:01.306 [info] > git config --get commit.template [4ms]
+2025-12-24 09:56:01.321 [info] > git status -z -uall [4ms]
+2025-12-24 09:56:01.322 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [9ms]
+2025-12-24 09:56:01.322 [info] > git rev-parse --show-toplevel [12ms]
+2025-12-24 09:56:01.324 [info] [Model][doInitialScan] Initial repository scan completed - repositories (2), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-12-24 09:56:01.328 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/vedu/.config/hypr/hyprbars-styles/.git/refs/remotes/origin/main'
+2025-12-24 09:56:01.328 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]
+2025-12-24 09:56:01.342 [info] > git rev-parse refs/remotes/origin/main [14ms]
+2025-12-24 09:56:01.351 [info] > git status -z -uall [7ms]
+2025-12-24 09:56:01.352 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-12-24 09:56:01.357 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/Main refs/remotes/Main [16ms]
+2025-12-24 09:56:01.361 [info] > git config --get --local branch.Main.vscode-merge-base [2ms]
+2025-12-24 09:56:01.361 [warning] [Git][config] git config failed: Failed to execute git
+2025-12-24 09:56:01.364 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-12-24 09:56:01.367 [info] > git reflog Main --grep-reflog=branch: Created from *. [3ms]
+2025-12-24 09:56:01.370 [info] > git config --get --local branch.main.vscode-merge-base [4ms]
+2025-12-24 09:56:01.373 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [4ms]
+2025-12-24 09:56:01.373 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-12-24 09:56:01.373 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2025-12-24 09:56:01.387 [info] > git merge-base refs/heads/Main refs/remotes/origin/Main [10ms]
+2025-12-24 09:56:01.391 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [18ms]
+2025-12-24 09:56:01.395 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% ac170f9c593c484871d12912eae53630d2cca04f...refs/remotes/origin/Main -- [4ms]
+2025-12-24 09:56:01.396 [info] > git merge-base refs/heads/main refs/remotes/origin/main [2ms]
+2025-12-24 09:56:01.404 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% ccaf427a6a379196aa32b34d271dec7c1c6cbc05...refs/remotes/origin/main -- [5ms]
+2025-12-24 09:56:01.852 [info] > git config --get commit.template [100ms]
+2025-12-24 09:56:01.852 [info] > git config --get commit.template [103ms]
+2025-12-24 09:56:01.871 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-12-24 09:56:01.875 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/vedu/.config/hypr/hyprbars-styles/.git/refs/remotes/origin/main'
+2025-12-24 09:56:01.875 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/Main refs/remotes/Main [6ms]
+2025-12-24 09:56:01.876 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-12-24 09:56:01.882 [info] > git status -z -uall [3ms]
+2025-12-24 09:56:01.929 [info] > git status -z -uall [8ms]
+2025-12-24 09:56:01.930 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [48ms]
+2025-12-24 09:56:01.939 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2025-12-24 09:56:02.055 [info] > git config --get commit.template [40ms]
+2025-12-24 09:56:02.055 [info] > git config --get commit.template [43ms]
+2025-12-24 09:56:02.074 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/Main refs/remotes/Main [3ms]
+2025-12-24 09:56:02.074 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-12-24 09:56:02.078 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/vedu/.config/hypr/hyprbars-styles/.git/refs/remotes/origin/main'
+2025-12-24 09:56:02.083 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-12-24 09:56:02.096 [info] > git status -z -uall [10ms]
+2025-12-24 09:56:02.096 [info] > git status -z -uall [3ms]
+2025-12-24 09:56:02.097 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-12-24 09:56:02.100 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [10ms]
+2025-12-24 09:56:10.477 [info] [main] Log level: Info
+2025-12-24 09:56:10.477 [info] [main] Validating found git in: "git"
+2025-12-24 09:56:10.477 [info] [main] Using git "2.52.0" from "git"
+2025-12-24 09:56:10.477 [info] [Model][doInitialScan] Initial repository scan started
+2025-12-24 09:56:10.477 [info] > git rev-parse --show-toplevel [9ms]
+2025-12-24 09:56:10.477 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-24 09:56:10.477 [info] > git rev-parse --show-toplevel [3ms]
+2025-12-24 09:56:10.477 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-24 09:56:10.479 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-12-24 09:56:10.922 [info] > git rev-parse --show-toplevel [8ms]
+2025-12-24 09:56:10.922 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-24 09:56:10.967 [info] > git rev-parse --show-toplevel [2ms]
+2025-12-24 09:56:10.967 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-24 09:56:11.777 [info] > git rev-parse --show-toplevel [1ms]
+2025-12-24 09:56:11.777 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-24 09:56:28.162 [info] > git rev-parse --show-toplevel [3ms]
+2025-12-24 09:56:28.162 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-24 09:56:57.838 [info] > git rev-parse --show-toplevel [1ms]
+2025-12-24 09:56:57.838 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-24 09:58:03.438 [info] [main] Log level: Info
+2025-12-24 09:58:03.438 [info] [main] Validating found git in: "git"
+2025-12-24 09:58:03.438 [info] [main] Using git "2.52.0" from "git"
+2025-12-24 09:58:03.438 [info] [Model][doInitialScan] Initial repository scan started
+2025-12-24 09:58:03.438 [info] > git rev-parse --show-toplevel [10ms]
+2025-12-24 09:58:03.438 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-24 09:58:03.438 [info] > git rev-parse --show-toplevel [1ms]
+2025-12-24 09:58:03.438 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-24 09:58:03.440 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-12-24 09:58:03.840 [info] > git rev-parse --show-toplevel [140ms]
+2025-12-24 09:58:03.840 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-24 09:58:04.753 [info] > git rev-parse --show-toplevel [1ms]
+2025-12-24 09:58:04.753 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).

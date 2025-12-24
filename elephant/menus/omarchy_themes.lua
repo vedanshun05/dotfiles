@@ -1,0 +1,1 @@
+/home/vedu/.local/share/omarchy/default/elephant/omarchy_themes.lua

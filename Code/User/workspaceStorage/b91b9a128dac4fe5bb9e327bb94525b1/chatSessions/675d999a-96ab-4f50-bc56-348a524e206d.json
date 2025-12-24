@@ -1,0 +1,346 @@
+{
+  "version": 3,
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "request_fdd49dcb-2367-423e-b91d-cb1f25851678",
+      "message": {
+        "text": "how to use this",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 15
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 16
+            },
+            "text": "how to use this",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": [
+          {
+            "kind": "directory",
+            "id": "file:///home/vedu/.config/hypr/shaders",
+            "value": {
+              "$mid": 1,
+              "fsPath": "/home/vedu/.config/hypr/shaders",
+              "external": "file:///home/vedu/.config/hypr/shaders",
+              "path": "/home/vedu/.config/hypr/shaders",
+              "scheme": "file"
+            },
+            "name": "shaders"
+          }
+        ]
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "value": "These are GLSL shaders for Hyprland, the Wayland compositor. Here's how to use them:\n\n## Basic Usage\n\n1. **Apply a shader to your screen:**\n   ```bash\n   hyprctl keyword decoration:screen_shader /home/vedu/.config/hypr/shaders/shader-name.glsl\n   ```\n\n2. **Remove the shader:**\n   ```bash\n   hyprctl keyword decoration:screen_shader [[EMPTY]]\n   ```\n\n## Configuration File\n\nAdd to your ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/hypr/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/hypr/hyprland.conf",
+            "external": "file:///home/vedu/.config/hypr/hyprland.conf",
+            "path": "/home/vedu/.config/hypr/hyprland.conf",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": ":\n\n````conf\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/hypr/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "external": "file:///home/vedu/.config/hypr/hyprland.conf",
+            "path": "/home/vedu/.config/hypr/hyprland.conf",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "decoration {\n    screen_shader = /home/vedu/.config/hypr/shaders/shader-name.glsl\n}\n````\n\n## Keybindings\n\nYou can create keybindings to toggle shaders:\n\n````conf\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/hypr/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "external": "file:///home/vedu/.config/hypr/hyprland.conf",
+            "path": "/home/vedu/.config/hypr/hyprland.conf",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "# Apply blue light filter\nbind = SUPER, F9, exec, hyprctl keyword decoration:screen_shader ~/.config/hypr/shaders/blue-light-reduce.glsl\n\n# Remove shader\nbind = SUPER, F10, exec, hyprctl keyword decoration:screen_shader \"[[EMPTY]]\"\n````\n\n## Popular Shaders\n\n- **blue-light-reduce.glsl** - Night mode\n- **grayscale.glsl** - Black and white\n- **crt-*.glsl** - Retro CRT effects\n- **reading-mode.glsl** - Easy on eyes\n- **cyberpunk-neon.glsl** - Aesthetic effects\n- **matrix-rain.glsl** - Matrix-style overlay\n\nThe shaders apply visual effects to your entire screen in real-time.",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/hypr/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.0",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1765830296321,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_3a1192bb-4d7b-4275-8d18-05ad0e780e8f",
+      "result": {
+        "timings": {
+          "firstProgress": 2105,
+          "totalElapsed": 7747
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "decoration {\n    screen_shader = /home/vedu/.config/hypr/shaders/shader-name.glsl\n}\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/home/vedu/.config/hypr/hyprland.conf",
+                "scheme": "file"
+              },
+              "language": "conf",
+              "markdownBeforeBlock": "These are GLSL shaders for Hyprland, the Wayland compositor. Here's how to use them:\n\n## Basic Usage\n\n1. **Apply a shader to your screen:**\n   ```bash\n   hyprctl keyword decoration:screen_shader /home/vedu/.config/hypr/shaders/shader-name.glsl\n   ```\n\n2. **Remove the shader:**\n   ```bash\n   hyprctl keyword decoration:screen_shader [[EMPTY]]\n   ```\n\n## Configuration File\n\nAdd to your :\n\n"
+            },
+            {
+              "code": "# Apply blue light filter\nbind = SUPER, F9, exec, hyprctl keyword decoration:screen_shader ~/.config/hypr/shaders/blue-light-reduce.glsl\n\n# Remove shader\nbind = SUPER, F10, exec, hyprctl keyword decoration:screen_shader \"[[EMPTY]]\"\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/home/vedu/.config/hypr/hyprland.conf",
+                "scheme": "file"
+              },
+              "language": "conf",
+              "markdownBeforeBlock": "\n## Keybindings\n\nYou can create keybindings to toggle shaders:\n\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "These are GLSL shaders for Hyprland, the Wayland compositor. Here's how to use them:\n\n## Basic Usage\n\n1. **Apply a shader to your screen:**\n   ```bash\n   hyprctl keyword decoration:screen_shader /home/vedu/.config/hypr/shaders/shader-name.glsl\n   ```\n\n2. **Remove the shader:**\n   ```bash\n   hyprctl keyword decoration:screen_shader [[EMPTY]]\n   ```\n\n## Configuration File\n\nAdd to your `hyprland.conf`:\n\n````conf\n# filepath: /home/vedu/.config/hypr/hyprland.conf\ndecoration {\n    screen_shader = /home/vedu/.config/hypr/shaders/shader-name.glsl\n}\n````\n\n## Keybindings\n\nYou can create keybindings to toggle shaders:\n\n````conf\n# filepath: /home/vedu/.config/hypr/hyprland.conf\n# Apply blue light filter\nbind = SUPER, F9, exec, hyprctl keyword decoration:screen_shader ~/.config/hypr/shaders/blue-light-reduce.glsl\n\n# Remove shader\nbind = SUPER, F10, exec, hyprctl keyword decoration:screen_shader \"[[EMPTY]]\"\n````\n\n## Popular Shaders\n\n- **blue-light-reduce.glsl** - Night mode\n- **grayscale.glsl** - Black and white\n- **crt-*.glsl** - Retro CRT effects\n- **reading-mode.glsl** - Easy on eyes\n- **cyberpunk-neon.glsl** - Aesthetic effects\n- **matrix-rain.glsl** - Matrix-style overlay\n\nThe shaders apply visual effects to your entire screen in real-time.",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "c34f1244-c7b0-492a-b392-698049d07343"
+            }
+          ],
+          "modelMessageId": "8cbcef95-f258-40fd-9e0a-d6e4fce39df4",
+          "responseId": "c1574604-729b-4719-af50-92e8b318d392",
+          "sessionId": "3edf9c57-6f88-4d7f-8db2-41c10d47323c",
+          "agentId": "github.copilot.default"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-1ddde7e1-bd9f-4636-b70d-8d11c7677bdf"
+        },
+        {
+          "suggestionId": "sgt-b5b804c8-a14d-460c-bf64-1f53adebc0ca"
+        },
+        {
+          "suggestionId": "sgt-d389b3b8-8370-4af8-b9a6-5ad0dcfaef3d"
+        },
+        {
+          "suggestionId": "sgt-40bb9393-1d14-4b5d-b2d4-8a835ab5ead4"
+        }
+      ],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1765830305707
+      },
+      "contentReferences": [
+        {
+          "kind": "reference",
+          "reference": {
+            "variableName": "shaders"
+          }
+        }
+      ],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    }
+  ],
+  "sessionId": "675d999a-96ab-4f50-bc56-348a524e206d",
+  "creationDate": 1765525653831,
+  "lastMessageDate": 1765830296322,
+  "customTitle": "Using GLSL shaders in Hyprland",
+  "hasPendingEdits": false,
+  "contrib": {
+    "chatDynamicVariableModel": []
+  },
+  "attachments": [],
+  "mode": {
+    "id": "agent",
+    "kind": "agent"
+  },
+  "selectedModel": {
+    "identifier": "copilot/claude-sonnet-4.5",
+    "metadata": {
+      "extension": {
+        "value": "GitHub.copilot-chat",
+        "_lower": "github.copilot-chat"
+      },
+      "id": "claude-sonnet-4.5",
+      "vendor": "copilot",
+      "name": "Claude Sonnet 4.5",
+      "family": "claude-sonnet-4.5",
+      "detail": "1x",
+      "tooltip": "Claude Sonnet 4.5 (claude-sonnet-4.5) is counted at a 1x rate.",
+      "version": "claude-sonnet-4.5",
+      "maxInputTokens": 127805,
+      "maxOutputTokens": 16000,
+      "auth": {
+        "providerLabel": "GitHub Copilot Chat",
+        "accountLabel": "vedanshun05"
+      },
+      "isDefault": false,
+      "isUserSelectable": true,
+      "modelPickerCategory": {
+        "label": "Premium Models",
+        "order": 1
+      },
+      "capabilities": {
+        "vision": true,
+        "toolCalling": true,
+        "agentMode": true
+      }
+    }
+  },
+  "inputText": "",
+  "selections": [
+    {
+      "startLineNumber": 1,
+      "startColumn": 1,
+      "endLineNumber": 1,
+      "endColumn": 1,
+      "selectionStartLineNumber": 1,
+      "selectionStartColumn": 1,
+      "positionLineNumber": 1,
+      "positionColumn": 1
+    }
+  ]
+}

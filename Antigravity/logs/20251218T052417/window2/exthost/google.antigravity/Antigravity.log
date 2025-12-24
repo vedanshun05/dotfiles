@@ -1,0 +1,228 @@
+2025-12-18 05:24:20.423 [info] 2025/12/18 05:24:20 maxprocs: Leaving GOMAXPROCS=16: CPU quota undefined
+2025-12-18 05:24:20.485 [info] I1218 05:24:20.485353 180356 server.go:1137] Starting language server process with pid 180356
+2025-12-18 05:24:20.486 [info] I1218 05:24:20.485423 180356 server.go:279] Setting GOMAXPROCS to 4
+2025-12-18 05:24:20.488 [info] I1218 05:24:20.488426 180356 server.go:498] Language server will attempt to listen on host 127.0.0.1
+2025-12-18 05:24:20.488 [info] I1218 05:24:20.488635 180356 server.go:513] Language server listening on random port at 46345 for HTTPS
+2025-12-18 05:24:20.488 [info] I1218 05:24:20.488660 180356 server.go:520] Language server listening on random port at 34101 for HTTP
+2025-12-18 05:24:20.857 [info] I1218 05:24:20.857199 180356 server.go:491] Created extension server client at port 40617
+2025-12-18 05:24:20.876 [info] W1218 05:24:20.875967 180356 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-12-18 05:24:20.904 [info] W1218 05:24:20.902876 180356 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-12-18 05:24:20.924 [info] (Antigravity) 2025-12-18 05:24:20.924 [INFO]: Language server started
+2025-12-18 05:24:20.929 [info] I1218 05:24:20.928672 180356 server.go:1465] initialized server successfully
+2025-12-18 05:24:21.003 [info] (Antigravity) 2025-12-18 05:24:21.003 [INFO]: LS lspClient started successfully
+2025-12-18 05:24:21.040 [info] 2025/12/18 05:24:21 http2: server: error reading preface from client 127.0.0.1:49214: read tcp 127.0.0.1:46345->127.0.0.1:49214: read: connection reset by peer
+2025-12-18 05:24:21.040 [info] 2025/12/18 05:24:21 http2: server: error reading preface from client 127.0.0.1:49204: read tcp 127.0.0.1:46345->127.0.0.1:49204: read: connection reset by peer
+2025-12-18 05:24:24.420 [info] E1218 05:24:24.418918 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.420 [info] E1218 05:24:24.419463 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.420 [info] E1218 05:24:24.419929 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.421 [info] E1218 05:24:24.421703 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.422 [info] E1218 05:24:24.422732 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.424 [info] E1218 05:24:24.423989 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.425 [info] E1218 05:24:24.425306 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.426 [info] E1218 05:24:24.426380 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.427 [info] E1218 05:24:24.427166 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.427 [info] E1218 05:24:24.427735 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.428 [info] E1218 05:24:24.428169 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.428 [info] E1218 05:24:24.428646 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.429 [info] E1218 05:24:24.428984 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.429 [info] E1218 05:24:24.429306 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.430 [info] E1218 05:24:24.429723 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.430 [info] E1218 05:24:24.430166 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.430 [info] E1218 05:24:24.430515 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.431 [info] E1218 05:24:24.431231 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.432 [info] E1218 05:24:24.431768 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.432 [info] E1218 05:24:24.432206 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.432 [info] E1218 05:24:24.432656 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.433 [info] E1218 05:24:24.433168 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.433 [info] E1218 05:24:24.433641 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.434 [info] E1218 05:24:24.434159 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.434 [info] E1218 05:24:24.434528 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.434 [info] E1218 05:24:24.434903 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.435 [info] E1218 05:24:24.435323 180356 log.go:354] document not found in cache
+2025-12-18 05:24:24.435 [info] E1218 05:24:24.435626 180356 log.go:354] document not found in cache
+2025-12-18 05:33:18.901 [info] E1218 05:33:18.900939 180356 repo.go:347] failed to create patch for untracked file target/classes/org/example/rideshare/config/JwtFilter.class: bytes are not valid utf8
+2025-12-18 05:33:18.901 [info] E1218 05:33:18.900994 180356 repo.go:347] failed to create patch for untracked file target/classes/org/example/rideshare/config/OpenApiConfig.class: bytes are not valid utf8
+2025-12-18 05:33:18.901 [info] E1218 05:33:18.901022 180356 repo.go:347] failed to create patch for untracked file target/classes/org/example/rideshare/controller/AnalyticsController.class: bytes are not valid utf8
+2025-12-18 05:33:18.901 [info] E1218 05:33:18.901286 180356 repo.go:347] failed to create patch for untracked file target/classes/org/example/rideshare/service/AnalyticsService.class: bytes are not valid utf8
+2025-12-18 05:33:18.901 [info] E1218 05:33:18.901316 180356 repo.go:347] failed to create patch for untracked file target/classes/org/example/rideshare/service/UserService.class: bytes are not valid utf8
+2025-12-18 05:33:18.902 [info] E1218 05:33:18.902726 180356 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2025-12-18 05:33:18.924 [info] I1218 05:33:18.923960 180356 planner_generator.go:272] Requesting planner with 3 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:33:23.348 [info] I1218 05:33:23.348088 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4c96fda3082fdeff
+2025-12-18 05:33:29.423 [info] E1218 05:33:29.423776 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:33:32.885 [info] E1218 05:33:32.885745 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 05:33:34.638 [info] E1218 05:33:34.638027 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 05:33:34.689 [info] E1218 05:33:34.689791 180356 log.go:354] argument order was not respected: [PathsToReview BlockedOnUser] vs [BlockedOnUser ConfidenceJustification ConfidenceScore Message PathsToReview]
+2025-12-18 05:33:37.336 [info] I1218 05:33:37.336531 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1d874610bcee209f
+2025-12-18 05:33:38.215 [info] E1218 05:33:38.214162 180356 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2025-12-18 05:33:38.232 [info] I1218 05:33:38.232082 180356 planner_generator.go:272] Requesting planner with 9 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:33:42.251 [info] I1218 05:33:42.251429 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x948ce59929b0fda
+2025-12-18 05:33:42.715 [info] E1218 05:33:42.715268 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:33:44.693 [info] E1218 05:33:44.688481 180356 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2025-12-18 05:33:44.745 [info] I1218 05:33:44.745328 180356 planner_generator.go:272] Requesting planner with 14 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:33:49.498 [info] I1218 05:33:49.497759 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xc91229a518df6e90
+2025-12-18 05:33:50.822 [info] E1218 05:33:50.822314 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:33:53.002 [info] E1218 05:33:53.002531 180356 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2025-12-18 05:33:53.065 [info] I1218 05:33:53.065053 180356 planner_generator.go:272] Requesting planner with 20 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:33:58.058 [info] I1218 05:33:58.058301 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xda6ad515886b0209
+2025-12-18 05:34:03.449 [info] E1218 05:34:03.449190 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:34:04.678 [info] E1218 05:34:04.678085 180356 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2025-12-18 05:34:04.823 [info] I1218 05:34:04.822900 180356 planner_generator.go:272] Requesting planner with 25 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:34:09.406 [info] I1218 05:34:09.406475 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xacaa008f7707803d
+2025-12-18 05:34:09.407 [info] E1218 05:34:09.407768 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:34:09.876 [info] I1218 05:34:09.876767 180356 planner_generator.go:272] Requesting planner with 30 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:34:14.376 [info] I1218 05:34:14.376633 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x442e9b2f0aa04f74
+2025-12-18 05:34:36.320 [info] E1218 05:34:36.320615 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:34:37.277 [info] I1218 05:34:37.276898 180356 planner_generator.go:272] Requesting planner with 37 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:34:41.541 [info] I1218 05:34:41.541717 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xfb382657a018c95e
+2025-12-18 05:34:45.034 [info] E1218 05:34:45.034284 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:34:45.100 [info] I1218 05:34:45.100480 180356 planner_generator.go:272] Requesting planner with 40 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:34:49.835 [info] I1218 05:34:49.835468 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x157a93feba2bc553
+2025-12-18 05:35:04.275 [info] E1218 05:35:04.275474 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:35:05.197 [info] E1218 05:35:05.197360 180356 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2025-12-18 05:35:05.199 [info] E1218 05:35:05.199649 180356 log.go:362] error in fast apply fallback: applying fuzzy matches yielded no net diffs from the original
+2025-12-18 05:35:05.202 [info] E1218 05:35:05.200119 180356 log.go:362] error executing cascade step: CORTEX_STEP_TYPE_CODE_ACTION: Could not successfully apply any edits. Please review the file and try smaller edits that you are more confident about.: chunk 0: target content not found in file
+2025-12-18 05:35:05.211 [info] I1218 05:35:05.211300 180356 planner_generator.go:272] Requesting planner with 45 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:35:09.495 [info] I1218 05:35:09.495433 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xbdd37436ddbde4d8
+2025-12-18 05:35:15.268 [info] E1218 05:35:15.268201 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:35:16.557 [info] E1218 05:35:16.557706 180356 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2025-12-18 05:35:16.833 [info] I1218 05:35:16.833060 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x92ce2bd17057e544
+2025-12-18 05:35:16.843 [info] E1218 05:35:16.843081 180356 log.go:362] error in fast apply fallback: applying fuzzy matches yielded no net diffs from the original
+2025-12-18 05:35:16.844 [info] E1218 05:35:16.844688 180356 log.go:362] error executing cascade step: CORTEX_STEP_TYPE_CODE_ACTION: Could not successfully apply any edits. Please review the file and try smaller edits that you are more confident about.: chunk 0: target content not found in file
+2025-12-18 05:35:16.855 [info] I1218 05:35:16.855266 180356 planner_generator.go:272] Requesting planner with 50 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:35:21.349 [info] I1218 05:35:21.349171 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd5cf84fe121b7015
+2025-12-18 05:35:24.768 [info] E1218 05:35:24.767902 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:35:26.962 [info] E1218 05:35:26.961876 180356 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2025-12-18 05:35:36.386 [info] (Antigravity) 2025-12-18 05:35:36.385 [INFO]: [Terminal] Command completed: rm "src/main/java/org/example/rideshare/service/AuthService.java" "src/main/java/org/example/rideshare/service/CustomUserDetailsService.java" exit code 0
+2025-12-18 05:35:36.722 [info] E1218 05:35:36.722635 180356 log.go:354] document not found in cache
+2025-12-18 05:35:37.735 [info] I1218 05:35:37.735023 180356 planner_generator.go:272] Requesting planner with 54 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:35:42.133 [info] I1218 05:35:42.133455 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xc9a1fd712acb858a
+2025-12-18 05:35:43.634 [info] E1218 05:35:43.633962 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:35:45.446 [info] E1218 05:35:45.445881 180356 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2025-12-18 05:35:45.503 [info] I1218 05:35:45.502928 180356 planner_generator.go:272] Requesting planner with 59 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:35:50.046 [info] I1218 05:35:50.046463 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xdb49bab25633257a
+2025-12-18 05:35:53.782 [info] E1218 05:35:53.782300 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:36:00.484 [info] (Antigravity) 2025-12-18 05:36:00.483 [INFO]: [Terminal] Command completed: rm "src/main/java/org/example/rideshare/config/JwtAuthenticationFilter.java" exit code 0
+2025-12-18 05:36:02.434 [info] (Antigravity) 2025-12-18 05:36:02.434 [INFO]: [Terminal] Command completed: mvn clean compile exit code 127
+2025-12-18 05:36:02.495 [info] I1218 05:36:02.487003 180356 planner_generator.go:272] Requesting planner with 63 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:36:07.598 [info] I1218 05:36:07.597869 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xcac6122465434895
+2025-12-18 05:36:07.599 [info] E1218 05:36:07.599383 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:36:09.807 [info] E1218 05:36:09.807157 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 05:36:10.077 [info] I1218 05:36:10.077367 180356 planner_generator.go:272] Requesting planner with 67 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:36:14.428 [info] I1218 05:36:14.428820 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8164546db4ad09b1
+2025-12-18 05:36:17.081 [info] E1218 05:36:17.081174 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:36:18.823 [info] E1218 05:36:18.823318 180356 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2025-12-18 05:36:18.842 [info] E1218 05:36:18.842248 180356 log.go:354] argument order was not respected: [PathsToReview BlockedOnUser] vs [BlockedOnUser ConfidenceJustification ConfidenceScore Message PathsToReview]
+2025-12-18 05:39:37.005 [info] E1218 05:39:37.005047 180356 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2025-12-18 05:39:37.032 [info] I1218 05:39:37.032782 180356 planner_generator.go:272] Requesting planner with 73 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:39:41.631 [info] I1218 05:39:41.631467 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x6f8fc917d646f8ae
+2025-12-18 05:39:56.118 [info] E1218 05:39:56.118361 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:39:59.092 [info] E1218 05:39:59.092569 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 05:40:00.726 [info] E1218 05:40:00.726143 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 05:40:00.726 [info] E1218 05:40:00.726632 180356 log.go:354] argument order was not respected: [PathsToReview BlockedOnUser] vs [BlockedOnUser ConfidenceJustification ConfidenceScore Message PathsToReview]
+2025-12-18 05:40:02.872 [info] E1218 05:40:02.871763 180356 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2025-12-18 05:40:02.901 [info] I1218 05:40:02.901491 180356 planner_generator.go:272] Requesting planner with 79 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:40:07.344 [info] I1218 05:40:07.344338 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x76f170f597b413d5
+2025-12-18 05:40:21.381 [info] E1218 05:40:21.381557 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:40:27.364 [info] E1218 05:40:27.364733 180356 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2025-12-18 05:40:32.367 [info] E1218 05:40:32.366999 180356 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2025-12-18 05:40:32.367 [info] E1218 05:40:32.367915 180356 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2025-12-18 05:40:34.350 [info] E1218 05:40:34.350312 180356 interceptor.go:74] /exa.language_server_pb.LanguageServerService/AcknowledgeCascadeCodeEdit (unknown): no unacknowledged steps for file file:///home/vedu/Work/Term%206/Intro%20To%20Spring%20Boot/SpringBoot-RideShare/src/main/java/org/example/rideshare/config/JwtFilter.java
+2025-12-18 05:40:35.844 [info] E1218 05:40:35.844682 180356 interceptor.go:74] /exa.language_server_pb.LanguageServerService/AcknowledgeCascadeCodeEdit (unknown): no unacknowledged steps for file file:///home/vedu/Work/Term%206/Intro%20To%20Spring%20Boot/SpringBoot-RideShare/src/main/java/org/example/rideshare/controller/AuthController.java
+2025-12-18 05:40:36.401 [info] I1218 05:40:36.401161 180356 planner_generator.go:272] Requesting planner with 83 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:40:39.089 [info] I1218 05:40:39.088940 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x95c929e4618ec663
+2025-12-18 05:40:39.776 [info] I1218 05:40:39.776166 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x5d9d8613edb63241
+2025-12-18 05:40:40.737 [info] I1218 05:40:40.736844 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x5d51349545f6a46e
+2025-12-18 05:40:40.847 [info] I1218 05:40:40.847446 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4f005820a9def35e
+2025-12-18 05:40:46.889 [info] E1218 05:40:46.889379 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:40:46.955 [info] E1218 05:40:46.955403 180356 log.go:354] argument order was not respected: [PathsToReview BlockedOnUser] vs [BlockedOnUser ConfidenceJustification ConfidenceScore Message PathsToReview]
+2025-12-18 05:42:38.808 [info] E1218 05:42:38.807282 180356 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2025-12-18 05:42:38.832 [info] E1218 05:42:38.832549 180356 log.go:354] segment must have agent indices
+2025-12-18 05:42:38.834 [info] E1218 05:42:38.834311 180356 log.go:354] segment must have agent indices
+2025-12-18 05:42:38.840 [info] E1218 05:42:38.840388 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 05:42:38.861 [info] E1218 05:42:38.861183 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 05:42:38.863 [info] I1218 05:42:38.863692 180356 planner_generator.go:272] Requesting planner with 88 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:42:43.438 [info] I1218 05:42:43.438676 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xc0d4d45703070220
+2025-12-18 05:42:46.600 [info] E1218 05:42:46.599911 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:42:48.767 [info] E1218 05:42:48.767512 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 05:42:48.934 [info] E1218 05:42:48.934464 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 05:42:48.940 [info] E1218 05:42:48.939896 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 05:42:48.951 [info] E1218 05:42:48.951595 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 05:42:48.953 [info] I1218 05:42:48.953539 180356 planner_generator.go:272] Requesting planner with 91 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:42:53.841 [info] I1218 05:42:53.841508 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x3beec35ef4998e4a
+2025-12-18 05:43:00.884 [info] E1218 05:43:00.884261 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:43:02.751 [info] E1218 05:43:02.751688 180356 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2025-12-18 05:43:02.769 [info] E1218 05:43:02.769699 180356 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2025-12-18 05:43:04.275 [info] E1218 05:43:04.274967 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 05:43:04.283 [info] E1218 05:43:04.282874 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 05:43:04.293 [info] E1218 05:43:04.293108 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 05:43:04.296 [info] I1218 05:43:04.296272 180356 planner_generator.go:272] Requesting planner with 95 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 05:43:08.736 [info] I1218 05:43:08.736359 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x3b400adcfb5d9fa2
+2025-12-18 05:43:09.649 [info] E1218 05:43:09.649605 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 05:43:13.566 [info] E1218 05:43:13.565900 180356 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2025-12-18 05:43:14.723 [info] E1218 05:43:14.723760 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 05:43:16.393 [info] E1218 05:43:16.393532 180356 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2025-12-18 05:43:16.416 [info] E1218 05:43:16.416330 180356 log.go:354] argument order was not respected: [PathsToReview BlockedOnUser] vs [BlockedOnUser ConfidenceJustification ConfidenceScore Message PathsToReview]
+2025-12-18 05:43:16.430 [info] E1218 05:43:16.430260 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:11:01.789 [info] E1218 06:11:01.788422 180356 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2025-12-18 06:11:01.815 [info] E1218 06:11:01.815190 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:11:01.828 [info] E1218 06:11:01.827878 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:11:01.831 [info] I1218 06:11:01.831178 180356 planner_generator.go:272] Requesting planner with 103 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 06:11:07.425 [info] I1218 06:11:07.425756 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd377037a11266b75
+2025-12-18 06:11:17.682 [info] E1218 06:11:17.682406 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 06:11:21.524 [info] E1218 06:11:21.524696 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 06:11:22.993 [info] E1218 06:11:22.993177 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 06:11:23.060 [info] E1218 06:11:23.059861 180356 log.go:354] argument order was not respected: [PathsToReview BlockedOnUser] vs [BlockedOnUser ConfidenceJustification ConfidenceScore Message PathsToReview]
+2025-12-18 06:11:23.073 [info] E1218 06:11:23.072873 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:11:26.259 [info] E1218 06:11:26.259431 180356 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2025-12-18 06:11:26.279 [info] E1218 06:11:26.278908 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:11:26.291 [info] E1218 06:11:26.291551 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:11:26.293 [info] I1218 06:11:26.293480 180356 planner_generator.go:272] Requesting planner with 110 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 06:11:32.311 [info] I1218 06:11:32.311689 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x3fbafa4239af98c3
+2025-12-18 06:11:35.849 [info] E1218 06:11:35.849461 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 06:11:36.034 [info] E1218 06:11:36.034739 180356 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2025-12-18 06:11:39.230 [info] E1218 06:11:39.230098 180356 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2025-12-18 06:11:41.260 [info] E1218 06:11:41.259847 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:11:41.264 [info] E1218 06:11:41.264234 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:11:41.272 [info] E1218 06:11:41.272605 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:11:41.281 [info] I1218 06:11:41.281136 180356 planner_generator.go:272] Requesting planner with 114 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 06:11:46.293 [info] I1218 06:11:46.293534 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x89a99cc0868ecf2f
+2025-12-18 06:11:47.355 [info] E1218 06:11:47.355803 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 06:11:48.668 [info] E1218 06:11:48.668145 180356 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2025-12-18 06:11:48.689 [info] E1218 06:11:48.688618 180356 log.go:354] argument order was not respected: [PathsToReview BlockedOnUser] vs [BlockedOnUser ConfidenceJustification ConfidenceScore Message PathsToReview]
+2025-12-18 06:11:50.678 [info] E1218 06:11:50.678179 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:13:15.846 [info] E1218 06:13:15.846249 180356 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2025-12-18 06:13:15.876 [info] E1218 06:13:15.876222 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:13:15.889 [info] E1218 06:13:15.889369 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:13:15.891 [info] I1218 06:13:15.891555 180356 planner_generator.go:272] Requesting planner with 120 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 06:13:21.031 [info] I1218 06:13:21.030903 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x9c33af24dd7e2c5e
+2025-12-18 06:13:27.061 [info] E1218 06:13:27.061533 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 06:13:31.662 [info] E1218 06:13:31.661964 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 06:13:32.799 [info] E1218 06:13:32.799745 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 06:13:32.855 [info] E1218 06:13:32.855422 180356 log.go:354] argument order was not respected: [PathsToReview BlockedOnUser] vs [BlockedOnUser ConfidenceJustification ConfidenceScore Message PathsToReview]
+2025-12-18 06:13:32.866 [info] E1218 06:13:32.866014 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:13:34.967 [info] E1218 06:13:34.967136 180356 log.go:354] encountered conflicting override on experiment: cascade-knowledge-config
+2025-12-18 06:13:34.988 [info] E1218 06:13:34.988799 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:13:35.005 [info] E1218 06:13:35.005675 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:13:35.008 [info] I1218 06:13:35.008167 180356 planner_generator.go:272] Requesting planner with 127 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 06:13:40.128 [info] I1218 06:13:40.127878 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x7fa2b881747d6efd
+2025-12-18 06:13:43.538 [info] E1218 06:13:43.538437 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 06:13:48.174 [info] E1218 06:13:48.173976 180356 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2025-12-18 06:13:48.232 [info] E1218 06:13:48.232533 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 06:13:49.767 [info] E1218 06:13:49.767335 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:13:49.771 [info] E1218 06:13:49.771392 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:13:49.782 [info] E1218 06:13:49.782396 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:13:49.785 [info] I1218 06:13:49.785229 180356 planner_generator.go:272] Requesting planner with 131 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 06:13:54.086 [info] I1218 06:13:54.086147 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x51b6f46e8dddd5b8
+2025-12-18 06:13:55.021 [info] E1218 06:13:55.021069 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 06:13:57.008 [info] E1218 06:13:57.008218 180356 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile]
+2025-12-18 06:13:59.463 [info] E1218 06:13:59.463560 180356 log.go:354] argument order was not respected: [TargetFile] vs [CodeMarkdownLanguage Complexity Description Instruction ReplacementChunks TargetFile]
+2025-12-18 06:13:59.494 [info] E1218 06:13:59.494123 180356 log.go:354] argument order was not respected: [TargetFile Overwrite] vs [ArtifactMetadata CodeContent Complexity Description EmptyFile IsArtifact Overwrite TargetFile]
+2025-12-18 06:13:59.603 [info] E1218 06:13:59.603828 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:13:59.615 [info] E1218 06:13:59.615131 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:13:59.626 [info] E1218 06:13:59.626204 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens
+2025-12-18 06:13:59.628 [info] I1218 06:13:59.628340 180356 planner_generator.go:272] Requesting planner with 136 chat messages at model retry attempt 1 and API retry attempt 1
+2025-12-18 06:14:03.986 [info] I1218 06:14:03.985950 180356 http_helpers.go:125] URL: https://daily-cloudcode-pa.sandbox.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x9486ed57cca72c54
+2025-12-18 06:14:05.973 [info] E1218 06:14:05.973774 180356 log.go:354] argument order was not respected: [TaskName Mode PredictedTaskSize] vs [Mode PredictedTaskSize TaskName TaskStatus TaskSummary]
+2025-12-18 06:14:07.630 [info] E1218 06:14:07.630297 180356 log.go:354] argument order was not respected: [TargetFile] vs [AllowMultiple CodeMarkdownLanguage Complexity Description EndLine Instruction ReplacementContent StartLine TargetContent TargetFile TargetLintErrorIds]
+2025-12-18 06:14:07.688 [info] E1218 06:14:07.688832 180356 log.go:354] argument order was not respected: [PathsToReview BlockedOnUser] vs [BlockedOnUser ConfidenceJustification ConfidenceScore Message PathsToReview]
+2025-12-18 06:14:09.134 [info] E1218 06:14:09.133935 180356 log.go:354] Checkpoint summary was too long and was truncated to 7500 tokens

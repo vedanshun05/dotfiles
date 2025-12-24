@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "requesterUsername": "vedanshun05",
+  "requesterAvatarIconUri": {
+    "$mid": 1,
+    "path": "/u/162875850",
+    "scheme": "https",
+    "authority": "avatars.githubusercontent.com",
+    "query": "v=4"
+  },
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [],
+  "sessionId": "a9d9acba-a8b3-4403-a428-304ff1c3fbe2",
+  "creationDate": 1765528428478,
+  "isImported": false,
+  "lastMessageDate": 1765528428478
+}

@@ -1,0 +1,4 @@
+2025/12/13-22:47:35.063 30e3d Reusing MANIFEST /home/vedu/.config/chromium/Default/IndexedDB/https_chatgpt.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/13-22:47:35.063 30e3d Recovering log #10
+2025/12/13-22:47:35.064 30e3d Reusing old log /home/vedu/.config/chromium/Default/IndexedDB/https_chatgpt.com_0.indexeddb.leveldb/000010.log 
+2025/12/13-22:47:35.064 30e3d Delete type=2 #8

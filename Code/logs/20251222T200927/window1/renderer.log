@@ -1,0 +1,268 @@
+2025-12-22 20:09:28.256 [info] Started local extension host with pid 2235879.
+2025-12-22 20:09:28.953 [info] MCP Registry configured: https://api.mcp.github.com
+2025-12-22 20:09:29.105 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-12-22 20:09:29.353 [error] [Extension Host] (node:2235879) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-12-22 20:09:29.353 [error] [Extension Host] (node:2235879) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-12-22 20:09:29.779 [error] chatParticipant must be declared in package.json: claude-code
+2025-12-22 20:09:30.901 [info] [perf] Render performance baseline is 18ms
+2025-12-22 20:09:30.986 [error] Failed to fetch MCP registry providers Server returned 404
+2025-12-22 20:16:26.458 [info] Started local extension host with pid 2270492.
+2025-12-22 20:16:26.807 [warning] No search provider registered for scheme: file, waiting
+2025-12-22 20:16:27.051 [info] MCP Registry configured: https://api.mcp.github.com
+2025-12-22 20:16:27.159 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-12-22 20:16:27.512 [error] [Extension Host] (node:2270492) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-12-22 20:16:27.513 [error] [Extension Host] (node:2270492) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-12-22 20:16:27.910 [error] chatParticipant must be declared in package.json: claude-code
+2025-12-22 20:16:29.080 [info] [perf] Render performance baseline is 12ms
+2025-12-22 20:16:30.064 [error] Failed to fetch MCP registry providers Server returned 404
+2025-12-22 20:22:15.413 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 20:27:17.105 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 20:32:18.802 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 20:37:20.497 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 20:42:22.188 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 20:47:23.888 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 20:52:25.579 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 20:57:27.271 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 21:02:28.959 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 21:07:30.676 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 21:12:32.379 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 21:17:34.081 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 21:22:35.778 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 21:27:37.471 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 21:32:39.164 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 21:37:40.856 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 21:42:42.542 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 21:47:44.237 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 21:52:45.925 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 21:57:47.627 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 22:02:49.323 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 22:07:51.011 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 22:12:52.728 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 22:17:54.427 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 22:22:56.135 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 22:27:57.840 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 22:32:59.539 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 22:38:01.225 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 22:43:02.922 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 22:48:04.636 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 22:53:06.331 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 22:58:08.038 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 23:03:09.729 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 23:08:11.421 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 23:13:13.116 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 23:18:14.807 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 23:23:16.499 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 23:28:18.191 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 23:33:19.894 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 23:38:21.582 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 23:43:23.273 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 23:48:24.955 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 23:53:26.642 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-22 23:58:28.331 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 00:03:30.012 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 00:08:31.696 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 00:13:33.389 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 00:18:35.092 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 00:23:36.781 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 00:28:38.471 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 00:33:40.158 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 00:38:41.847 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 00:43:43.528 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 00:48:45.222 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 00:53:46.908 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 00:58:48.601 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 01:03:50.283 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 01:08:51.975 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 01:13:53.661 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 01:18:55.359 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 01:23:57.055 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 01:28:58.744 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 01:34:00.434 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 01:39:02.145 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 01:44:03.847 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 01:49:05.538 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 01:54:07.227 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 01:59:08.915 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 02:04:10.605 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 02:09:12.296 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 02:14:13.984 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 02:19:15.676 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 02:24:17.376 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 02:29:19.060 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 02:34:20.751 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 02:39:22.433 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 02:44:24.125 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 02:49:25.827 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 02:54:27.525 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 02:59:29.225 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 03:04:30.919 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 03:09:32.618 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 03:14:34.327 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 03:19:36.024 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 03:24:37.729 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 03:29:39.442 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 03:34:41.156 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 03:39:42.862 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 03:44:44.562 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 03:49:46.264 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 03:54:47.967 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 03:59:49.666 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 04:04:51.369 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 04:09:53.069 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 04:14:54.786 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 04:19:56.465 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 04:24:58.159 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 04:29:59.855 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 04:35:01.554 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 04:40:03.258 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 04:45:04.957 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 04:50:06.655 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 04:55:08.365 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 05:00:10.059 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 05:05:11.774 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 05:10:13.485 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 05:15:15.184 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 05:20:16.892 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 05:25:18.585 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 05:30:20.281 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 05:35:21.966 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 05:40:23.666 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 05:45:25.359 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 05:50:27.058 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 05:55:28.754 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 06:00:30.462 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 06:05:32.158 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 06:10:33.868 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 06:15:35.570 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 06:20:37.264 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 06:25:38.966 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 06:30:40.664 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 06:35:42.350 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 06:40:44.065 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 06:45:45.783 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 06:50:47.495 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 06:55:49.193 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 07:00:50.901 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 07:05:52.599 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 07:10:54.292 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 07:15:55.979 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 07:20:57.668 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 07:25:59.361 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 07:31:01.063 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 07:36:02.748 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 07:41:04.449 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 07:46:06.148 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 07:51:07.849 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 07:56:09.553 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 08:01:11.256 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 08:06:12.955 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 08:11:14.648 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 08:16:16.362 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 08:21:18.055 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 08:26:19.769 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 08:31:21.462 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 08:36:23.168 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 08:41:24.859 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 08:46:26.556 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 08:51:28.238 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 08:56:29.929 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 09:01:31.631 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 09:06:33.330 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 09:11:35.040 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 09:16:36.739 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 09:21:38.440 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 09:26:40.138 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 09:31:41.824 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 09:36:43.524 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 09:41:45.225 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 09:46:46.919 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 09:51:48.635 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 09:56:50.342 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 10:01:52.041 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 10:06:53.736 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 10:11:55.437 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 10:16:57.136 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 10:21:58.829 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 10:27:00.534 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 10:32:02.220 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 10:37:03.927 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 10:42:05.630 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 10:47:07.332 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 10:52:09.042 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 10:57:10.726 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 11:02:12.430 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 11:07:14.135 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 11:12:15.831 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 11:17:17.537 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 11:22:19.229 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 11:27:20.937 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 11:32:22.643 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 11:37:24.345 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 11:42:26.026 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 11:47:27.725 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 11:52:29.423 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 11:57:31.130 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 12:02:32.825 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 12:07:34.510 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 12:12:36.206 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 12:17:37.899 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 12:22:39.599 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 12:27:41.289 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 12:32:43.004 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 12:37:44.698 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 12:42:46.406 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 12:47:48.099 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 12:52:49.807 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 12:57:51.507 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 13:02:53.204 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 13:07:54.906 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 13:12:56.610 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 13:17:58.300 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 13:22:59.996 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 13:28:01.698 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 13:33:03.390 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 13:38:05.077 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 13:43:06.772 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 13:48:08.476 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 13:53:10.178 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 13:58:11.877 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 14:03:13.574 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 14:08:15.262 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 14:13:16.960 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 14:18:18.688 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 14:23:20.381 [error] An unknown error occurred. Please consult the log for more details.
+2025-12-23 14:26:35.776 [error] Canceled: Canceled
+    at new J1n (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3894:36200)
+    at zRt.U (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3894:40852)
+    at n.<computed>.o.charCodeAt.n.<computed> (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3894:38337)
+    at Rai.getSessions (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:603:74279)
+    at VKe.getSessions (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:603:71264)
+    at OQe.Jb (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:29935)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:27061
+    at Array.map (<anonymous>)
+    at OQe.Eb (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:27049)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:26956
+2025-12-23 14:26:35.783 [error] Canceled: Canceled
+    at new J1n (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3894:36200)
+    at zRt.U (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3894:40852)
+    at n.<computed>.o.charCodeAt.n.<computed> (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3894:38337)
+    at Rai.getSessions (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:603:74279)
+    at VKe.getSessions (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:603:71264)
+    at OQe.Jb (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:29935)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:27061
+    at Array.map (<anonymous>)
+    at OQe.Eb (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:27049)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:26956
+2025-12-23 14:26:35.783 [error] Canceled: Canceled
+    at new J1n (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3894:36200)
+    at zRt.U (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3894:40852)
+    at n.<computed>.o.charCodeAt.n.<computed> (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3894:38337)
+    at $As.getSessions (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:603:74279)
+    at VKe.getSessions (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:603:71264)
+    at OQe.Jb (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:29935)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:27061
+    at Array.map (<anonymous>)
+    at OQe.Eb (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:27049)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1231:26956

@@ -1,0 +1,19 @@
+2025-12-18 05:24:20.430 [info] 2025/12/18 05:24:20 maxprocs: Leaving GOMAXPROCS=16: CPU quota undefined
+2025-12-18 05:24:20.507 [info] I1218 05:24:20.507200 180370 server.go:1137] Starting language server process with pid 180370
+2025-12-18 05:24:20.507 [info] I1218 05:24:20.507252 180370 server.go:279] Setting GOMAXPROCS to 4
+2025-12-18 05:24:20.509 [info] I1218 05:24:20.509187 180370 server.go:498] Language server will attempt to listen on host 127.0.0.1
+2025-12-18 05:24:20.509 [info] I1218 05:24:20.509366 180370 server.go:513] Language server listening on random port at 37469 for HTTPS
+2025-12-18 05:24:20.509 [info] I1218 05:24:20.509385 180370 server.go:520] Language server listening on random port at 35897 for HTTP
+2025-12-18 05:24:20.858 [info] I1218 05:24:20.858686 180370 server.go:491] Created extension server client at port 35453
+2025-12-18 05:24:20.875 [info] W1218 05:24:20.875532 180370 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-12-18 05:24:20.923 [info] W1218 05:24:20.923077 180370 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-12-18 05:24:20.932 [info] (Antigravity) 2025-12-18 05:24:20.932 [INFO]: Language server started
+2025-12-18 05:24:20.936 [info] I1218 05:24:20.936087 180370 server.go:1465] initialized server successfully
+2025-12-18 05:24:21.029 [info] (Antigravity) 2025-12-18 05:24:21.029 [INFO]: LS lspClient started successfully
+2025-12-18 05:24:22.409 [info] E1218 05:24:22.406318 180370 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2025-12-18 05:24:42.656 [info] E1218 05:24:42.656063 180370 log.go:354] queryText was truncated because it was longer than the allowed byte length 1500
+2025-12-18 05:25:40.276 [info] I1218 05:25:40.270904 180370 server.go:1581] Exit requested on language server process 180370
+2025-12-18 05:25:40.277 [info] I1218 05:25:40.276857 180370 server.go:1546] Language server shutting down
+2025-12-18 05:25:40.295 [info] (Antigravity) 2025-12-18 05:25:40.295 [INFO]: Language server exited with code 0
+2025-12-18 05:25:40.295 [info] (Antigravity) 2025-12-18 05:25:40.295 [INFO]: Terminating language server process
+2025-12-18 05:25:40.295 [info] (Antigravity) 2025-12-18 05:25:40.295 [INFO]: Successfully terminated language server

@@ -1,0 +1,9 @@
+- [x] Fix StackOverflowError in authentication flow <!-- id: 0 -->
+    - [x] Remove redundant `AuthService` and `CustomUserDetailsService` <!-- id: 1 -->
+    - [x] Fix `SecurityConfig` recursion <!-- id: 2 -->
+- [x] Debug 403 Forbidden error <!-- id: 3 -->
+    - [x] Add logs to trace request <!-- id: 4 -->
+- [ ] Fix JWT Decoding Exception <!-- id: 5 -->
+    - [ ] Analyze `JwtUtil.java` key handling <!-- id: 6 -->
+    - [ ] Ensure secret key is correctly encoded or handled as bytes <!-- id: 7 -->
+- [ ] Verify login works <!-- id: 8 -->

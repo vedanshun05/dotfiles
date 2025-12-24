@@ -1,0 +1,38 @@
+2025-12-22 13:01:33.435 [info] [main] Log level: Info
+2025-12-22 13:01:33.435 [info] [main] Validating found git in: "/usr/bin/git"
+2025-12-22 13:01:33.435 [info] [main] Using git "2.52.0" from "/usr/bin/git"
+2025-12-22 13:01:33.435 [info] [Model][doInitialScan] Initial repository scan started
+2025-12-22 13:01:33.435 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-12-22 13:01:34.146 [info] > git config --get remote.origin.url [17ms]
+2025-12-22 13:01:34.381 [info] > git config --get remote.origin.url [4ms]
+2025-12-22 13:01:34.381 [info] > git log --skip=0 --max-count=1 --pretty=format:%H [9ms]
+2025-12-22 13:01:34.381 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-22 13:01:34.385 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [5ms]
+2025-12-22 13:01:34.385 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-22 13:01:34.436 [info] > git rev-parse --verify origin/main [44ms]
+2025-12-22 13:01:34.436 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-22 13:01:34.475 [info] > git rev-parse --verify origin/master [34ms]
+2025-12-22 13:01:34.475 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-22 13:01:34.502 [info] > git remote get-url --push origin [4ms]
+2025-12-22 13:01:34.502 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-22 13:01:34.503 [info] > git remote get-url --push origin [10ms]
+2025-12-22 13:01:34.503 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-22 13:01:34.503 [info] > git remote get-url --push origin [15ms]
+2025-12-22 13:01:34.503 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-22 13:01:34.503 [info] > git rev-parse --verify origin/develop [23ms]
+2025-12-22 13:01:34.503 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-22 13:01:34.512 [info] > git branch -r [5ms]
+2025-12-22 13:01:34.512 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-12-22 13:01:34.614 [info] > git config --get init.defaultBranch [98ms]
+2025-12-22 13:01:43.431 [info] > git config --global user.name [0ms]
+2025-12-22 13:01:43.437 [info] > git config --global user.email [1ms]
+2025-12-22 13:01:43.437 [info] [main] Stored git author name in global state: Vedanshu Nishad <vedanshun05@gmail.com>

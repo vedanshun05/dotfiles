@@ -1,0 +1,20 @@
+2025-12-21 11:39:20.064 [info] Using Cloud Code URL: https://daily-cloudcode-pa.sandbox.googleapis.com
+2025-12-21 11:39:20.064 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2025-12-21 11:39:20.064 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:35939
+2025-12-21 11:39:20.064 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9102/antigravity
+2025-12-21 11:39:20.124 [info] update#setState disabled
+2025-12-21 11:39:20.125 [info] update#ctor - updates are disabled by user preference
+2025-12-21 11:39:22.018 [info] AntigravityAuthMainService initialized
+2025-12-21 11:39:26.819 [info] Extension host with pid 527021 exited with code: 0, signal: unknown.
+2025-12-21 11:39:27.819 [error] Extension host with pid 527021 still exists, forcefully killing it...
+2025-12-21 11:39:28.815 [info] Extension host with pid 527315 exited with code: 0, signal: unknown.
+2025-12-21 11:39:29.816 [error] Extension host with pid 527315 still exists, forcefully killing it...
+2025-12-21 16:14:25.141 [error] [uncaught exception in main]: TypeError: fetch failed
+2025-12-21 16:14:25.145 [error] TypeError: fetch failed
+    at node:internal/deps/undici/undici:13510:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async KLe.s (file:///home/vedu/Downloads/Antigravity/resources/app/out/main.js:235:244169)
+    at async KLe.getUserAccountSettings (file:///home/vedu/Downloads/Antigravity/resources/app/out/main.js:235:245788)
+    at async Promise.all (index 2)
+    at async ILe.refreshUserStatus (file:///home/vedu/Downloads/Antigravity/resources/app/out/main.js:235:11221)
+2025-12-22 04:16:57.678 [error] [UtilityProcess type: ptyHost, pid: 527205]: crashed with code 15 and reason 'killed'

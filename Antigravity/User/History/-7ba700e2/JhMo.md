@@ -1,0 +1,5 @@
+- [/] Debug silent authentication failure for `gui_user` <!-- id: 0 -->
+    - [/] Check `GlobalExceptionHandler` for exception swallowing <!-- id: 1 -->
+    - [/] Add try-catch with error logging to `AuthController.login` <!-- id: 2 -->
+    - [ ] Verify `UserService` and Password Encoder match <!-- id: 3 -->
+- [ ] Verify login works for `gui_user` <!-- id: 4 -->

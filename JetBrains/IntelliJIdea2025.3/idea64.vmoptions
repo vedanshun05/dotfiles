@@ -1,0 +1,4 @@
+-Xmx1899m
+-Dide.managed.by.toolbox=/opt/jetbrains-toolbox/jetbrains-toolbox
+-Dtoolbox.notification.token=2710f63d-31fa-4808-b32d-1c5a7f7bb055
+-Dtoolbox.notification.portFile=/home/vedu/.cache/JetBrains/Toolbox/ports/3f321859-0444-4dbb-baef-e322f39ca9b8.port

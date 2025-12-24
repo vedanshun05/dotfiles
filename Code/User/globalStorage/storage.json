@@ -1,0 +1,186 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "3c95681f1e27cae2a71e92a7d780d3e50969b6b7768e9763266bf06da85a677e",
+    "telemetry.devDeviceId": "9a1b38e8-11d8-4722-8a78-4faae19a036b",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/vedu/.config/gtk-4.0"
+            },
+            {
+                "folderUri": "file:///home/vedu/.config"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/vedu/Downloads/Antigravity": "__default__profile__",
+            "file:///home/vedu/.config/hypr": "__default__profile__",
+            "file:///home/vedu/Work/Hyprlust-master": "__default__profile__",
+            "file:///home/vedu/.config/spicetify": "__default__profile__",
+            "file:///home/vedu/Work/Hyprlust-master/.config/spicetify": "__default__profile__",
+            "file:///home/vedu/Downloads/28%20All%20Day": "__default__profile__",
+            "file:///home/vedu/.config/waybar": "__default__profile__",
+            "file:///home/vedu/.config": "__default__profile__",
+            "file:///home/vedu/.config/omarchy/current/theme": "__default__profile__",
+            "file:///home/vedu/Work/Hyprlust-master/.config/fastfetch": "__default__profile__",
+            "file:///home/vedu/.config/fastfetch": "__default__profile__",
+            "file:///home/vedu/.config/wallust": "__default__profile__",
+            "file:///home/vedu/.config/walker": "__default__profile__",
+            "file:///home/vedu/.config/kitty": "__default__profile__",
+            "file:///home/vedu/.local/bin": "__default__profile__",
+            "file:///home/vedu/.local/share/omarchy/default/walker/themes/omarchy-default": "__default__profile__",
+            "file:///home/vedu/Work/Term%206/Intro%20To%20Spring%20Boot/SpringBoot-RideShare": "__default__profile__",
+            "file:///home/vedu/.config/omarchy/themes/snow_black": "__default__profile__",
+            "file:///home/vedu/.config/nautilus": "__default__profile__",
+            "file:///home/vedu/.config/gtk-3.0": "__default__profile__",
+            "file:///home/vedu/.config/gtk-4.0": "__default__profile__",
+            "file:///home/vedu/Backgrounds": "__default__profile__",
+            "file:///home/vedu/.config/eDEX-UI": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#181818",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#bac2de",
+            "background": "#181818",
+            "editorBackground": "#181818",
+            "titleBarBackground": "#181818",
+            "activityBarBackground": "#181818",
+            "sideBarBackground": "#181818",
+            "statusBarBackground": "#ffb4ab",
+            "statusBarNoFolderBackground": "#e0c38c"
+        },
+        "layoutInfo": {
+            "sideBarSide": "right",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 0,
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/vedu/.config",
+            "backupPath": "/home/vedu/.config/Code/Backups/e694ebb4c042040a887aba620e62169e",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 810
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 270,
+            "workspaces": {
+                "638ca04205e84839a7b1624dc86338f0": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "b91b9a128dac4fe5bb9e327bb94525b1": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": true
+                },
+                "f78e9ac479ac96055d62bac810451d38": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "9124a2b01f15e3e55bd219b79176209c": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "5f45f77516ea5e46f9a951766302dae7": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "8c5663ba72b438db896fb07367ad0544": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "2ee5a00d94657d037bbd3bc2d049c66b": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                },
+                "058aba9d9973b8afeb506e138ac1e19f": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "68c1d38e252759daa9c409d21605a58d": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "b3dc7851d0168115b7efb81a9cfa964a": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "98b8b909e10bd596edd3e633ff69755c": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "758afee3cdf993e382e2a645a762bfbc": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "fa30c753dd8c3954693b2d68469366b7": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "c740e9d1e2687686d67d62e214350505": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "2fa2024820c68e0bb76965cbf17d8851": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "282d7afd795c2f4e397844b7b7680857": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "f984c9d40301257c99b60898da45e20e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "429f7e8e8dd23f5c8bf07200610248a4": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": true
+                },
+                "6a240909cabdc98725c3d3b22cecaf8f": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "cd5a2c20f69d0a7a45217f0792236e3b": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "f267cf22e187789dc466b81d6e96467e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "45185297c892e7a77f901e791b2b092e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "9dba13963af3fefa21d9f05f5dd57369": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                }
+            }
+        }
+    }
+}

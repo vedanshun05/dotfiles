@@ -1,0 +1,8 @@
+2025-12-22 13:01:29.053 [info] [CursorProclistService] Native module loaded successfully
+2025-12-22 13:01:29.053 [info] update#setState disabled
+2025-12-22 13:01:29.053 [info] update#ctor - updates are disabled by user preference
+2025-12-22 13:01:34.124 [warning] [BrowserViewMainService] Cannot execute JavaScript: browser view not created for window 1
+2025-12-22 13:01:34.582 [info] [CursorProclistService] Config enabled feature (subsample every 10s)
+2025-12-22 13:02:11.474 [warning] [BrowserViewMainService] Cannot flush storage data: browser view not created for window 1
+2025-12-22 13:02:11.484 [warning] [BrowserViewMainService] Cannot set visibility: browser view not created for window 1
+2025-12-22 13:02:11.513 [info] Extension host with pid 131684 exited with code: 0, signal: unknown.

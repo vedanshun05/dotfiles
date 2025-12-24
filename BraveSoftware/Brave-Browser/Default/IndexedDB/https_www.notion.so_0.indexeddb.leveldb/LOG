@@ -1,0 +1,14 @@
+2025/12/19-13:02:34.033 157a5 Reusing MANIFEST /home/vedu/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.notion.so_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/19-13:02:34.033 157a5 Recovering log #24
+2025/12/19-13:02:34.040 157a5 Reusing old log /home/vedu/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.notion.so_0.indexeddb.leveldb/000024.log 
+2025/12/19-13:02:34.040 157a5 Delete type=2 #22
+2025/12/19-13:02:34.599 157b3 Level-0 table #29: started
+2025/12/19-13:02:34.613 157b3 Level-0 table #29: 443885 bytes OK
+2025/12/19-13:02:34.640 157b3 Delete type=0 #24
+2025/12/19-13:02:34.640 157a7 Manual compaction at level-0 from '\x00\x09\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0a\x00\x00\x00' @ 0 : 0; will stop at '\x00\x09\x00\x00\x05' @ 16311 : 1
+2025/12/19-13:02:34.640 157a7 Compacting 1@0 + 1@1 files
+2025/12/19-13:02:34.653 157a7 Generated table #30@0: 6182 keys, 76921 bytes
+2025/12/19-13:02:34.653 157a7 Compacted 1@0 + 1@1 files => 76921 bytes
+2025/12/19-13:02:34.679 157a7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/12/19-13:02:34.679 157a7 Delete type=2 #29
+2025/12/19-13:02:34.679 157a7 Manual compaction at level-0 from '\x00\x09\x00\x00\x05' @ 16311 : 1 .. '\x00\x0a\x00\x00\x00' @ 0 : 0; will stop at (end)

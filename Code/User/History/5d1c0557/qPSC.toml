@@ -1,0 +1,12 @@
+# Backend for generating colors
+backend = "resized"
+
+# Color space for generating colors
+color_space = "labmixed"
+
+# Threshold for color similarity (0-100)
+threshold = 10
+
+[templates]
+# Define templates similar to matugen
+kitty = { template = "kitty.conf", target = "~/.config/omarchy/current/theme/kitty-terminal.conf" }

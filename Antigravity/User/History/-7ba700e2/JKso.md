@@ -1,0 +1,4 @@
+- [x] Explore codebase to locate `AuthService`, `JwtFilter`, `SecurityConfig` and other auth components <!-- id: 0 -->
+- [x] Analyze `AuthService`, `JwtFilter`, and `SecurityConfig` for circular dependencies or recursion <!-- id: 1 -->
+- [x] Fix the recursion issue <!-- id: 2 -->
+- [/] Verify the fix <!-- id: 3 -->

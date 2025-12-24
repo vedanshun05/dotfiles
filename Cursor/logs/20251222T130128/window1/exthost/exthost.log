@@ -1,0 +1,32 @@
+2025-12-22 13:01:32.925 [info] Extension host with pid 131684 started
+2025-12-22 13:01:32.925 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: /usr/bin/bash
+2025-12-22 13:01:32.925 [info] [ExtHostShellExec] Detecting sandbox support...
+2025-12-22 13:01:32.925 [info] [ExtHostShellExec] Platform: linux, Shell type: unknown
+2025-12-22 13:01:32.925 [info] [ExtHostShellExec] dirname: /usr/share/cursor/resources/app/out/vs/workbench/api/node
+2025-12-22 13:01:32.925 [info] [ExtHostShellExec] Linux sandbox helper path: not found
+2025-12-22 13:01:32.925 [info] [ExtHostShellExec] process.resourcesPath: /usr/lib/electron37/resources
+2025-12-22 13:01:32.925 [info] [ExtHostShellExec] process.execPath: /usr/lib/electron37/electron
+2025-12-22 13:01:32.925 [info] [ExtHostShellExec] ripgrep path for sandboxing: /usr/share/cursor/resources/app/node_modules/@vscode/ripgrep/bin/rg
+2025-12-22 13:01:32.925 [error] [shell-exec:sandbox] [isLinuxSandboxSupported] Starting sandbox support check... undefined
+2025-12-22 13:01:32.925 [error] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: undefined undefined
+2025-12-22 13:01:32.925 [error] [shell-exec:sandbox] [checkBinaryAvailable] Binary path not set, returning false undefined
+2025-12-22 13:01:32.925 [error] [shell-exec:sandbox] [isLinuxSandboxSupported] Binary not available, returning false undefined
+2025-12-22 13:01:32.925 [info] [ExtHostShellExec] Sandbox support detected: false
+2025-12-22 13:01:32.937 [info] ExtensionService#_doActivateExtension anysphere.cursor-agent-exec, startup: true, activationEvent: '*'
+2025-12-22 13:01:33.124 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-12-22 13:01:33.149 [info] ExtensionService#_doActivateExtension anysphere.cursor-mcp, startup: false, activationEvent: 'api', root cause: anysphere.cursor-agent-exec
+2025-12-22 13:01:33.322 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-12-22 13:01:33.358 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-12-22 13:01:33.434 [info] Eager extensions activated
+2025-12-22 13:01:33.440 [info] ExtensionService#_doActivateExtension anysphere.cursor-always-local, startup: false, activationEvent: 'onStartupFinished'
+2025-12-22 13:01:33.631 [info] ExtensionService#_doActivateExtension cursor.cursor-browser-automation, startup: false, activationEvent: 'onStartupFinished'
+2025-12-22 13:01:33.635 [info] ExtensionService#_doActivateExtension anysphere.cursor-browser-connect, startup: false, activationEvent: 'onStartupFinished'
+2025-12-22 13:01:33.656 [info] ExtensionService#_doActivateExtension anysphere.cursor-browser-extension, startup: false, activationEvent: 'onStartupFinished'
+2025-12-22 13:01:33.798 [info] ExtensionService#_doActivateExtension anysphere.cursor-deeplink, startup: false, activationEvent: 'onStartupFinished'
+2025-12-22 13:01:33.840 [info] ExtensionService#_doActivateExtension anysphere.cursor-retrieval, startup: false, activationEvent: 'onStartupFinished'
+2025-12-22 13:01:34.039 [info] ExtensionService#_doActivateExtension anysphere.cursor-shadow-workspace, startup: false, activationEvent: 'onStartupFinished'
+2025-12-22 13:01:34.100 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-12-22 13:01:34.102 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-12-22 13:01:34.113 [info] ExtensionService#_doActivateExtension Catppuccin.catppuccin-vsc, startup: false, activationEvent: 'onStartupFinished'
+2025-12-22 13:02:11.475 [info] Extension host terminating: renderer closed the MessagePort
+2025-12-22 13:02:11.509 [info] Extension host with pid 131684 exiting with code 0

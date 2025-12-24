@@ -1,0 +1,12 @@
+2025-12-18 13:26:52.960 [info] 2025/12/18 13:26:52 maxprocs: Leaving GOMAXPROCS=16: CPU quota undefined
+2025-12-18 13:26:53.019 [info] I1218 13:26:52.985003 44100 server.go:1137] Starting language server process with pid 44100
+2025-12-18 13:26:53.019 [info] I1218 13:26:52.985026 44100 server.go:279] Setting GOMAXPROCS to 4
+2025-12-18 13:26:53.019 [info] I1218 13:26:52.987875 44100 server.go:498] Language server will attempt to listen on host 127.0.0.1
+2025-12-18 13:26:53.019 [info] I1218 13:26:52.988064 44100 server.go:513] Language server listening on random port at 41457 for HTTPS
+2025-12-18 13:26:53.019 [info] I1218 13:26:52.988105 44100 server.go:520] Language server listening on random port at 40033 for HTTP
+2025-12-18 13:26:53.380 [info] I1218 13:26:53.380228 44100 server.go:491] Created extension server client at port 46131
+2025-12-18 13:26:53.394 [info] W1218 13:26:53.393987 44100 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-12-18 13:26:53.401 [info] W1218 13:26:53.401752 44100 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-12-18 13:26:53.410 [info] (Antigravity) 2025-12-18 13:26:53.410 [INFO]: Language server started
+2025-12-18 13:26:53.413 [info] I1218 13:26:53.413279 44100 server.go:1465] initialized server successfully
+2025-12-18 13:26:53.459 [info] (Antigravity) 2025-12-18 13:26:53.459 [INFO]: LS lspClient started successfully

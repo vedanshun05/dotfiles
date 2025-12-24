@@ -1,0 +1,10 @@
+2025-12-21 11:40:20.680 [info] Extension host with pid 528180 started
+2025-12-21 11:40:20.680 [info] Skipping acquiring lock for /home/vedu/.config/Antigravity/User/workspaceStorage/d51f5a1a8831bc96254b8b93fe4074be.
+2025-12-21 11:40:20.724 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: google.antigravity
+2025-12-21 11:40:20.837 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*', root cause: google.antigravity
+2025-12-21 11:40:20.940 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-12-21 11:40:21.307 [info] ExtensionService#_doActivateExtension google.antigravity, startup: true, activationEvent: '*'
+2025-12-21 11:40:22.099 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-12-21 11:40:24.057 [info] ExtensionService#_doActivateExtension vscjava.vscode-maven, startup: true, activationEvent: 'workspaceContains:**/pom.xml'
+2025-12-21 11:40:27.234 [info] Extension host terminating: renderer closed the MessagePort
+2025-12-21 11:40:27.246 [info] Extension host with pid 528180 exiting with code 0

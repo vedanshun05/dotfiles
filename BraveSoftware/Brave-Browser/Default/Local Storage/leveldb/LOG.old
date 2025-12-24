@@ -1,0 +1,6 @@
+2025/12/24-10:21:09.777 5 Reusing MANIFEST /home/vedu/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/MANIFEST-000001
+2025/12/24-10:21:09.780 5 Recovering log #556
+2025/12/24-10:21:09.781 5 Reusing old log /home/vedu/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/000556.log 
+2025/12/24-10:22:09.786 7 Level-0 table #562: started
+2025/12/24-10:22:09.799 7 Level-0 table #562: 131301 bytes OK
+2025/12/24-10:22:09.814 7 Delete type=0 #556

@@ -1,0 +1,219 @@
+{
+	"fa4240e57a3c46b39f169041b7811293": {
+		"game": {
+			"app_name": "fa4240e57a3c46b39f169041b7811293",
+			"title": "Hogwarts Legacy",
+			"version": "1613387",
+			"platform_versions": {
+				"Windows": "1613387"
+			},
+			"cloud_saves_supported": true,
+			"cloud_save_folder": "{AppData}/HogwartsLegacy/Saved/SaveGames/{EpicID}/",
+			"cloud_save_folder_mac": null,
+			"is_dlc": false,
+			"external_activation": null,
+			"launch_options": [],
+			"command_line": null,
+			"owned_dlc": []
+		},
+		"install": null,
+		"manifest": {
+			"size": 5926502,
+			"type": "binary",
+			"version": 17,
+			"feature_level": 17,
+			"app_name": "bc7e819eb7f04040a80a548061d81e91",
+			"launch_exe": "HogwartsLegacy.exe",
+			"launch_command": "-SaveToUserDir -UserDir=HogwartsLegacy",
+			"build_version": "1613387",
+			"build_id": "DFOl8scqB-sQP0cJDtgoKKq_B3Y",
+			"prerequisites": null,
+			"uninstaller": null,
+			"install_tags": [
+				"",
+				"de-DE",
+				"es-ES",
+				"es-MX",
+				"fr-FR",
+				"it-IT",
+				"ja-JP",
+				"pt-BR"
+			],
+			"num_files": 566,
+			"num_chunks": 90307,
+			"disk_size": 94935530986,
+			"download_size": 92378895031,
+			"tag_disk_size": [
+				{
+					"tag": "",
+					"size": 76462590839,
+					"count": 524
+				},
+				{
+					"tag": "de-DE",
+					"size": 2596060157,
+					"count": 6
+				},
+				{
+					"tag": "es-ES",
+					"size": 2696411711,
+					"count": 6
+				},
+				{
+					"tag": "es-MX",
+					"size": 2703373362,
+					"count": 6
+				},
+				{
+					"tag": "fr-FR",
+					"size": 2604059518,
+					"count": 6
+				},
+				{
+					"tag": "it-IT",
+					"size": 2685733859,
+					"count": 6
+				},
+				{
+					"tag": "ja-JP",
+					"size": 2615298633,
+					"count": 6
+				},
+				{
+					"tag": "pt-BR",
+					"size": 2572002907,
+					"count": 6
+				}
+			],
+			"tag_download_size": [
+				{
+					"tag": "",
+					"size": 74556781033,
+					"count": 72691
+				},
+				{
+					"tag": "de-DE",
+					"size": 2505860956,
+					"count": 2479
+				},
+				{
+					"tag": "es-ES",
+					"size": 2608153881,
+					"count": 2575
+				},
+				{
+					"tag": "es-MX",
+					"size": 2612679891,
+					"count": 2581
+				},
+				{
+					"tag": "fr-FR",
+					"size": 2513759309,
+					"count": 2486
+				},
+				{
+					"tag": "it-IT",
+					"size": 2594254474,
+					"count": 2564
+				},
+				{
+					"tag": "ja-JP",
+					"size": 2524180104,
+					"count": 2497
+				},
+				{
+					"tag": "pt-BR",
+					"size": 2481204951,
+					"count": 2455
+				}
+			]
+		}
+	},
+	"__timestamp": {
+		"fa4240e57a3c46b39f169041b7811293": "Tue Dec 16 2025 17:29:31 GMT+0530 (India Standard Time)",
+		"a7d28f0e0935490b9d6f92dda1a7a75b": "Sun Dec 21 2025 11:26:08 GMT+0530 (India Standard Time)",
+		"a5faf668dbaf499c8dc2917bf1c346e5": "Sun Dec 21 2025 11:27:01 GMT+0530 (India Standard Time)"
+	},
+	"a7d28f0e0935490b9d6f92dda1a7a75b": {
+		"game": {
+			"app_name": "a7d28f0e0935490b9d6f92dda1a7a75b",
+			"title": "Where Winds Meet",
+			"version": "52472_2025-12-12-21-08-11",
+			"platform_versions": {
+				"Windows": "52472_2025-12-12-21-08-11"
+			},
+			"cloud_saves_supported": false,
+			"cloud_save_folder": null,
+			"cloud_save_folder_mac": null,
+			"is_dlc": false,
+			"external_activation": null,
+			"launch_options": [],
+			"command_line": null,
+			"owned_dlc": []
+		},
+		"install": null,
+		"manifest": {
+			"size": 6981890,
+			"type": "binary",
+			"version": 21,
+			"feature_level": 21,
+			"app_name": "a7d28f0e0935490b9d6f92dda1a7a75b",
+			"launch_exe": "Engine/Binaries/Win64r/wwm.exe",
+			"launch_command": "--dx11",
+			"build_version": "52472_2025-12-12-21-08-11",
+			"build_id": "qN7662E26UOPFiFrjzKaOw",
+			"prerequisites": null,
+			"uninstaller": null,
+			"install_tags": [
+				""
+			],
+			"num_files": 455,
+			"num_chunks": 102762,
+			"disk_size": 109025901737,
+			"download_size": 104825524191,
+			"tag_disk_size": [],
+			"tag_download_size": []
+		}
+	},
+	"a5faf668dbaf499c8dc2917bf1c346e5": {
+		"game": {
+			"app_name": "a5faf668dbaf499c8dc2917bf1c346e5",
+			"title": "Wuthering Waves",
+			"version": "2.4.0",
+			"platform_versions": {
+				"Windows": "2.4.0"
+			},
+			"cloud_saves_supported": false,
+			"cloud_save_folder": null,
+			"cloud_save_folder_mac": null,
+			"is_dlc": false,
+			"external_activation": null,
+			"launch_options": [],
+			"command_line": null,
+			"owned_dlc": []
+		},
+		"install": null,
+		"manifest": {
+			"size": 118286,
+			"type": "binary",
+			"version": 21,
+			"feature_level": 21,
+			"app_name": "a5faf668dbaf499c8dc2917bf1c346e5",
+			"launch_exe": "launcher_epic.exe",
+			"launch_command": "",
+			"build_version": "2.4.0",
+			"build_id": "V2IllY3rlE-rViT2TddwFA",
+			"prerequisites": null,
+			"uninstaller": null,
+			"install_tags": [
+				""
+			],
+			"num_files": 710,
+			"num_chunks": 825,
+			"disk_size": 862873713,
+			"download_size": 401487463,
+			"tag_disk_size": [],
+			"tag_download_size": []
+		}
+	}
+}

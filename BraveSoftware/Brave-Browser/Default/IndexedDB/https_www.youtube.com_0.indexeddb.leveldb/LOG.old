@@ -1,0 +1,12 @@
+2025/12/24-07:43:06.616 7d48 Reusing MANIFEST /home/vedu/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/24-07:43:06.616 7d48 Recovering log #232
+2025/12/24-07:43:06.616 7d48 Reusing old log /home/vedu/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000232.log 
+2025/12/24-07:49:43.797 7d48 Level-0 table #238: started
+2025/12/24-07:49:43.813 7d48 Level-0 table #238: 1493718 bytes OK
+2025/12/24-07:49:43.828 7d48 Delete type=0 #232
+2025/12/24-07:50:22.006 7d47 Compacting 1@1 + 1@2 files
+2025/12/24-07:50:22.020 7d47 Generated table #239@1: 1579 keys, 164759 bytes
+2025/12/24-07:50:22.020 7d47 Compacted 1@1 + 1@2 files => 164759 bytes
+2025/12/24-07:50:22.034 7d47 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/12/24-07:50:22.034 7d47 Delete type=2 #235
+2025/12/24-07:50:22.034 7d47 Delete type=2 #238

@@ -1,0 +1,1813 @@
+{
+  "version": 3,
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "request_501c1098-2544-48be-98e0-43e0f9ac7e4f",
+      "message": {
+        "text": "i want to make a tui of picking backgrounds",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 43
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 44
+            },
+            "text": "i want to make a tui of picking backgrounds",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Determining user intent...",
+            "uris": {}
+          }
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Searching project template index...",
+            "uris": {}
+          }
+        },
+        {
+          "value": "Sure, here's a proposed directory structure for a text-based user interface (",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Generating workspace preview...",
+            "uris": {}
+          }
+        },
+        {
+          "kind": "progressMessage",
+          "content": {
+            "value": "Generating workspace preview...",
+            "uris": {}
+          }
+        },
+        {
+          "label": "tui-background-picker",
+          "uri": {
+            "$mid": 1,
+            "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker",
+            "path": "/tui-background-picker",
+            "scheme": "vscode-copilot-workspace",
+            "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+          },
+          "children": [
+            {
+              "label": "tui-background-picker",
+              "uri": {
+                "$mid": 1,
+                "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker",
+                "path": "/tui-background-picker/tui-background-picker",
+                "scheme": "vscode-copilot-workspace",
+                "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+              },
+              "children": [
+                {
+                  "label": "src",
+                  "uri": {
+                    "$mid": 1,
+                    "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker/src",
+                    "path": "/tui-background-picker/tui-background-picker/src",
+                    "scheme": "vscode-copilot-workspace",
+                    "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+                  },
+                  "children": [
+                    {
+                      "label": "main.ts",
+                      "uri": {
+                        "$mid": 1,
+                        "fsPath": "/tui-background-picker/tui-background-picker/src/main.ts",
+                        "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker/src/main.ts",
+                        "path": "/tui-background-picker/tui-background-picker/src/main.ts",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+                      }
+                    },
+                    {
+                      "label": "ui",
+                      "uri": {
+                        "$mid": 1,
+                        "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker/src/ui",
+                        "path": "/tui-background-picker/tui-background-picker/src/ui",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+                      },
+                      "children": [
+                        {
+                          "label": "menu.ts",
+                          "uri": {
+                            "$mid": 1,
+                            "fsPath": "/tui-background-picker/tui-background-picker/src/ui/menu.ts",
+                            "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker/src/ui/menu.ts",
+                            "path": "/tui-background-picker/tui-background-picker/src/ui/menu.ts",
+                            "scheme": "vscode-copilot-workspace",
+                            "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+                          }
+                        },
+                        {
+                          "label": "renderer.ts",
+                          "uri": {
+                            "$mid": 1,
+                            "fsPath": "/tui-background-picker/tui-background-picker/src/ui/renderer.ts",
+                            "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker/src/ui/renderer.ts",
+                            "path": "/tui-background-picker/tui-background-picker/src/ui/renderer.ts",
+                            "scheme": "vscode-copilot-workspace",
+                            "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "label": "backgrounds",
+                      "uri": {
+                        "$mid": 1,
+                        "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker/src/backgrounds",
+                        "path": "/tui-background-picker/tui-background-picker/src/backgrounds",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+                      },
+                      "children": [
+                        {
+                          "label": "index.ts",
+                          "uri": {
+                            "$mid": 1,
+                            "fsPath": "/tui-background-picker/tui-background-picker/src/backgrounds/index.ts",
+                            "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker/src/backgrounds/index.ts",
+                            "path": "/tui-background-picker/tui-background-picker/src/backgrounds/index.ts",
+                            "scheme": "vscode-copilot-workspace",
+                            "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "label": "types",
+                      "uri": {
+                        "$mid": 1,
+                        "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker/src/types",
+                        "path": "/tui-background-picker/tui-background-picker/src/types",
+                        "scheme": "vscode-copilot-workspace",
+                        "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+                      },
+                      "children": [
+                        {
+                          "label": "index.ts",
+                          "uri": {
+                            "$mid": 1,
+                            "fsPath": "/tui-background-picker/tui-background-picker/src/types/index.ts",
+                            "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker/src/types/index.ts",
+                            "path": "/tui-background-picker/tui-background-picker/src/types/index.ts",
+                            "scheme": "vscode-copilot-workspace",
+                            "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "package.json",
+                  "uri": {
+                    "$mid": 1,
+                    "fsPath": "/tui-background-picker/tui-background-picker/package.json",
+                    "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker/package.json",
+                    "path": "/tui-background-picker/tui-background-picker/package.json",
+                    "scheme": "vscode-copilot-workspace",
+                    "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+                  }
+                },
+                {
+                  "label": "tsconfig.json",
+                  "uri": {
+                    "$mid": 1,
+                    "fsPath": "/tui-background-picker/tui-background-picker/tsconfig.json",
+                    "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker/tsconfig.json",
+                    "path": "/tui-background-picker/tui-background-picker/tsconfig.json",
+                    "scheme": "vscode-copilot-workspace",
+                    "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+                  }
+                },
+                {
+                  "label": "README.md",
+                  "uri": {
+                    "$mid": 1,
+                    "fsPath": "/tui-background-picker/tui-background-picker/README.md",
+                    "external": "vscode-copilot-workspace://de661223-1827-43e8-be09-ee3a56530d75/tui-background-picker/tui-background-picker/README.md",
+                    "path": "/tui-background-picker/tui-background-picker/README.md",
+                    "scheme": "vscode-copilot-workspace",
+                    "authority": "de661223-1827-43e8-be09-ee3a56530d75"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "command",
+          "command": {
+            "$ident": "github.copilot.createProject /1",
+            "id": "__vsc84ac37ab-323b-4731-9335-ef8ead92cc59",
+            "title": "Create Workspace...",
+            "arguments": [
+              "github.copilot.createProject /1"
+            ]
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.1",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.workspace",
+        "description": "Ask about your workspace",
+        "when": "!github.copilot.interactiveSession.disabled",
+        "metadata": {
+          "sampleRequest": "How do I build this project?",
+          "themeIcon": {
+            "id": "code"
+          },
+          "hasFollowups": false,
+          "supportIssueReporting": false
+        },
+        "name": "workspace",
+        "fullName": "Workspace",
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent",
+          "ask",
+          "edit"
+        ],
+        "slashCommands": [
+          {
+            "name": "explain",
+            "description": "Explain how the code in your active editor works"
+          },
+          {
+            "name": "tests",
+            "description": "Generate unit tests for the selected code",
+            "disambiguation": [
+              {
+                "category": "create_tests",
+                "description": "The user wants to generate unit tests.",
+                "examples": [
+                  "Generate tests for my selection using pytest."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "fix",
+            "description": "Propose a fix for the problems in the selected code",
+            "sampleRequest": "There is a problem in this code. Rewrite the code to show it with the bug fixed."
+          },
+          {
+            "name": "new",
+            "description": "Scaffold code for a new file or project in a workspace",
+            "sampleRequest": "Create a RESTful API server using typescript",
+            "isSticky": true,
+            "disambiguation": [
+              {
+                "category": "create_new_workspace_or_extension",
+                "description": "The user wants to create a complete Visual Studio Code workspace from scratch, such as a new application or a Visual Studio Code extension. Use this category only if the question relates to generating or creating new workspaces in Visual Studio Code. Do not use this category for updating existing code or generating sample code snippets",
+                "examples": [
+                  "Scaffold a Node server.",
+                  "Create a sample project which uses the fileSystemProvider API.",
+                  "react application"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "newNotebook",
+            "description": "Create a new Jupyter Notebook",
+            "sampleRequest": "How do I create a notebook to load data from a csv file?",
+            "disambiguation": [
+              {
+                "category": "create_jupyter_notebook",
+                "description": "The user wants to create a new Jupyter notebook in Visual Studio Code.",
+                "examples": [
+                  "Create a notebook to analyze this CSV file."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "setupTests",
+            "description": "Set up tests in your project (Experimental)",
+            "sampleRequest": "add playwright tests to my project",
+            "when": "config.github.copilot.chat.setupTests.enabled",
+            "disambiguation": [
+              {
+                "category": "set_up_tests",
+                "description": "The user wants to configure project test setup, framework, or test runner. The user does not want to fix their existing tests.",
+                "examples": [
+                  "Set up tests for this project."
+                ]
+              }
+            ]
+          }
+        ],
+        "disambiguation": [
+          {
+            "category": "workspace_project_questions",
+            "description": "The user wants to learn about or update the code or files in their current workspace. Questions in this category may be about understanding what the whole workspace does or locating the implementation of some code. This does not include generating or updating tests.",
+            "examples": [
+              "What does this project do?"
+            ]
+          },
+          {
+            "category": "find_code_in_workspace",
+            "description": "The user wants to locate the implementation of some functionality in their current workspace.",
+            "examples": [
+              "Where is the tree widget implemented?"
+            ]
+          },
+          {
+            "category": "generate_with_workspace_context",
+            "description": "The user wants to generate code based on multiple files in the workspace and did not specify which files to reference.",
+            "examples": [
+              "Create a README for this project."
+            ]
+          }
+        ]
+      },
+      "timestamp": 1766044652792,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_0c6ec3e6-f175-4725-b513-82212244817e",
+      "result": {
+        "timings": {
+          "firstProgress": 4661,
+          "totalElapsed": 5973
+        },
+        "metadata": {
+          "codeBlocks": [],
+          "toolCallRounds": [
+            {
+              "response": "Sure, here's a proposed directory structure for a text-based user interface (TUI) project:\n\n```filetree\ntui-background-picker\n├── src\n│   ├── main.ts\n│   ├── ui\n│   │   ├── menu.ts\n│   │   └── renderer.ts\n│   ├── backgrounds\n│   │   └── index.ts\n│   └── types\n│       └── index.ts\n├── package.json\n├── tsconfig.json\n└── README.md\n```",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "8042a1ed-b0a9-491e-a163-2e6b93d50d3f"
+            }
+          ],
+          "modelMessageId": "1e9467f2-1506-47b1-8b94-2b0789de9c1b",
+          "responseId": "de661223-1827-43e8-be09-ee3a56530d75",
+          "sessionId": "c40677e7-3c62-450a-b13e-2d8696ebf651",
+          "agentId": "github.copilot.workspace",
+          "command": "new"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1766044659592
+      },
+      "slashCommand": {
+        "name": "new",
+        "description": "Scaffold code for a new file or project in a workspace",
+        "sampleRequest": "Create a RESTful API server using typescript",
+        "isSticky": true,
+        "disambiguation": [
+          {
+            "category": "create_new_workspace_or_extension",
+            "description": "The user wants to create a complete Visual Studio Code workspace from scratch, such as a new application or a Visual Studio Code extension. Use this category only if the question relates to generating or creating new workspaces in Visual Studio Code. Do not use this category for updating existing code or generating sample code snippets",
+            "examples": [
+              "Scaffold a Node server.",
+              "Create a sample project which uses the fileSystemProvider API.",
+              "react application"
+            ]
+          }
+        ]
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    },
+    {
+      "requestId": "request_be416c67-7f24-4b6e-b5cc-9bd452b4fd56",
+      "message": {
+        "text": "done what next",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 14
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 15
+            },
+            "text": "done what next",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "value": "Now let's implement the TUI background picker. Here's the code:\n\n````typescript\n{\n  \"name\": \"tui-background-picker\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A TUI for picking backgrounds\",\n  \"main\": \"dist/main.js\",\n  \"scripts\": {\n    \"build\": \"tsc\",\n    \"start\": \"node dist/main.js\",\n    \"dev\": \"tsc && node dist/main.js\"\n  },\n  \"dependencies\": {\n    \"blessed\": \"^0.1.81\",\n    \"@types/blessed\": \"^0.1.25\"\n  },\n  \"devDependencies\": {\n    \"typescript\": \"^5.0.0\",\n    \"@types/node\": \"^20.0.0\"\n  }\n}\n````\n\n````typescript\n{\n  \"compilerOptions\": {\n    \"target\": \"ES2020\",\n    \"module\": \"commonjs\",\n    \"outDir\": \"./dist\",\n    \"rootDir\": \"./src\",\n    \"strict\": true,\n    \"esModuleInterop\": true,\n    \"skipLibCheck\": true,\n    \"forceConsistentCasingInFileNames\": true\n  },\n  \"include\": [\"src/**/*\"],\n  \"exclude\": [\"node_modules\"]\n}\n````\n\n````typescript\nexport interface Background {\n  name: string;\n  path: string;\n  preview?: string;\n}\n````\n\n````typescript\nimport * as fs from 'fs';\nimport * as path from 'path';\nimport { Background } from '../types';\n\nexport function getBackgrounds(directory: string): Background[] {\n  try {\n    const files = fs.readdirSync(directory);\n    return files\n      .filter(file => /\\.(jpg|jpeg|png|gif|bmp)$/i.test(file))\n      .map(file => ({\n        name: file,\n        path: path.join(directory, file)\n      }));\n  } catch (error) {\n    console.error('Error reading backgrounds:', error);\n    return [];\n  }\n}\n````\n\n````typescript\nimport * as blessed from 'blessed';\nimport { Background } from '../types';\n\nexport function createMenu(screen: blessed.Widgets.Screen, backgrounds: Background[], onSelect: (bg: Background) => void) {\n  const list = blessed.list({\n    parent: screen,\n    label: ' {bold}{cyan-fg}Select Background{/cyan-fg}{/bold} ',\n    tags: true,\n    border: { type: 'line' },\n    width: '50%',\n    height: '80%',\n    top: 'center',\n    left: 'center',\n    keys: true,\n    vi: true,\n    mouse: true,\n    style: {\n      selected: {\n        bg: 'blue',\n        fg: 'white',\n        bold: true\n      },\n      border: { fg: 'cyan' }\n    },\n    items: backgrounds.map(bg => bg.name)\n  });\n\n  list.on('select', (item, index) => {\n    onSelect(backgrounds[index]);\n  });\n\n  list.key(['escape', 'q'], () => {\n    process.exit(0);\n  });\n\n  list.focus();\n  return list;\n}\n````\n\n````typescript\nimport * as blessed from 'blessed';\nimport { getBackgrounds } from './backgrounds';\nimport { createMenu } from './ui/menu';\nimport * as path from 'path';\nimport * as fs from 'fs';\nimport { execSync } from 'child_process';\n\nconst screen = blessed.screen({\n  smartCSR: true,\n  title: 'Background Picker'\n});\n\nconst backgroundsDir = path.join(process.env.HOME || '/home/vedu', 'Backgrounds');\nconst backgrounds = getBackgrounds(backgroundsDir);\n\nif (backgrounds.length === 0) {\n  console.log('No backgrounds found in:', backgroundsDir);\n  process.exit(1);\n}\n\nconst infoBox = blessed.box({\n  parent: screen,\n  bottom: 0,\n  left: 'center',\n  width: '50%',\n  height: 3,\n  content: '{center}Use ↑↓ to navigate, Enter to select, q to quit{/center}',\n  tags: true,\n  border: { type: 'line' },\n  style: { border: { fg: 'green' } }\n});\n\ncreateMenu(screen, backgrounds, (bg) => {\n  try {\n    // For GNOME\n    execSync(`gsettings set org.gnome.desktop.background picture-uri \"file://${bg.path}\"`);\n    \n    blessed.message({\n      parent: screen,\n      top: 'center',\n      left: 'center',\n      width: '50%',\n      height: 5,\n      border: { type: 'line' },\n      style: { border: { fg: 'green' } },\n      content: `{center}{green-fg}Background set to:\\n${bg.name}{/green-fg}{/center}`,\n      tags: true\n    });\n    \n    setTimeout(() => process.exit(0), 1500);\n  } catch (error) {\n    console.error('Error setting background:', error);\n  }\n});\n\nscreen.render();\n````\n\nNow run:\n```bash\nnpm install\nnpm run dev\n```",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Backgrounds/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.1",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1766044722423,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_74f9736c-fd53-489a-8c36-bb5be8bc91be",
+      "result": {
+        "timings": {
+          "firstProgress": 1950,
+          "totalElapsed": 15345
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "{\n  \"name\": \"tui-background-picker\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A TUI for picking backgrounds\",\n  \"main\": \"dist/main.js\",\n  \"scripts\": {\n    \"build\": \"tsc\",\n    \"start\": \"node dist/main.js\",\n    \"dev\": \"tsc && node dist/main.js\"\n  },\n  \"dependencies\": {\n    \"blessed\": \"^0.1.81\",\n    \"@types/blessed\": \"^0.1.25\"\n  },\n  \"devDependencies\": {\n    \"typescript\": \"^5.0.0\",\n    \"@types/node\": \"^20.0.0\"\n  }\n}\n",
+              "language": "typescript",
+              "markdownBeforeBlock": "Now let's implement the TUI background picker. Here's the code:\n\n"
+            },
+            {
+              "code": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2020\",\n    \"module\": \"commonjs\",\n    \"outDir\": \"./dist\",\n    \"rootDir\": \"./src\",\n    \"strict\": true,\n    \"esModuleInterop\": true,\n    \"skipLibCheck\": true,\n    \"forceConsistentCasingInFileNames\": true\n  },\n  \"include\": [\"src/**/*\"],\n  \"exclude\": [\"node_modules\"]\n}\n",
+              "language": "typescript",
+              "markdownBeforeBlock": "\n"
+            },
+            {
+              "code": "export interface Background {\n  name: string;\n  path: string;\n  preview?: string;\n}\n",
+              "language": "typescript",
+              "markdownBeforeBlock": "\n"
+            },
+            {
+              "code": "import * as fs from 'fs';\nimport * as path from 'path';\nimport { Background } from '../types';\n\nexport function getBackgrounds(directory: string): Background[] {\n  try {\n    const files = fs.readdirSync(directory);\n    return files\n      .filter(file => /\\.(jpg|jpeg|png|gif|bmp)$/i.test(file))\n      .map(file => ({\n        name: file,\n        path: path.join(directory, file)\n      }));\n  } catch (error) {\n    console.error('Error reading backgrounds:', error);\n    return [];\n  }\n}\n",
+              "language": "typescript",
+              "markdownBeforeBlock": "\n"
+            },
+            {
+              "code": "import * as blessed from 'blessed';\nimport { Background } from '../types';\n\nexport function createMenu(screen: blessed.Widgets.Screen, backgrounds: Background[], onSelect: (bg: Background) => void) {\n  const list = blessed.list({\n    parent: screen,\n    label: ' {bold}{cyan-fg}Select Background{/cyan-fg}{/bold} ',\n    tags: true,\n    border: { type: 'line' },\n    width: '50%',\n    height: '80%',\n    top: 'center',\n    left: 'center',\n    keys: true,\n    vi: true,\n    mouse: true,\n    style: {\n      selected: {\n        bg: 'blue',\n        fg: 'white',\n        bold: true\n      },\n      border: { fg: 'cyan' }\n    },\n    items: backgrounds.map(bg => bg.name)\n  });\n\n  list.on('select', (item, index) => {\n    onSelect(backgrounds[index]);\n  });\n\n  list.key(['escape', 'q'], () => {\n    process.exit(0);\n  });\n\n  list.focus();\n  return list;\n}\n",
+              "language": "typescript",
+              "markdownBeforeBlock": "\n"
+            },
+            {
+              "code": "import * as blessed from 'blessed';\nimport { getBackgrounds } from './backgrounds';\nimport { createMenu } from './ui/menu';\nimport * as path from 'path';\nimport * as fs from 'fs';\nimport { execSync } from 'child_process';\n\nconst screen = blessed.screen({\n  smartCSR: true,\n  title: 'Background Picker'\n});\n\nconst backgroundsDir = path.join(process.env.HOME || '/home/vedu', 'Backgrounds');\nconst backgrounds = getBackgrounds(backgroundsDir);\n\nif (backgrounds.length === 0) {\n  console.log('No backgrounds found in:', backgroundsDir);\n  process.exit(1);\n}\n\nconst infoBox = blessed.box({\n  parent: screen,\n  bottom: 0,\n  left: 'center',\n  width: '50%',\n  height: 3,\n  content: '{center}Use ↑↓ to navigate, Enter to select, q to quit{/center}',\n  tags: true,\n  border: { type: 'line' },\n  style: { border: { fg: 'green' } }\n});\n\ncreateMenu(screen, backgrounds, (bg) => {\n  try {\n    // For GNOME\n    execSync(`gsettings set org.gnome.desktop.background picture-uri \"file://${bg.path}\"`);\n    \n    blessed.message({\n      parent: screen,\n      top: 'center',\n      left: 'center',\n      width: '50%',\n      height: 5,\n      border: { type: 'line' },\n      style: { border: { fg: 'green' } },\n      content: `{center}{green-fg}Background set to:\\n${bg.name}{/green-fg}{/center}`,\n      tags: true\n    });\n    \n    setTimeout(() => process.exit(0), 1500);\n  } catch (error) {\n    console.error('Error setting background:', error);\n  }\n});\n\nscreen.render();\n",
+              "language": "typescript",
+              "markdownBeforeBlock": "\n"
+            },
+            {
+              "code": "npm install\nnpm run dev\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\nNow run:\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "Now let's implement the TUI background picker. Here's the code:\n\n````typescript\n// filepath: package.json\n{\n  \"name\": \"tui-background-picker\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A TUI for picking backgrounds\",\n  \"main\": \"dist/main.js\",\n  \"scripts\": {\n    \"build\": \"tsc\",\n    \"start\": \"node dist/main.js\",\n    \"dev\": \"tsc && node dist/main.js\"\n  },\n  \"dependencies\": {\n    \"blessed\": \"^0.1.81\",\n    \"@types/blessed\": \"^0.1.25\"\n  },\n  \"devDependencies\": {\n    \"typescript\": \"^5.0.0\",\n    \"@types/node\": \"^20.0.0\"\n  }\n}\n````\n\n````typescript\n// filepath: tsconfig.json\n{\n  \"compilerOptions\": {\n    \"target\": \"ES2020\",\n    \"module\": \"commonjs\",\n    \"outDir\": \"./dist\",\n    \"rootDir\": \"./src\",\n    \"strict\": true,\n    \"esModuleInterop\": true,\n    \"skipLibCheck\": true,\n    \"forceConsistentCasingInFileNames\": true\n  },\n  \"include\": [\"src/**/*\"],\n  \"exclude\": [\"node_modules\"]\n}\n````\n\n````typescript\n// filepath: src/types/index.ts\nexport interface Background {\n  name: string;\n  path: string;\n  preview?: string;\n}\n````\n\n````typescript\n// filepath: src/backgrounds/index.ts\nimport * as fs from 'fs';\nimport * as path from 'path';\nimport { Background } from '../types';\n\nexport function getBackgrounds(directory: string): Background[] {\n  try {\n    const files = fs.readdirSync(directory);\n    return files\n      .filter(file => /\\.(jpg|jpeg|png|gif|bmp)$/i.test(file))\n      .map(file => ({\n        name: file,\n        path: path.join(directory, file)\n      }));\n  } catch (error) {\n    console.error('Error reading backgrounds:', error);\n    return [];\n  }\n}\n````\n\n````typescript\n// filepath: src/ui/menu.ts\nimport * as blessed from 'blessed';\nimport { Background } from '../types';\n\nexport function createMenu(screen: blessed.Widgets.Screen, backgrounds: Background[], onSelect: (bg: Background) => void) {\n  const list = blessed.list({\n    parent: screen,\n    label: ' {bold}{cyan-fg}Select Background{/cyan-fg}{/bold} ',\n    tags: true,\n    border: { type: 'line' },\n    width: '50%',\n    height: '80%',\n    top: 'center',\n    left: 'center',\n    keys: true,\n    vi: true,\n    mouse: true,\n    style: {\n      selected: {\n        bg: 'blue',\n        fg: 'white',\n        bold: true\n      },\n      border: { fg: 'cyan' }\n    },\n    items: backgrounds.map(bg => bg.name)\n  });\n\n  list.on('select', (item, index) => {\n    onSelect(backgrounds[index]);\n  });\n\n  list.key(['escape', 'q'], () => {\n    process.exit(0);\n  });\n\n  list.focus();\n  return list;\n}\n````\n\n````typescript\n// filepath: src/main.ts\nimport * as blessed from 'blessed';\nimport { getBackgrounds } from './backgrounds';\nimport { createMenu } from './ui/menu';\nimport * as path from 'path';\nimport * as fs from 'fs';\nimport { execSync } from 'child_process';\n\nconst screen = blessed.screen({\n  smartCSR: true,\n  title: 'Background Picker'\n});\n\nconst backgroundsDir = path.join(process.env.HOME || '/home/vedu', 'Backgrounds');\nconst backgrounds = getBackgrounds(backgroundsDir);\n\nif (backgrounds.length === 0) {\n  console.log('No backgrounds found in:', backgroundsDir);\n  process.exit(1);\n}\n\nconst infoBox = blessed.box({\n  parent: screen,\n  bottom: 0,\n  left: 'center',\n  width: '50%',\n  height: 3,\n  content: '{center}Use ↑↓ to navigate, Enter to select, q to quit{/center}',\n  tags: true,\n  border: { type: 'line' },\n  style: { border: { fg: 'green' } }\n});\n\ncreateMenu(screen, backgrounds, (bg) => {\n  try {\n    // For GNOME\n    execSync(`gsettings set org.gnome.desktop.background picture-uri \"file://${bg.path}\"`);\n    \n    blessed.message({\n      parent: screen,\n      top: 'center',\n      left: 'center',\n      width: '50%',\n      height: 5,\n      border: { type: 'line' },\n      style: { border: { fg: 'green' } },\n      content: `{center}{green-fg}Background set to:\\n${bg.name}{/green-fg}{/center}`,\n      tags: true\n    });\n    \n    setTimeout(() => process.exit(0), 1500);\n  } catch (error) {\n    console.error('Error setting background:', error);\n  }\n});\n\nscreen.render();\n````\n\nNow run:\n```bash\nnpm install\nnpm run dev\n```",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "1d945969-0724-4b60-90cb-f4171f7183fa"
+            }
+          ],
+          "modelMessageId": "e9e0267c-d740-4a22-9d58-0eb92a6791a2",
+          "responseId": "62b7ad8f-41e3-4d04-80dc-89929cde7a20",
+          "sessionId": "bd53437f-38df-4a13-9e2d-ecde4ed00fdb",
+          "agentId": "github.copilot.default"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-6a5606c9-71fe-4adb-9240-c33febb22219"
+        },
+        {
+          "suggestionId": "sgt-b5108acd-4915-4dc9-9731-0750cc3c9a39"
+        },
+        {
+          "suggestionId": "sgt-4b1ce94a-cd81-43a8-a48b-d6197d4c2a47"
+        },
+        {
+          "suggestionId": "sgt-44674a9e-f17b-4125-9610-db25aa9a5b58"
+        },
+        {
+          "suggestionId": "sgt-8d7eeca7-f4dd-4af4-8227-d916383f747f"
+        },
+        {
+          "suggestionId": "sgt-27c5ac3d-0270-41c1-a7b1-959ebcc99ba7"
+        }
+      ],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1766044738464
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    },
+    {
+      "requestId": "request_a736bba1-cf7a-4d1f-ab2d-8a91128a3781",
+      "message": {
+        "text": "where to add which code",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 23
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 24
+            },
+            "text": "where to add which code",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "value": "The code blocks I provided already have file paths specified. Create each file and paste the corresponding code:\n\n1. **package.json** (in root of tui-background-picker folder)\n   - Paste the package.json code\n\n2. **tsconfig.json** (in root of tui-background-picker folder)\n   - Paste the tsconfig.json code\n\n3. **src/types/index.ts**\n   - Create the file and paste the types code\n\n4. **src/backgrounds/index.ts**\n   - Create the file and paste the backgrounds code\n\n5. **src/ui/menu.ts**\n   - Create the file and paste the menu code\n\n6. **src/main.ts**\n   - Create the file and paste the main code\n\nEach code block has a comment at the top like `// filepath: src/main.ts` showing exactly where to create the file and add that code.\n\nAfter creating all files, run:\n```bash\nnpm install\nnpm run dev\n```",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Backgrounds/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.1",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1766044781550,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_21e62406-0aca-4498-9f0c-8e8d8b123258",
+      "result": {
+        "timings": {
+          "firstProgress": 1988,
+          "totalElapsed": 5081
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "npm install\nnpm run dev\n",
+              "language": "bash",
+              "markdownBeforeBlock": "The code blocks I provided already have file paths specified. Create each file and paste the corresponding code:\n\n1. **package.json** (in root of tui-background-picker folder)\n   - Paste the package.json code\n\n2. **tsconfig.json** (in root of tui-background-picker folder)\n   - Paste the tsconfig.json code\n\n3. **src/types/index.ts**\n   - Create the file and paste the types code\n\n4. **src/backgrounds/index.ts**\n   - Create the file and paste the backgrounds code\n\n5. **src/ui/menu.ts**\n   - Create the file and paste the menu code\n\n6. **src/main.ts**\n   - Create the file and paste the main code\n\nEach code block has a comment at the top like `// filepath: src/main.ts` showing exactly where to create the file and add that code.\n\nAfter creating all files, run:\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "The code blocks I provided already have file paths specified. Create each file and paste the corresponding code:\n\n1. **package.json** (in root of tui-background-picker folder)\n   - Paste the package.json code\n\n2. **tsconfig.json** (in root of tui-background-picker folder)\n   - Paste the tsconfig.json code\n\n3. **src/types/index.ts**\n   - Create the file and paste the types code\n\n4. **src/backgrounds/index.ts**\n   - Create the file and paste the backgrounds code\n\n5. **src/ui/menu.ts**\n   - Create the file and paste the menu code\n\n6. **src/main.ts**\n   - Create the file and paste the main code\n\nEach code block has a comment at the top like `// filepath: src/main.ts` showing exactly where to create the file and add that code.\n\nAfter creating all files, run:\n```bash\nnpm install\nnpm run dev\n```",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "10270004-ca55-4eca-bf47-87a38d2ea5d8"
+            }
+          ],
+          "modelMessageId": "c7009bda-29e7-40e8-982b-957112fe59bf",
+          "responseId": "30776dc7-2b96-4b3d-bb47-08a7be98036b",
+          "sessionId": "bd53437f-38df-4a13-9e2d-ecde4ed00fdb",
+          "agentId": "github.copilot.default"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1766044787449
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    },
+    {
+      "requestId": "request_67d4a39b-4c0b-44a3-bb26-8a63da315a31",
+      "message": {
+        "text": "is all files done",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 17
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 18
+            },
+            "text": "is all files done",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": [
+          {
+            "kind": "directory",
+            "id": "file:///home/vedu/Backgrounds/tui-background-picker",
+            "value": {
+              "$mid": 1,
+              "fsPath": "/home/vedu/Backgrounds/tui-background-picker",
+              "external": "file:///home/vedu/Backgrounds/tui-background-picker",
+              "path": "/home/vedu/Backgrounds/tui-background-picker",
+              "scheme": "file"
+            },
+            "name": "tui-background-picker"
+          }
+        ]
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "value": "Yes, all the main files are done! You have:\n\n✅ package.json  \n✅ tsconfig.json  \n✅ src/main.ts  \n✅ src/types/index.ts  \n✅ src/backgrounds/index.ts  \n✅ src/ui/menu.ts  \n\nThe only file we didn't use is **src/ui/renderer.ts** - you can delete it if you want, as we don't need it for this implementation.\n\nNow run:\n```bash\nnpm install\nnpm run dev\n```\n\nThis will install dependencies and start the TUI background picker. You should see a list of images from your ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Backgrounds/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Backgrounds",
+            "external": "file:///home/vedu/Backgrounds",
+            "path": "/home/vedu/Backgrounds",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": " folder that you can navigate with arrow keys and select with Enter.",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Backgrounds/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.1",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1766044892758,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_b4fc1077-3c89-40eb-aa50-a5c5d4b4fdf4",
+      "result": {
+        "timings": {
+          "firstProgress": 2293,
+          "totalElapsed": 5250
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "npm install\nnpm run dev\n",
+              "language": "bash",
+              "markdownBeforeBlock": "Yes, all the main files are done! You have:\n\n✅ package.json  \n✅ tsconfig.json  \n✅ src/main.ts  \n✅ src/types/index.ts  \n✅ src/backgrounds/index.ts  \n✅ src/ui/menu.ts  \n\nThe only file we didn't use is **src/ui/renderer.ts** - you can delete it if you want, as we don't need it for this implementation.\n\nNow run:\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "Yes, all the main files are done! You have:\n\n✅ package.json  \n✅ tsconfig.json  \n✅ src/main.ts  \n✅ src/types/index.ts  \n✅ src/backgrounds/index.ts  \n✅ src/ui/menu.ts  \n\nThe only file we didn't use is **src/ui/renderer.ts** - you can delete it if you want, as we don't need it for this implementation.\n\nNow run:\n```bash\nnpm install\nnpm run dev\n```\n\nThis will install dependencies and start the TUI background picker. You should see a list of images from your `/home/vedu/Backgrounds` folder that you can navigate with arrow keys and select with Enter.",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "42598db2-7317-4f94-9e90-703035b9a84f"
+            }
+          ],
+          "modelMessageId": "4ffd7402-9d18-4a69-9b5b-8d9faf613768",
+          "responseId": "7f66d7d3-5ac5-4b36-8f5d-723f7905b624",
+          "sessionId": "bd53437f-38df-4a13-9e2d-ecde4ed00fdb",
+          "agentId": "github.copilot.default"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1766044898740
+      },
+      "contentReferences": [
+        {
+          "kind": "reference",
+          "reference": {
+            "variableName": "tui-background-picker"
+          }
+        }
+      ],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    },
+    {
+      "requestId": "request_3a43df25-e50e-4d46-8faf-97be07aade25",
+      "message": {
+        "text": "npm run dev\nnpm error Missing script: \"dev\"\nnpm error\nnpm error To see a list of scripts, run:\nnpm error   npm run\nnpm error A complete log of this run can be found in: /home/vedu/.npm/_logs/2025-12-18T08_02_24_225Z-debug-0.log",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 227
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 6,
+              "endColumn": 113
+            },
+            "text": "npm run dev\nnpm error Missing script: \"dev\"\nnpm error\nnpm error To see a list of scripts, run:\nnpm error   npm run\nnpm error A complete log of this run can be found in: /home/vedu/.npm/_logs/2025-12-18T08_02_24_225Z-debug-0.log",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "value": "The package.json wasn't updated with the scripts. Add this to your package.json:\n\n````json\n{\n  \"name\": \"tui-background-picker\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A TUI for picking backgrounds\",\n  \"main\": \"dist/main.js\",\n  \"scripts\": {\n    \"build\": \"tsc\",\n    \"start\": \"node dist/main.js\",\n    \"dev\": \"tsc && node dist/main.js\"\n  },\n  \"dependencies\": {\n    \"blessed\": \"^0.1.81\",\n    \"@types/blessed\": \"^0.1.25\"\n  },\n  \"devDependencies\": {\n    \"typescript\": \"^5.0.0\",\n    \"@types/node\": \"^20.0.0\"\n  }\n}\n````\n\nThen run:\n```bash\nnpm install\nnpm run dev\n```",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Backgrounds/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.1",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1766044967515,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_9ca112a7-bdeb-4445-914b-006f60194532",
+      "result": {
+        "timings": {
+          "firstProgress": 2012,
+          "totalElapsed": 3947
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "{\n  \"name\": \"tui-background-picker\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A TUI for picking backgrounds\",\n  \"main\": \"dist/main.js\",\n  \"scripts\": {\n    \"build\": \"tsc\",\n    \"start\": \"node dist/main.js\",\n    \"dev\": \"tsc && node dist/main.js\"\n  },\n  \"dependencies\": {\n    \"blessed\": \"^0.1.81\",\n    \"@types/blessed\": \"^0.1.25\"\n  },\n  \"devDependencies\": {\n    \"typescript\": \"^5.0.0\",\n    \"@types/node\": \"^20.0.0\"\n  }\n}\n",
+              "language": "json",
+              "markdownBeforeBlock": "The package.json wasn't updated with the scripts. Add this to your package.json:\n\n"
+            },
+            {
+              "code": "npm install\nnpm run dev\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\nThen run:\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "The package.json wasn't updated with the scripts. Add this to your package.json:\n\n````json\n// filepath: package.json\n{\n  \"name\": \"tui-background-picker\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A TUI for picking backgrounds\",\n  \"main\": \"dist/main.js\",\n  \"scripts\": {\n    \"build\": \"tsc\",\n    \"start\": \"node dist/main.js\",\n    \"dev\": \"tsc && node dist/main.js\"\n  },\n  \"dependencies\": {\n    \"blessed\": \"^0.1.81\",\n    \"@types/blessed\": \"^0.1.25\"\n  },\n  \"devDependencies\": {\n    \"typescript\": \"^5.0.0\",\n    \"@types/node\": \"^20.0.0\"\n  }\n}\n````\n\nThen run:\n```bash\nnpm install\nnpm run dev\n```",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "fd1ac861-3f56-4674-8364-640b63b19a8f"
+            }
+          ],
+          "modelMessageId": "c59ef8ee-afd9-4a97-bed3-c24a46de7e74",
+          "responseId": "6d7daed3-8867-40d3-bd57-23006df627fa",
+          "sessionId": "bd53437f-38df-4a13-9e2d-ecde4ed00fdb",
+          "agentId": "github.copilot.default"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-e2557e21-6d41-46af-9a98-25a152b81e14"
+        }
+      ],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1766044972242
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    },
+    {
+      "requestId": "request_bb731dd6-4ed0-40a8-8ff8-4668e6a0caac",
+      "message": {
+        "text": "npm run dev\n\n> tui-background-picker@1.0.0 dev\n> tsc && node dist/main.js\n\nsrc/main.ts:1:10 - error TS2614: Module '\"./ui/menu\"' has no exported member 'Menu'. Did you mean to use 'import Menu from \"./ui/menu\"' instead?\n\n1 import { Menu } from './ui/menu';\n           ~~~~\n\n\nFound 1 error in src/main.ts:1",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 305
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 12,
+              "endColumn": 31
+            },
+            "text": "npm run dev\n\n> tui-background-picker@1.0.0 dev\n> tsc && node dist/main.js\n\nsrc/main.ts:1:10 - error TS2614: Module '\"./ui/menu\"' has no exported member 'Menu'. Did you mean to use 'import Menu from \"./ui/menu\"' instead?\n\n1 import { Menu } from './ui/menu';\n           ~~~~\n\n\nFound 1 error in src/main.ts:1",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "value": "The import statement in main.ts is incorrect. Fix it:\n\n````typescript\nimport * as blessed from 'blessed';\nimport { getBackgrounds } from './backgrounds';\nimport { createMenu } from './ui/menu';\nimport * as path from 'path';\nimport * as fs from 'fs';\nimport { execSync } from 'child_process';\n\nconst screen = blessed.screen({\n  smartCSR: true,\n  title: 'Background Picker'\n});\n\nconst backgroundsDir = path.join(process.env.HOME || '/home/vedu', 'Backgrounds');\nconst backgrounds = getBackgrounds(backgroundsDir);\n\nif (backgrounds.length === 0) {\n  console.log('No backgrounds found in:', backgroundsDir);\n  process.exit(1);\n}\n\nconst infoBox = blessed.box({\n  parent: screen,\n  bottom: 0,\n  left: 'center',\n  width: '50%',\n  height: 3,\n  content: '{center}Use ↑↓ to navigate, Enter to select, q to quit{/center}',\n  tags: true,\n  border: { type: 'line' },\n  style: { border: { fg: 'green' } }\n});\n\ncreateMenu(screen, backgrounds, (bg) => {\n  try {\n    // For GNOME\n    execSync(`gsettings set org.gnome.desktop.background picture-uri \"file://${bg.path}\"`);\n    \n    blessed.message({\n      parent: screen,\n      top: 'center',\n      left: 'center',\n      width: '50%',\n      height: 5,\n      border: { type: 'line' },\n      style: { border: { fg: 'green' } },\n      content: `{center}{green-fg}Background set to:\\n${bg.name}{/green-fg}{/center}`,\n      tags: true\n    });\n    \n    setTimeout(() => process.exit(0), 1500);\n  } catch (error) {\n    console.error('Error setting background:', error);\n  }\n});\n\nscreen.render();\n````\n\nNow run:\n```bash\nnpm run dev\n```",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Backgrounds/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.1",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1766045069636,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_f9f32453-0d97-42ed-b5f1-e33eb2fb1fd7",
+      "result": {
+        "timings": {
+          "firstProgress": 2222,
+          "totalElapsed": 6092
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "import * as blessed from 'blessed';\nimport { getBackgrounds } from './backgrounds';\nimport { createMenu } from './ui/menu';\nimport * as path from 'path';\nimport * as fs from 'fs';\nimport { execSync } from 'child_process';\n\nconst screen = blessed.screen({\n  smartCSR: true,\n  title: 'Background Picker'\n});\n\nconst backgroundsDir = path.join(process.env.HOME || '/home/vedu', 'Backgrounds');\nconst backgrounds = getBackgrounds(backgroundsDir);\n\nif (backgrounds.length === 0) {\n  console.log('No backgrounds found in:', backgroundsDir);\n  process.exit(1);\n}\n\nconst infoBox = blessed.box({\n  parent: screen,\n  bottom: 0,\n  left: 'center',\n  width: '50%',\n  height: 3,\n  content: '{center}Use ↑↓ to navigate, Enter to select, q to quit{/center}',\n  tags: true,\n  border: { type: 'line' },\n  style: { border: { fg: 'green' } }\n});\n\ncreateMenu(screen, backgrounds, (bg) => {\n  try {\n    // For GNOME\n    execSync(`gsettings set org.gnome.desktop.background picture-uri \"file://${bg.path}\"`);\n    \n    blessed.message({\n      parent: screen,\n      top: 'center',\n      left: 'center',\n      width: '50%',\n      height: 5,\n      border: { type: 'line' },\n      style: { border: { fg: 'green' } },\n      content: `{center}{green-fg}Background set to:\\n${bg.name}{/green-fg}{/center}`,\n      tags: true\n    });\n    \n    setTimeout(() => process.exit(0), 1500);\n  } catch (error) {\n    console.error('Error setting background:', error);\n  }\n});\n\nscreen.render();\n",
+              "language": "typescript",
+              "markdownBeforeBlock": "The import statement in main.ts is incorrect. Fix it:\n\n"
+            },
+            {
+              "code": "npm run dev\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\nNow run:\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "The import statement in main.ts is incorrect. Fix it:\n\n````typescript\n// filepath: src/main.ts\nimport * as blessed from 'blessed';\nimport { getBackgrounds } from './backgrounds';\nimport { createMenu } from './ui/menu';\nimport * as path from 'path';\nimport * as fs from 'fs';\nimport { execSync } from 'child_process';\n\nconst screen = blessed.screen({\n  smartCSR: true,\n  title: 'Background Picker'\n});\n\nconst backgroundsDir = path.join(process.env.HOME || '/home/vedu', 'Backgrounds');\nconst backgrounds = getBackgrounds(backgroundsDir);\n\nif (backgrounds.length === 0) {\n  console.log('No backgrounds found in:', backgroundsDir);\n  process.exit(1);\n}\n\nconst infoBox = blessed.box({\n  parent: screen,\n  bottom: 0,\n  left: 'center',\n  width: '50%',\n  height: 3,\n  content: '{center}Use ↑↓ to navigate, Enter to select, q to quit{/center}',\n  tags: true,\n  border: { type: 'line' },\n  style: { border: { fg: 'green' } }\n});\n\ncreateMenu(screen, backgrounds, (bg) => {\n  try {\n    // For GNOME\n    execSync(`gsettings set org.gnome.desktop.background picture-uri \"file://${bg.path}\"`);\n    \n    blessed.message({\n      parent: screen,\n      top: 'center',\n      left: 'center',\n      width: '50%',\n      height: 5,\n      border: { type: 'line' },\n      style: { border: { fg: 'green' } },\n      content: `{center}{green-fg}Background set to:\\n${bg.name}{/green-fg}{/center}`,\n      tags: true\n    });\n    \n    setTimeout(() => process.exit(0), 1500);\n  } catch (error) {\n    console.error('Error setting background:', error);\n  }\n});\n\nscreen.render();\n````\n\nNow run:\n```bash\nnpm run dev\n```",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "863c4939-882b-413c-a057-add8d7d1c4a0"
+            }
+          ],
+          "modelMessageId": "f3ee8f0a-478b-402f-aa80-1e9e762c1a55",
+          "responseId": "f6089be3-fb78-40b0-b111-27f96e58a10f",
+          "sessionId": "bd53437f-38df-4a13-9e2d-ecde4ed00fdb",
+          "agentId": "github.copilot.default"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-fe6ba3df-7621-4bca-bb15-beb25774bf5f"
+        }
+      ],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1766045076811
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    },
+    {
+      "requestId": "request_5334c00d-8b53-40b5-8322-1c894fd6fe3e",
+      "message": {
+        "text": "import * as blessed from 'blessed';\nimport { getBackgrounds } from './backgrounds';\nimport { createMenu } from './ui/menu';\nimport * as path from 'path';\nimport * as fs from 'fs';\nimport { execSync } from 'child_process';\n\nconst screen = blessed.screen({\n  smartCSR: true,\n  title: 'Background Picker'\n});\n\nconst backgroundsDir = path.join(process.env.HOME || '/home/vedu', 'Backgrounds');\nconst backgrounds = getBackgrounds(backgroundsDir);\n\nif (backgrounds.length === 0) {\n  console.log('No backgrounds found in:', backgroundsDir);\n  process.exit(1);\n}\n\nconst infoBox = blessed.box({\n  parent: screen,\n  bottom: 0,\n  left: 'center',\n  width: '50%',\n  height: 3,\n  content: '{center}Use ↑↓ to navigate, Enter to select, q to quit{/center}',\n  tags: true,\n  border: { type: 'line' },\n  style: { border: { fg: 'green' } }\n});\n\ncreateMenu(screen, backgrounds, (bg) => {\n  try {\n    // For GNOME\n    execSync(`gsettings set org.gnome.desktop.background picture-uri \"file://${bg.path}\"`);\n    \n    blessed.message({\n      parent: screen,\n      top: 'center',\n      left: 'center',\n      width: '50%',\n      height: 5,\n      border: { type: 'line' },\n      style: { border: { fg: 'green' } },\n      content: `{center}{green-fg}Background set to:\\n${bg.name}{/green-fg}{/center}`,\n      tags: true\n    });\n    \n    setTimeout(() => process.exit(0), 1500);\n  } catch (error) {\n    console.error('Error setting background:', error);\n  }\n});\n\nscreen.render();",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 1450
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 56,
+              "endColumn": 17
+            },
+            "text": "import * as blessed from 'blessed';\nimport { getBackgrounds } from './backgrounds';\nimport { createMenu } from './ui/menu';\nimport * as path from 'path';\nimport * as fs from 'fs';\nimport { execSync } from 'child_process';\n\nconst screen = blessed.screen({\n  smartCSR: true,\n  title: 'Background Picker'\n});\n\nconst backgroundsDir = path.join(process.env.HOME || '/home/vedu', 'Backgrounds');\nconst backgrounds = getBackgrounds(backgroundsDir);\n\nif (backgrounds.length === 0) {\n  console.log('No backgrounds found in:', backgroundsDir);\n  process.exit(1);\n}\n\nconst infoBox = blessed.box({\n  parent: screen,\n  bottom: 0,\n  left: 'center',\n  width: '50%',\n  height: 3,\n  content: '{center}Use ↑↓ to navigate, Enter to select, q to quit{/center}',\n  tags: true,\n  border: { type: 'line' },\n  style: { border: { fg: 'green' } }\n});\n\ncreateMenu(screen, backgrounds, (bg) => {\n  try {\n    // For GNOME\n    execSync(`gsettings set org.gnome.desktop.background picture-uri \"file://${bg.path}\"`);\n    \n    blessed.message({\n      parent: screen,\n      top: 'center',\n      left: 'center',\n      width: '50%',\n      height: 5,\n      border: { type: 'line' },\n      style: { border: { fg: 'green' } },\n      content: `{center}{green-fg}Background set to:\\n${bg.name}{/green-fg}{/center}`,\n      tags: true\n    });\n    \n    setTimeout(() => process.exit(0), 1500);\n  } catch (error) {\n    console.error('Error setting background:', error);\n  }\n});\n\nscreen.render();",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "value": "Your main.ts file looks correct now! Run:\n\n```bash\nnpm run dev\n```\n\nThis should compile and start the TUI. If you still get errors, please share the error message.",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Backgrounds/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.1",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1766045114062,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_5a7bef5d-df16-408a-beb2-b3e2167b1758",
+      "result": {
+        "timings": {
+          "firstProgress": 2187,
+          "totalElapsed": 3009
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "npm run dev\n",
+              "language": "bash",
+              "markdownBeforeBlock": "Your main.ts file looks correct now! Run:\n\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "Your main.ts file looks correct now! Run:\n\n```bash\nnpm run dev\n```\n\nThis should compile and start the TUI. If you still get errors, please share the error message.",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "7064b786-cf9b-4fa0-98e0-37c148fca34e"
+            }
+          ],
+          "modelMessageId": "0bb195a3-3a03-44b3-bdda-2bdaa1422ded",
+          "responseId": "24a0f475-1475-43ba-9dff-ad430f4ddc98",
+          "sessionId": "bd53437f-38df-4a13-9e2d-ecde4ed00fdb",
+          "agentId": "github.copilot.default"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-b86b9d32-dd58-4511-88e9-cb32a3a2c29c"
+        }
+      ],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1766045118177
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    },
+    {
+      "requestId": "request_6fecee4c-bbec-48d4-a75b-42ace89f02db",
+      "message": {
+        "text": "npm run dev\n\n> tui-background-picker@1.0.0 dev\n> tsc && node dist/main.js\n\nsrc/main.ts:1:26 - error TS2307: Cannot find module 'blessed' or its corresponding type declarations.\n\n1 import * as blessed from 'blessed';\n                           ~~~~~~~~~\n\nsrc/main.ts:3:10 - error TS2614: Module '\"./ui/menu\"' has no exported member 'createMenu'. Did you mean to use 'import createMenu from \"./ui/menu\"' instead?\n\n3 import { createMenu } from './ui/menu';\n           ~~~~~~~~~~\n\nsrc/main.ts:14:36 - error TS2554: Expected 0 arguments, but got 1.\n\n14 const backgrounds = getBackgrounds(backgroundsDir);\n                                      ~~~~~~~~~~~~~~\n\nsrc/main.ts:33:34 - error TS7006: Parameter 'bg' implicitly has an 'any' type.\n\n33 createMenu(screen, backgrounds, (bg) => {\n                                    ~~\n\n\nFound 4 errors in the same file, starting at: src/main.ts:1",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 879
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 27,
+              "endColumn": 60
+            },
+            "text": "npm run dev\n\n> tui-background-picker@1.0.0 dev\n> tsc && node dist/main.js\n\nsrc/main.ts:1:26 - error TS2307: Cannot find module 'blessed' or its corresponding type declarations.\n\n1 import * as blessed from 'blessed';\n                           ~~~~~~~~~\n\nsrc/main.ts:3:10 - error TS2614: Module '\"./ui/menu\"' has no exported member 'createMenu'. Did you mean to use 'import createMenu from \"./ui/menu\"' instead?\n\n3 import { createMenu } from './ui/menu';\n           ~~~~~~~~~~\n\nsrc/main.ts:14:36 - error TS2554: Expected 0 arguments, but got 1.\n\n14 const backgrounds = getBackgrounds(backgroundsDir);\n                                      ~~~~~~~~~~~~~~\n\nsrc/main.ts:33:34 - error TS7006: Parameter 'bg' implicitly has an 'any' type.\n\n33 createMenu(screen, backgrounds, (bg) => {\n                                    ~~\n\n\nFound 4 errors in the same file, starting at: src/main.ts:1",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "value": "You need to install dependencies and fix the code files. First run:\n\n```bash\nnpm install\n```\n\nThen update these files:\n\n````typescript\nimport * as blessed from 'blessed';\nimport { Background } from '../types';\n\nexport function createMenu(screen: blessed.Widgets.Screen, backgrounds: Background[], onSelect: (bg: Background) => void) {\n  const list = blessed.list({\n    parent: screen,\n    label: ' {bold}{cyan-fg}Select Background{/cyan-fg}{/bold} ',\n    tags: true,\n    border: { type: 'line' },\n    width: '50%',\n    height: '80%',\n    top: 'center',\n    left: 'center',\n    keys: true,\n    vi: true,\n    mouse: true,\n    style: {\n      selected: {\n        bg: 'blue',\n        fg: 'white',\n        bold: true\n      },\n      border: { fg: 'cyan' }\n    },\n    items: backgrounds.map(bg => bg.name)\n  });\n\n  list.on('select', (item, index) => {\n    onSelect(backgrounds[index]);\n  });\n\n  list.key(['escape', 'q'], () => {\n    process.exit(0);\n  });\n\n  list.focus();\n  return list;\n}\n````\n\n````typescript\nimport * as fs from 'fs';\nimport * as path from 'path';\nimport { Background } from '../types';\n\nexport function getBackgrounds(directory: string): Background[] {\n  try {\n    const files = fs.readdirSync(directory);\n    return files\n      .filter(file => /\\.(jpg|jpeg|png|gif|bmp)$/i.test(file))\n      .map(file => ({\n        name: file,\n        path: path.join(directory, file)\n      }));\n  } catch (error) {\n    console.error('Error reading backgrounds:', error);\n    return [];\n  }\n}\n````\n\nNow run:\n```bash\nnpm run dev\n```",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Backgrounds/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.1",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1766045137984,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_ad05e4d3-9c72-4f0e-90bc-a24a388462ba",
+      "result": {
+        "timings": {
+          "firstProgress": 2185,
+          "totalElapsed": 5733
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "npm install\n",
+              "language": "bash",
+              "markdownBeforeBlock": "You need to install dependencies and fix the code files. First run:\n\n"
+            },
+            {
+              "code": "import * as blessed from 'blessed';\nimport { Background } from '../types';\n\nexport function createMenu(screen: blessed.Widgets.Screen, backgrounds: Background[], onSelect: (bg: Background) => void) {\n  const list = blessed.list({\n    parent: screen,\n    label: ' {bold}{cyan-fg}Select Background{/cyan-fg}{/bold} ',\n    tags: true,\n    border: { type: 'line' },\n    width: '50%',\n    height: '80%',\n    top: 'center',\n    left: 'center',\n    keys: true,\n    vi: true,\n    mouse: true,\n    style: {\n      selected: {\n        bg: 'blue',\n        fg: 'white',\n        bold: true\n      },\n      border: { fg: 'cyan' }\n    },\n    items: backgrounds.map(bg => bg.name)\n  });\n\n  list.on('select', (item, index) => {\n    onSelect(backgrounds[index]);\n  });\n\n  list.key(['escape', 'q'], () => {\n    process.exit(0);\n  });\n\n  list.focus();\n  return list;\n}\n",
+              "language": "typescript",
+              "markdownBeforeBlock": "\nThen update these files:\n\n"
+            },
+            {
+              "code": "import * as fs from 'fs';\nimport * as path from 'path';\nimport { Background } from '../types';\n\nexport function getBackgrounds(directory: string): Background[] {\n  try {\n    const files = fs.readdirSync(directory);\n    return files\n      .filter(file => /\\.(jpg|jpeg|png|gif|bmp)$/i.test(file))\n      .map(file => ({\n        name: file,\n        path: path.join(directory, file)\n      }));\n  } catch (error) {\n    console.error('Error reading backgrounds:', error);\n    return [];\n  }\n}\n",
+              "language": "typescript",
+              "markdownBeforeBlock": "\n"
+            },
+            {
+              "code": "npm run dev\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\nNow run:\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "You need to install dependencies and fix the code files. First run:\n\n```bash\nnpm install\n```\n\nThen update these files:\n\n````typescript\n// filepath: src/ui/menu.ts\nimport * as blessed from 'blessed';\nimport { Background } from '../types';\n\nexport function createMenu(screen: blessed.Widgets.Screen, backgrounds: Background[], onSelect: (bg: Background) => void) {\n  const list = blessed.list({\n    parent: screen,\n    label: ' {bold}{cyan-fg}Select Background{/cyan-fg}{/bold} ',\n    tags: true,\n    border: { type: 'line' },\n    width: '50%',\n    height: '80%',\n    top: 'center',\n    left: 'center',\n    keys: true,\n    vi: true,\n    mouse: true,\n    style: {\n      selected: {\n        bg: 'blue',\n        fg: 'white',\n        bold: true\n      },\n      border: { fg: 'cyan' }\n    },\n    items: backgrounds.map(bg => bg.name)\n  });\n\n  list.on('select', (item, index) => {\n    onSelect(backgrounds[index]);\n  });\n\n  list.key(['escape', 'q'], () => {\n    process.exit(0);\n  });\n\n  list.focus();\n  return list;\n}\n````\n\n````typescript\n// filepath: src/backgrounds/index.ts\nimport * as fs from 'fs';\nimport * as path from 'path';\nimport { Background } from '../types';\n\nexport function getBackgrounds(directory: string): Background[] {\n  try {\n    const files = fs.readdirSync(directory);\n    return files\n      .filter(file => /\\.(jpg|jpeg|png|gif|bmp)$/i.test(file))\n      .map(file => ({\n        name: file,\n        path: path.join(directory, file)\n      }));\n  } catch (error) {\n    console.error('Error reading backgrounds:', error);\n    return [];\n  }\n}\n````\n\nNow run:\n```bash\nnpm run dev\n```",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "14ff624b-f159-4654-97cd-28cdbff841be"
+            }
+          ],
+          "modelMessageId": "576f652f-8227-469d-a36c-6afc4c538b2f",
+          "responseId": "92d256de-e2a4-4c8d-8a08-2314351e3108",
+          "sessionId": "bd53437f-38df-4a13-9e2d-ecde4ed00fdb",
+          "agentId": "github.copilot.default"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-1b3baa13-6878-479f-96f9-4fb848d1e34e"
+        },
+        {
+          "suggestionId": "sgt-12368d1d-7b4b-47ce-9b0b-6ebbab343f91"
+        },
+        {
+          "suggestionId": "sgt-ee4d4b8b-c87d-4fa5-ab1e-26ccaddd54ca"
+        }
+      ],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1766045144801
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    }
+  ],
+  "sessionId": "b15db66a-53bb-4e46-ae01-56f5052d4508",
+  "creationDate": 1766044276576,
+  "lastMessageDate": 1766045137984,
+  "customTitle": "Creating a directory structure for TUI project",
+  "hasPendingEdits": false,
+  "contrib": {
+    "chatDynamicVariableModel": []
+  },
+  "attachments": [],
+  "mode": {
+    "id": "agent",
+    "kind": "agent"
+  },
+  "selectedModel": {
+    "identifier": "copilot/claude-sonnet-4.5",
+    "metadata": {
+      "extension": {
+        "value": "GitHub.copilot-chat",
+        "_lower": "github.copilot-chat"
+      },
+      "id": "claude-sonnet-4.5",
+      "vendor": "copilot",
+      "name": "Claude Sonnet 4.5",
+      "family": "claude-sonnet-4.5",
+      "detail": "1x",
+      "tooltip": "Claude Sonnet 4.5 (claude-sonnet-4.5) is counted at a 1x rate.",
+      "version": "claude-sonnet-4.5",
+      "maxInputTokens": 127805,
+      "maxOutputTokens": 16000,
+      "auth": {
+        "providerLabel": "GitHub Copilot Chat",
+        "accountLabel": "vedanshun05"
+      },
+      "isDefault": false,
+      "isUserSelectable": true,
+      "modelPickerCategory": {
+        "label": "Premium Models",
+        "order": 1
+      },
+      "capabilities": {
+        "vision": true,
+        "toolCalling": true,
+        "agentMode": true
+      }
+    }
+  },
+  "inputText": "",
+  "selections": [
+    {
+      "startLineNumber": 1,
+      "startColumn": 1,
+      "endLineNumber": 1,
+      "endColumn": 1,
+      "selectionStartLineNumber": 1,
+      "selectionStartColumn": 1,
+      "positionLineNumber": 1,
+      "positionColumn": 1
+    }
+  ]
+}

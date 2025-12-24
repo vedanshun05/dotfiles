@@ -1,0 +1,10 @@
+<application>
+  <component name="Trusted.Paths">
+    <option name="TRUSTED_PROJECT_PATHS">
+      <map>
+        <entry key="$USER_HOME$/.cache/JetBrains/IntelliJIdea2025.3/demo/IdeaLearningProject" value="true" />
+        <entry key="$USER_HOME$/Work/Term 6/Intro To Spring Boot/SpringBoot-RideShare" value="true" />
+      </map>
+    </option>
+  </component>
+</application>

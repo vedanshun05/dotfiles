@@ -1,0 +1,1117 @@
+{
+  "version": 3,
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "request_487ce836-08ab-4ef5-83c3-f5f6bc61f546",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 40
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 41
+            },
+            "text": "hey look for any nautilus specific files",
+            "kind": "text"
+          }
+        ],
+        "text": "hey look for any nautilus specific files"
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "kind": "progressTaskSerialized",
+          "content": {
+            "value": "Collecting workspace information",
+            "uris": {}
+          },
+          "progress": []
+        },
+        {
+          "value": "I don't see any Nautilus-specific configuration files in your workspace. The theme files you have cover many applications (Alacritty, Kitty, Ghostty, Waybar, Hyprland, GTK, VSCode, Firefox, etc.), but there's no dedicated Nautilus theme file.\n\nHowever, Nautilus (GNOME Files) typically uses GTK theming, so it would be styled by your ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "name": "gtk.css",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": " file. Looking at that file, it defines comprehensive GTK color variables that should affect Nautilus:\n\n- `@define-color background #000000;`\n- `@define-color foreground #EFEFEF;`\n- Window, sidebar, header bar colors\n- File dialog colors via `filechooser` rules\n\nIf you want to customize Nautilus specifically, you could:\n\n1. **Add Nautilus-specific rules to ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "name": "gtk.css",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "**:\n```css\n/* Nautilus specific styling */\n.nautilus-window {\n    background-color: @background;\n    color: @foreground;\n}\n```\n\n2. **Create a new file** like `nautilus.css` with Nautilus-specific overrides\n\n3. **Use the existing GTK variables** which should already be theming Nautilus through the general GTK styling in ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "name": "gtk.css",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "\n\nWould you like me to help you add specific Nautilus styling rules?",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.1",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.workspace",
+        "description": "Ask about your workspace",
+        "when": "!github.copilot.interactiveSession.disabled",
+        "metadata": {
+          "sampleRequest": "How do I build this project?",
+          "themeIcon": {
+            "id": "code"
+          },
+          "hasFollowups": false,
+          "supportIssueReporting": false
+        },
+        "name": "workspace",
+        "fullName": "Workspace",
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent",
+          "ask",
+          "edit"
+        ],
+        "slashCommands": [
+          {
+            "name": "explain",
+            "description": "Explain how the code in your active editor works"
+          },
+          {
+            "name": "tests",
+            "description": "Generate unit tests for the selected code",
+            "disambiguation": [
+              {
+                "category": "create_tests",
+                "description": "The user wants to generate unit tests.",
+                "examples": [
+                  "Generate tests for my selection using pytest."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "fix",
+            "description": "Propose a fix for the problems in the selected code",
+            "sampleRequest": "There is a problem in this code. Rewrite the code to show it with the bug fixed."
+          },
+          {
+            "name": "new",
+            "description": "Scaffold code for a new file or project in a workspace",
+            "sampleRequest": "Create a RESTful API server using typescript",
+            "isSticky": true,
+            "disambiguation": [
+              {
+                "category": "create_new_workspace_or_extension",
+                "description": "The user wants to create a complete Visual Studio Code workspace from scratch, such as a new application or a Visual Studio Code extension. Use this category only if the question relates to generating or creating new workspaces in Visual Studio Code. Do not use this category for updating existing code or generating sample code snippets",
+                "examples": [
+                  "Scaffold a Node server.",
+                  "Create a sample project which uses the fileSystemProvider API.",
+                  "react application"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "newNotebook",
+            "description": "Create a new Jupyter Notebook",
+            "sampleRequest": "How do I create a notebook to load data from a csv file?",
+            "disambiguation": [
+              {
+                "category": "create_jupyter_notebook",
+                "description": "The user wants to create a new Jupyter notebook in Visual Studio Code.",
+                "examples": [
+                  "Create a notebook to analyze this CSV file."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "setupTests",
+            "description": "Set up tests in your project (Experimental)",
+            "sampleRequest": "add playwright tests to my project",
+            "when": "config.github.copilot.chat.setupTests.enabled",
+            "disambiguation": [
+              {
+                "category": "set_up_tests",
+                "description": "The user wants to configure project test setup, framework, or test runner. The user does not want to fix their existing tests.",
+                "examples": [
+                  "Set up tests for this project."
+                ]
+              }
+            ]
+          }
+        ],
+        "disambiguation": [
+          {
+            "category": "workspace_project_questions",
+            "description": "The user wants to learn about or update the code or files in their current workspace. Questions in this category may be about understanding what the whole workspace does or locating the implementation of some code. This does not include generating or updating tests.",
+            "examples": [
+              "What does this project do?"
+            ]
+          },
+          {
+            "category": "find_code_in_workspace",
+            "description": "The user wants to locate the implementation of some functionality in their current workspace.",
+            "examples": [
+              "Where is the tree widget implemented?"
+            ]
+          },
+          {
+            "category": "generate_with_workspace_context",
+            "description": "The user wants to generate code based on multiple files in the workspace and did not specify which files to reference.",
+            "examples": [
+              "Create a README for this project."
+            ]
+          }
+        ]
+      },
+      "timestamp": 1766024040335,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_eadd413e-826d-4efa-acb1-0a63309c5df3",
+      "result": {
+        "timings": {
+          "firstProgress": 3084,
+          "totalElapsed": 8896
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "/* Nautilus specific styling */\n.nautilus-window {\n    background-color: @background;\n    color: @foreground;\n}\n",
+              "language": "css",
+              "markdownBeforeBlock": "I don't see any Nautilus-specific configuration files in your workspace. The theme files you have cover many applications (Alacritty, Kitty, Ghostty, Waybar, Hyprland, GTK, VSCode, Firefox, etc.), but there's no dedicated Nautilus theme file.\n\nHowever, Nautilus (GNOME Files) typically uses GTK theming, so it would be styled by your  file. Looking at that file, it defines comprehensive GTK color variables that should affect Nautilus:\n\n- `@define-color background #000000;`\n- `@define-color foreground #EFEFEF;`\n- Window, sidebar, header bar colors\n- File dialog colors via `filechooser` rules\n\nIf you want to customize Nautilus specifically, you could:\n\n1. **Add Nautilus-specific rules to **:\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "I don't see any Nautilus-specific configuration files in your workspace. The theme files you have cover many applications (Alacritty, Kitty, Ghostty, Waybar, Hyprland, GTK, VSCode, Firefox, etc.), but there's no dedicated Nautilus theme file.\n\nHowever, Nautilus (GNOME Files) typically uses GTK theming, so it would be styled by your [gtk.css](gtk.css) file. Looking at that file, it defines comprehensive GTK color variables that should affect Nautilus:\n\n- `@define-color background #000000;`\n- `@define-color foreground #EFEFEF;`\n- Window, sidebar, header bar colors\n- File dialog colors via `filechooser` rules\n\nIf you want to customize Nautilus specifically, you could:\n\n1. **Add Nautilus-specific rules to [gtk.css](gtk.css)**:\n```css\n/* Nautilus specific styling */\n.nautilus-window {\n    background-color: @background;\n    color: @foreground;\n}\n```\n\n2. **Create a new file** like `nautilus.css` with Nautilus-specific overrides\n\n3. **Use the existing GTK variables** which should already be theming Nautilus through the general GTK styling in [gtk.css](gtk.css)\n\nWould you like me to help you add specific Nautilus styling rules?",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "fddd1ae1-0062-4953-a71d-f3d705fd479d"
+            }
+          ],
+          "modelMessageId": "14bf6366-364c-463c-99f6-b59353b84f37",
+          "responseId": "9d0019a2-afc7-4173-879d-7a04181910c5",
+          "sessionId": "7b45645e-b568-4a20-b1a2-ead4999e57e9",
+          "agentId": "github.copilot.workspace"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-97de94c3-ecf4-4365-873e-1c3820cc4cdd"
+        }
+      ],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1766024049997
+      },
+      "contentReferences": [
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/alacritty.toml",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/alacritty.toml",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/alacritty.toml",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/btop.theme",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/btop.theme",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/btop.theme",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/cava_theme",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/cava_theme",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/cava_theme",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/chromium.theme",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/chromium.theme",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/chromium.theme",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/firefox.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/firefox.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/firefox.css",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/ghostty-theme.conf",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/ghostty-theme.conf",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/ghostty-theme.conf",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/ghostty.conf",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/ghostty.conf",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/ghostty.conf",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/hyprland.conf",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/hyprland.conf",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/hyprland.conf",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/hyprlock.conf",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/hyprlock.conf",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/hyprlock.conf",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/icons.theme",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/icons.theme",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/icons.theme",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/kitty.conf",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/kitty.conf",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/kitty.conf",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/mako.ini",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/mako.ini",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/mako.ini",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/neovim.lua",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/neovim.lua",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/neovim.lua",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/README.md",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/README.md",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/README.md",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/snowbar/config.jsonc",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/snowbar/config.jsonc",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/snowbar/config.jsonc",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/snowbar/style.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/snowbar/style.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/snowbar/style.css",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/steam.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/steam.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/steam.css",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/swayosd.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/swayosd.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/swayosd.css",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/vencord.theme.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/vencord.theme.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/vencord.theme.css",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/vscode_colors.json",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/vscode_colors.json",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/vscode_colors.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/vscode.json",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/vscode.json",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/vscode.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/walker.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/walker.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/walker.css",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/waybar.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/waybar.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/waybar.css",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        }
+      ],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    },
+    {
+      "requestId": "request_da383f35-21a9-463c-9a6a-9c8c80dacb01",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 37
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 38
+            },
+            "text": "how to do that on my current nautilus",
+            "kind": "text"
+          }
+        ],
+        "text": "how to do that on my current nautilus"
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "value": "To apply GTK theming to your current Nautilus installation on Linux, here's what you need to do:\n\n## 1. Check your GTK version\n```bash\nnautilus --version\n```\n\nNautilus uses GTK 3 or GTK 4 depending on version.\n\n## 2. Place your ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": " file in the correct location\n\nFor **GTK 3** (most common):\n```bash\nmkdir -p ~/.config/gtk-3.0\ncp ~/.config/omarchy/themes/snow_black/gtk.css ~/.config/gtk-3.0/gtk.css\n```\n\nFor **GTK 4** (newer versions):\n```bash\nmkdir -p ~/.config/gtk-4.0\ncp ~/.config/omarchy/themes/snow_black/gtk.css ~/.config/gtk-4.0/gtk.css\n```\n\n## 3. Restart Nautilus\n```bash\nnautilus -q\nnautilus &\n```\n\n## 4. To make changes permanent\nYou could create a symlink instead of copying:\n```bash\nln -sf ~/.config/omarchy/themes/snow_black/gtk.css ~/.config/gtk-3.0/gtk.css\nln -sf ~/.config/omarchy/themes/snow_black/gtk.css ~/.config/gtk-4.0/gtk.css\n```\n\nThis way, any changes to your theme's ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": " will automatically apply to Nautilus.\n\n**Note**: Your current ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "external": "file:///home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/gtk.css",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": " uses GTK 3 syntax (`@define-color`), which should work for most Nautilus installations.",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.1",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1766024100585,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_3ed9265b-c39e-4a78-907d-ef5a64bc06fc",
+      "result": {
+        "timings": {
+          "firstProgress": 2672,
+          "totalElapsed": 7375
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "nautilus --version\n",
+              "language": "bash",
+              "markdownBeforeBlock": "To apply GTK theming to your current Nautilus installation on Linux, here's what you need to do:\n\n## 1. Check your GTK version\n"
+            },
+            {
+              "code": "mkdir -p ~/.config/gtk-3.0\ncp ~/.config/omarchy/themes/snow_black/gtk.css ~/.config/gtk-3.0/gtk.css\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\nNautilus uses GTK 3 or GTK 4 depending on version.\n\n## 2. Place your  file in the correct location\n\nFor **GTK 3** (most common):\n"
+            },
+            {
+              "code": "mkdir -p ~/.config/gtk-4.0\ncp ~/.config/omarchy/themes/snow_black/gtk.css ~/.config/gtk-4.0/gtk.css\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\nFor **GTK 4** (newer versions):\n"
+            },
+            {
+              "code": "nautilus -q\nnautilus &\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\n## 3. Restart Nautilus\n"
+            },
+            {
+              "code": "ln -sf ~/.config/omarchy/themes/snow_black/gtk.css ~/.config/gtk-3.0/gtk.css\nln -sf ~/.config/omarchy/themes/snow_black/gtk.css ~/.config/gtk-4.0/gtk.css\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\n## 4. To make changes permanent\nYou could create a symlink instead of copying:\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "To apply GTK theming to your current Nautilus installation on Linux, here's what you need to do:\n\n## 1. Check your GTK version\n```bash\nnautilus --version\n```\n\nNautilus uses GTK 3 or GTK 4 depending on version.\n\n## 2. Place your gtk.css file in the correct location\n\nFor **GTK 3** (most common):\n```bash\nmkdir -p ~/.config/gtk-3.0\ncp ~/.config/omarchy/themes/snow_black/gtk.css ~/.config/gtk-3.0/gtk.css\n```\n\nFor **GTK 4** (newer versions):\n```bash\nmkdir -p ~/.config/gtk-4.0\ncp ~/.config/omarchy/themes/snow_black/gtk.css ~/.config/gtk-4.0/gtk.css\n```\n\n## 3. Restart Nautilus\n```bash\nnautilus -q\nnautilus &\n```\n\n## 4. To make changes permanent\nYou could create a symlink instead of copying:\n```bash\nln -sf ~/.config/omarchy/themes/snow_black/gtk.css ~/.config/gtk-3.0/gtk.css\nln -sf ~/.config/omarchy/themes/snow_black/gtk.css ~/.config/gtk-4.0/gtk.css\n```\n\nThis way, any changes to your theme's `gtk.css` will automatically apply to Nautilus.\n\n**Note**: Your current `gtk.css` uses GTK 3 syntax (`@define-color`), which should work for most Nautilus installations.",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "187f1e53-d406-41f5-978c-8ffc98721915"
+            }
+          ],
+          "modelMessageId": "7cc42f29-f8c6-4c71-a8d4-f5107f33261e",
+          "responseId": "473f3a83-e9f0-4dd3-8d65-c6257793d162",
+          "sessionId": "264afc80-d60f-412a-811c-185f1c00c60d",
+          "agentId": "github.copilot.default"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-4c646a9c-3542-4ebf-a3ef-49c6dd45740d"
+        },
+        {
+          "suggestionId": "sgt-062972cb-37f5-4dca-ab0c-ce8b8fa94618"
+        },
+        {
+          "suggestionId": "sgt-aef75a14-69aa-4481-bb5a-d8eb74dbfe92"
+        },
+        {
+          "suggestionId": "sgt-943252d4-581b-4b9b-873b-df904682fb26"
+        },
+        {
+          "suggestionId": "sgt-8be3c9da-2b0c-4c98-97cb-213adb1d07df"
+        }
+      ],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1766024108758
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    },
+    {
+      "requestId": "request_116f6d19-844f-4542-a8ce-1ddf44c37f47",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 36
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 37
+            },
+            "text": "search for any nautilus folder icons",
+            "kind": "text"
+          }
+        ],
+        "text": "search for any nautilus folder icons"
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "value": "I'll search for Nautilus folder icons in your workspace.\n\n```bash\nfind ~/.config/omarchy/themes/snow_black -type f -iname \"*folder*\" -o -iname \"*nautilus*\" -o -iname \"*.svg\" -o -iname \"*.png\"\n```\n\nLet me check what files exist in your theme directory:\n\nLooking at your workspace, I don't see any icon files (SVG, PNG) or Nautilus-specific icon configurations. Your theme appears to focus on color schemes and styling rather than custom icons.\n\nTo add custom folder icons for Nautilus, you would typically need to:\n\n1. **Create an icon theme directory**:\n```bash\nmkdir -p ~/.local/share/icons/snow_black/{places,48x48/places}\n```\n\n2. **Add folder icon files** like:\n   - `folder.svg` or `folder.png`\n   - `folder-open.svg`\n   - `folder-documents.svg`\n   - etc.\n\n3. **Create an index.theme file** in `~/.local/share/icons/snow_black/`\n\n4. **Apply via GNOME settings**:\n```bash\ngsettings set org.gnome.desktop.interface icon-theme 'snow_black'\n```\n\nWould you like me to help you create a basic icon theme structure with custom folder icons for your snow_black theme?",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/omarchy/themes/snow_black/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.1",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1766024929151,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_7e1d6383-74bc-4b31-9767-0005b1dc96e1",
+      "result": {
+        "timings": {
+          "firstProgress": 2019,
+          "totalElapsed": 6792
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "find ~/.config/omarchy/themes/snow_black -type f -iname \"*folder*\" -o -iname \"*nautilus*\" -o -iname \"*.svg\" -o -iname \"*.png\"\n",
+              "language": "bash",
+              "markdownBeforeBlock": "I'll search for Nautilus folder icons in your workspace.\n\n"
+            },
+            {
+              "code": "mkdir -p ~/.local/share/icons/snow_black/{places,48x48/places}\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\nLet me check what files exist in your theme directory:\n\nLooking at your workspace, I don't see any icon files (SVG, PNG) or Nautilus-specific icon configurations. Your theme appears to focus on color schemes and styling rather than custom icons.\n\nTo add custom folder icons for Nautilus, you would typically need to:\n\n1. **Create an icon theme directory**:\n"
+            },
+            {
+              "code": "gsettings set org.gnome.desktop.interface icon-theme 'snow_black'\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\n2. **Add folder icon files** like:\n   - `folder.svg` or `folder.png`\n   - `folder-open.svg`\n   - `folder-documents.svg`\n   - etc.\n\n3. **Create an index.theme file** in `~/.local/share/icons/snow_black/`\n\n4. **Apply via GNOME settings**:\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "I'll search for Nautilus folder icons in your workspace.\n\n```bash\nfind ~/.config/omarchy/themes/snow_black -type f -iname \"*folder*\" -o -iname \"*nautilus*\" -o -iname \"*.svg\" -o -iname \"*.png\"\n```\n\nLet me check what files exist in your theme directory:\n\nLooking at your workspace, I don't see any icon files (SVG, PNG) or Nautilus-specific icon configurations. Your theme appears to focus on color schemes and styling rather than custom icons.\n\nTo add custom folder icons for Nautilus, you would typically need to:\n\n1. **Create an icon theme directory**:\n```bash\nmkdir -p ~/.local/share/icons/snow_black/{places,48x48/places}\n```\n\n2. **Add folder icon files** like:\n   - `folder.svg` or `folder.png`\n   - `folder-open.svg`\n   - `folder-documents.svg`\n   - etc.\n\n3. **Create an index.theme file** in `~/.local/share/icons/snow_black/`\n\n4. **Apply via GNOME settings**:\n```bash\ngsettings set org.gnome.desktop.interface icon-theme 'snow_black'\n```\n\nWould you like me to help you create a basic icon theme structure with custom folder icons for your snow_black theme?",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "9cd9e720-c193-4454-86f3-3182cb8a86b1"
+            }
+          ],
+          "modelMessageId": "abafbef7-1bf2-4bc8-aabf-fc1acf292a39",
+          "responseId": "8d25c066-b3b2-4e18-9720-ee04b0d96370",
+          "sessionId": "264afc80-d60f-412a-811c-185f1c00c60d",
+          "agentId": "github.copilot.default"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-f04bb68e-cbe7-49cd-b8d3-4e685b2c3744"
+        },
+        {
+          "suggestionId": "sgt-74142c65-07ec-452e-be88-c009e394841f"
+        }
+      ],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1766024937596
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    }
+  ],
+  "sessionId": "d1de55d6-d326-4b41-8cf5-947cd1bae585",
+  "creationDate": 1766023930563,
+  "lastMessageDate": 1766024929151,
+  "customTitle": "Nautilus theming and customization options",
+  "hasPendingEdits": false,
+  "contrib": {
+    "chatDynamicVariableModel": []
+  },
+  "attachments": [],
+  "mode": {
+    "id": "ask",
+    "kind": "ask"
+  },
+  "selectedModel": {
+    "identifier": "copilot/claude-sonnet-4.5",
+    "metadata": {
+      "extension": {
+        "value": "GitHub.copilot-chat",
+        "_lower": "github.copilot-chat"
+      },
+      "id": "claude-sonnet-4.5",
+      "vendor": "copilot",
+      "name": "Claude Sonnet 4.5",
+      "family": "claude-sonnet-4.5",
+      "detail": "1x",
+      "tooltip": "Claude Sonnet 4.5 (claude-sonnet-4.5) is counted at a 1x rate.",
+      "version": "claude-sonnet-4.5",
+      "maxInputTokens": 127805,
+      "maxOutputTokens": 16000,
+      "auth": {
+        "providerLabel": "GitHub Copilot Chat",
+        "accountLabel": "vedanshun05"
+      },
+      "isDefault": false,
+      "isUserSelectable": true,
+      "modelPickerCategory": {
+        "label": "Premium Models",
+        "order": 1
+      },
+      "capabilities": {
+        "vision": true,
+        "toolCalling": true,
+        "agentMode": true
+      }
+    }
+  },
+  "inputText": "",
+  "selections": [
+    {
+      "startLineNumber": 1,
+      "startColumn": 1,
+      "endLineNumber": 1,
+      "endColumn": 1,
+      "selectionStartLineNumber": 1,
+      "selectionStartColumn": 1,
+      "positionLineNumber": 1,
+      "positionColumn": 1
+    }
+  ]
+}

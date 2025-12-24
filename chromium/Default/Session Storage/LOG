@@ -1,0 +1,17 @@
+2025/12/20-15:23:16.638 5 Reusing MANIFEST /home/vedu/.config/chromium/Default/Session Storage/MANIFEST-000001
+2025/12/20-15:23:16.638 5 Recovering log #15
+2025/12/20-15:23:16.639 5 Level-0 table #18: started
+2025/12/20-15:23:16.647 5 Level-0 table #18: 36437 bytes OK
+2025/12/20-15:23:16.647 5 Recovering log #18
+2025/12/20-15:23:16.648 5 Reusing old log /home/vedu/.config/chromium/Default/Session Storage/000018.log 
+2025/12/20-15:23:16.669 5 Delete type=0 #15
+2025/12/20-15:23:16.669 5 Delete type=2 #19
+2025/12/20-15:23:16.671 7 Compacting 4@0 + 1@1 files
+2025/12/20-15:23:16.683 7 Generated table #19@0: 257 keys, 31996 bytes
+2025/12/20-15:23:16.683 7 Compacted 4@0 + 1@1 files => 31996 bytes
+2025/12/20-15:23:16.710 7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/12/20-15:23:16.710 7 Delete type=2 #8
+2025/12/20-15:23:16.710 7 Delete type=2 #10
+2025/12/20-15:23:16.710 7 Delete type=2 #13
+2025/12/20-15:23:16.710 7 Delete type=2 #16
+2025/12/20-15:23:16.710 7 Delete type=2 #18

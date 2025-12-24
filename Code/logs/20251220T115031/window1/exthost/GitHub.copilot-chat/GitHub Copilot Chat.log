@@ -1,0 +1,61 @@
+2025-12-20 11:50:34.135 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-12-20 11:50:34.135 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-12-20 11:50:34.135 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-12-20 11:50:34.135 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-12-20 11:50:34.160 [info] Logged in as vedanshun05
+2025-12-20 11:50:34.163 [info] Using the Electron fetcher.
+2025-12-20 11:50:34.307 [error] Copilot extension not found
+2025-12-20 11:50:34.319 [info] Creating node-pty shim: source=/opt/visual-studio-code/resources/app/node_modules/node-pty/build/Release, dest=/home/vedu/.vscode/extensions/github.copilot-chat-0.35.1/node_modules/@github/copilot/prebuilds/linux-x64
+2025-12-20 11:50:34.319 [info] Creating ripgrep shim: source=/opt/visual-studio-code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/vedu/.vscode/extensions/github.copilot-chat-0.35.1/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2025-12-20 11:50:34.326 [info] Found 1 entries to copy: rg
+2025-12-20 11:50:34.326 [info] Found 1 entries to copy: pty.node
+2025-12-20 11:50:35.234 [info] Got Copilot token for vedanshun05
+2025-12-20 11:50:35.234 [info] Copilot Chat: 0.35.1, VS Code: 1.107.0
+2025-12-20 11:50:35.240 [info] activationBlocker from 'languageModelAccess' took for 948ms
+2025-12-20 11:50:35.265 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-20 11:50:35.265 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-12-20 11:50:35.273 [info] Registering default platform agent...
+2025-12-20 11:50:35.273 [info] [code-referencing] Public code references are enabled.
+2025-12-20 11:50:35.273 [info] activationBlocker from 'conversationFeature' took for 985ms
+2025-12-20 11:50:35.278 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2025-12-20 11:50:35.279 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2025-12-20 11:50:35.294 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-12-20 11:50:36.072 [info] Fetched model metadata in 1773ms 621c8bd6-aa4b-4b58-8b62-bb06dd2b3a34
+2025-12-20 11:50:36.289 [info] Latest entry: ccreq:latest.copilotmd
+2025-12-20 11:50:36.290 [info] ccreq:4f94ce33.copilotmd | markdown
+2025-12-20 11:50:56.792 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-12-20 11:50:56.801 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-12-20 11:50:56.801 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-12-20 11:50:56.801 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-12-20 11:50:56.839 [info] Logged in as vedanshun05
+2025-12-20 11:50:56.841 [info] Using the Electron fetcher.
+2025-12-20 11:50:56.905 [error] Copilot extension not found
+2025-12-20 11:50:56.921 [info] Creating node-pty shim: source=/opt/visual-studio-code/resources/app/node_modules/node-pty/build/Release, dest=/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/prebuilds/linux-x64
+2025-12-20 11:50:56.921 [info] Creating ripgrep shim: source=/opt/visual-studio-code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2025-12-20 11:50:56.923 [info] Found 1 entries to copy: pty.node
+2025-12-20 11:50:56.923 [info] Found 1 entries to copy: rg
+2025-12-20 11:50:57.641 [info] Got Copilot token for vedanshun05
+2025-12-20 11:50:57.641 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-20 11:50:57.647 [info] activationBlocker from 'languageModelAccess' took for 757ms
+2025-12-20 11:50:57.681 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-20 11:50:57.681 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-12-20 11:50:57.688 [info] Registering default platform agent...
+2025-12-20 11:50:57.689 [info] [code-referencing] Public code references are enabled.
+2025-12-20 11:50:57.689 [info] activationBlocker from 'conversationFeature' took for 801ms
+2025-12-20 11:50:57.695 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2025-12-20 11:50:57.696 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2025-12-20 11:50:57.714 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-12-20 11:50:57.883 [info] Fetched model metadata in 986ms dfa76f8b-cde2-47dd-813c-75b16b9798aa
+2025-12-20 11:50:57.885 [info] Latest entry: ccreq:latest.copilotmd
+2025-12-20 11:50:57.885 [info] ccreq:948b4f6f.copilotmd | markdown
+2025-12-20 11:51:31.993 [warning] [relatedFiles] unknown language css
+2025-12-20 11:51:32.300 [info] [fetchCompletions] Request 24b8475e-23a3-4dc7-9cf3-a560ff32c452 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 294.1652150000009ms
+2025-12-20 11:51:32.365 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-20 11:51:34.219 [info] message 0 returned. finish reason: [stop]
+2025-12-20 11:51:34.219 [info] request done: requestId: [0d2416b9-fbf0-4d8a-82e8-798acf38d2f0] model deployment ID: []
+2025-12-20 11:51:34.245 [info] ccreq:2b9cfc64.copilotmd | success | copilot-nes-oct | 533ms | [XtabProvider]
+2025-12-20 11:51:34.247 [info] ccreq:dc9b4aa0.copilotmd | markdown
+2025-12-20 11:51:35.931 [info] [fetchCompletions] Request 593ca355-828c-4eb9-905b-de6749c0c449 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 274.33062000000064ms
+2025-12-20 11:51:35.992 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-20 11:51:36.257 [info] [fetchCompletions] Request 2171e2a5-31da-4f0d-9aaa-abfbabda8ab3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 251.85797599999933ms
+2025-12-20 11:51:36.318 [info] [streamChoices] solution 0 returned. finish reason: [stop]

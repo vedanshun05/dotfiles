@@ -1,0 +1,17 @@
+2025-12-18 06:34:03.791 [info] Using Cloud Code URL: https://daily-cloudcode-pa.sandbox.googleapis.com
+2025-12-18 06:34:03.793 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2025-12-18 06:34:03.794 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:40545
+2025-12-18 06:34:03.794 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9101/antigravity
+2025-12-18 06:34:03.833 [info] update#setState disabled
+2025-12-18 06:34:03.833 [info] update#ctor - updates are disabled by user preference
+2025-12-18 06:34:04.968 [info] AntigravityAuthMainService initialized
+2025-12-18 06:34:08.904 [info] Pruning 0 of 4 trajectory summaries
+2025-12-18 06:34:10.844 [info] [AgentClientServer] Cascade initializing for worksapce file:///home/vedu/Work/Term%206/Intro%20To%20Spring%20Boot/SpringBoot-RideShare
+2025-12-18 06:34:10.845 [info] [AgentClientServer] Starting server
+2025-12-18 06:34:10.861 [info] [AgentClientServer] Read HTML file, length: 127
+2025-12-18 06:34:10.862 [info] [AgentClientServer] Cascade server started on http://localhost:9092
+2025-12-18 06:34:10.862 [info] [AgentClientServer] Cascade server started on port 9092
+2025-12-18 07:42:32.827 [warning] No ptyHost heartbeat after 6 seconds
+2025-12-18 08:44:00.876 [info] Extension host with pid 220765 exited with code: 0, signal: unknown.
+2025-12-18 08:44:01.877 [error] Extension host with pid 220765 still exists, forcefully killing it...
+2025-12-18 09:36:14.259 [error] [UtilityProcess type: ptyHost, pid: 220960]: crashed with code 15 and reason 'killed'

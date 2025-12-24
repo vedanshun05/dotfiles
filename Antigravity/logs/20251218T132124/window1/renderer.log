@@ -1,0 +1,149 @@
+2025-12-18 13:21:25.509 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.vscode-selfhost-test-provider' wants API proposal 'attributableCoverage' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.520 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.520 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.python' wants API proposal 'contribIssueReporter' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.520 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'fileComments' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.520 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.copilot-chat' wants API proposal 'chatVariableResolver' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.520 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.copilot-chat' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.520 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.520 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.520 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.debugpy' wants API proposal 'contribIssueReporter' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.521 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-toolsai.jupyter' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.521 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'dbaeumer.vscode-eslint' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.521 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-azuretools.vscode-azure-github-copilot' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.521 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.cpptools' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.521 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'redhat.java' wants API proposal 'documentPaste' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.521 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'vscjava.vscode-java-pack' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:25.842 [info] Started local extension host with pid 39214.
+2025-12-18 13:21:25.993 [error] Extension 'ms-python.python' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider
+product.json (WINS): contribEditorContentMenu, quickPickSortByLabel, portsAttributes, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, notebookReplDocument
+2025-12-18 13:21:25.993 [error] Extension 'ms-python.vscode-python-envs CANNOT USE these API proposals 'terminalShellEnv'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-12-18 13:21:26.006 [error] [vscode.git]: property `title` is mandatory and must be of type `string` or `object`
+2025-12-18 13:21:26.006 [error] [vscode.git]: property `title` is mandatory and must be of type `string` or `object`
+2025-12-18 13:21:26.006 [error] [google.antigravity]: Menu item references a command `antigravity.importAntigravitySettings` which is not defined in the 'commands' section.
+2025-12-18 13:21:26.006 [error] [google.antigravity]: Menu item references a command `antigravity.importAntigravityExtensions` which is not defined in the 'commands' section.
+2025-12-18 13:21:26.019 [error] Ignoring clangd.onConfigChanged.forceEnable as clangd.onConfigChanged is "prompt"
+2025-12-18 13:21:26.097 [error] Ignoring clangd.onConfigChanged.forceEnable as clangd.onConfigChanged is "prompt"
+2025-12-18 13:21:27.068 [error] [Extension Host] Error: Please provide instrumentation key
+	at le (/home/vedu/.antigravity/extensions/vscjava.vscode-java-pack-0.30.4-universal/out/extension.js:2:154917)
+	at /home/vedu/.antigravity/extensions/vscjava.vscode-java-pack-0.30.4-universal/out/extension.js:2:78740
+	at Object.f [as use] (/home/vedu/.antigravity/extensions/vscjava.vscode-java-pack-0.30.4-universal/out/extension.js:2:70214)
+	at /home/vedu/.antigravity/extensions/vscjava.vscode-java-pack-0.30.4-universal/out/extension.js:2:69558
+	at o.<computed> [as watch] (/home/vedu/.antigravity/extensions/vscjava.vscode-java-pack-0.30.4-universal/out/extension.js:2:69569)
+	at e.<computed> [as initialize] (/home/vedu/.antigravity/extensions/vscjava.vscode-java-pack-0.30.4-universal/out/extension.js:2:78528)
+	at e.n [as initialize] (/home/vedu/.antigravity/extensions/vscjava.vscode-java-pack-0.30.4-universal/out/extension.js:2:146815)
+	at i (/home/vedu/.antigravity/extensions/vscjava.vscode-java-pack-0.30.4-universal/out/extension.js:2:144743)
+	at /home/vedu/.antigravity/extensions/vscjava.vscode-java-pack-0.30.4-universal/out/extension.js:2:144813
+	at M (/home/vedu/.antigravity/extensions/vscjava.vscode-java-pack-0.30.4-universal/out/extension.js:2:147774)
+	at new e (/home/vedu/.antigravity/extensions/vscjava.vscode-java-pack-0.30.4-universal/out/extension.js:2:144195)
+	at t.appInsightsClientFactory (/home/vedu/.antigravity/extensions/vscjava.vscode-java-pack-0.30.4-universal/out/extension.js:2:165821)
+2025-12-18 13:21:27.133 [error] [Extension Host] Error: Please provide instrumentation key
+	at le (/home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/dist/extension.js:2:155242)
+	at /home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/dist/extension.js:2:78811
+	at Object.p [as use] (/home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/dist/extension.js:2:70283)
+	at /home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/dist/extension.js:2:69627
+	at a.<computed> [as watch] (/home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/dist/extension.js:2:69638)
+	at e.<computed> [as initialize] (/home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/dist/extension.js:2:78599)
+	at e.n [as initialize] (/home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/dist/extension.js:2:147105)
+	at r (/home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/dist/extension.js:2:145033)
+	at /home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/dist/extension.js:2:145103
+	at M (/home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/dist/extension.js:2:148064)
+	at new e (/home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/dist/extension.js:2:144485)
+	at t.appInsightsClientFactory (/home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/dist/extension.js:2:166190)
+2025-12-18 13:21:27.491 [error] [Extension Host] Failed to update user status Error: LanguageServerClient must be initialized first!
+	at B.getInstance (/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/dist/extension.js:2:214787)
+	at a.updateUserStatus (/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/dist/extension.js:2:1241852)
+	at a.restartUpdateLoop (/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/dist/extension.js:2:1242343)
+	at t.activate (/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/dist/extension.js:2:163987)
+	at async Ny.n (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:113:14106)
+	at async Ny.m (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:113:14069)
+	at async Ny.l (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:113:13525)
+2025-12-18 13:21:28.587 [info] [perf] Render performance baseline is 14ms
+2025-12-18 13:21:42.243 [error] The extension 'vscjava.migrate-java-to-azure' cannot be installed because it was not found.: NotFound: The extension 'vscjava.migrate-java-to-azure' cannot be installed because it was not found.
+    at t8n.install (vscode-file://vscode-app/home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/workbench.desktop.main.js:5415:33288)
+    at async handler (vscode-file://vscode-app/home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/workbench.desktop.main.js:5415:52912)
+2025-12-18 13:21:49.938 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.vscode-selfhost-test-provider' wants API proposal 'attributableCoverage' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.938 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.938 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.python' wants API proposal 'contribIssueReporter' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.938 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'fileComments' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.938 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.copilot-chat' wants API proposal 'chatVariableResolver' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.938 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.copilot-chat' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.938 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.939 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.939 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.debugpy' wants API proposal 'contribIssueReporter' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.939 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-toolsai.jupyter' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.939 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'dbaeumer.vscode-eslint' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.939 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-azuretools.vscode-azure-github-copilot' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.939 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.cpptools' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.939 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'redhat.java' wants API proposal 'documentPaste' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:49.939 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'vscjava.vscode-java-pack' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:50.074 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-12-18 13:21:50.084 [info] Started local extension host with pid 40829.
+2025-12-18 13:21:50.114 [error] Extension 'ms-python.python' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider
+product.json (WINS): contribEditorContentMenu, quickPickSortByLabel, portsAttributes, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, notebookReplDocument
+2025-12-18 13:21:50.115 [error] Extension 'ms-python.vscode-python-envs CANNOT USE these API proposals 'terminalShellEnv'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-12-18 13:21:50.120 [error] [vscode.git]: property `title` is mandatory and must be of type `string` or `object`
+2025-12-18 13:21:50.121 [error] [vscode.git]: property `title` is mandatory and must be of type `string` or `object`
+2025-12-18 13:21:50.122 [error] [google.antigravity]: Menu item references a command `antigravity.importAntigravitySettings` which is not defined in the 'commands' section.
+2025-12-18 13:21:50.122 [error] [google.antigravity]: Menu item references a command `antigravity.importAntigravityExtensions` which is not defined in the 'commands' section.
+2025-12-18 13:21:50.879 [error] [Extension Host] Failed to update user status Error: LanguageServerClient must be initialized first!
+	at B.getInstance (/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/dist/extension.js:2:214787)
+	at a.updateUserStatus (/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/dist/extension.js:2:1241852)
+	at a.restartUpdateLoop (/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/dist/extension.js:2:1242343)
+	at t.activate (/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/dist/extension.js:2:163987)
+	at async Ny.n (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:113:14106)
+	at async Ny.m (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:113:14069)
+	at async Ny.l (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:113:13525)
+2025-12-18 13:21:52.050 [error] Extension 'ms-python.python' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider
+product.json (WINS): contribEditorContentMenu, quickPickSortByLabel, portsAttributes, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, notebookReplDocument
+2025-12-18 13:21:52.050 [error] Extension 'ms-python.vscode-python-envs CANNOT USE these API proposals 'terminalShellEnv'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-12-18 13:21:52.058 [error] [vscode.git]: property `title` is mandatory and must be of type `string` or `object`
+2025-12-18 13:21:52.058 [error] [vscode.git]: property `title` is mandatory and must be of type `string` or `object`
+2025-12-18 13:21:52.061 [error] [google.antigravity]: Menu item references a command `antigravity.importAntigravitySettings` which is not defined in the 'commands' section.
+2025-12-18 13:21:52.061 [error] [google.antigravity]: Menu item references a command `antigravity.importAntigravityExtensions` which is not defined in the 'commands' section.
+2025-12-18 13:21:52.065 [error] Ignoring clangd.onConfigChanged.forceEnable as clangd.onConfigChanged is "prompt"
+2025-12-18 13:21:52.178 [error] Canceled: Error: Canceled
+    at BDl (vscode-file://vscode-app/home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/workbench.desktop.main.js:3533:39533)
+    at vscode-file://vscode-app/home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/workbench.desktop.main.js:6831:10974
+    at async vscode-file://vscode-app/home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/workbench.desktop.main.js:6831:9245
+    at async yRl (vscode-file://vscode-app/home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/workbench.desktop.main.js:3536:5185)
+    at async Promise.all (index 1)
+2025-12-18 13:21:52.468 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.vscode-selfhost-test-provider' wants API proposal 'attributableCoverage' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.468 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.468 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.python' wants API proposal 'contribIssueReporter' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.468 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'fileComments' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.469 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.copilot-chat' wants API proposal 'chatVariableResolver' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.469 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.copilot-chat' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.469 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.469 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.469 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.debugpy' wants API proposal 'contribIssueReporter' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.469 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-toolsai.jupyter' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.469 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'dbaeumer.vscode-eslint' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.470 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-azuretools.vscode-azure-github-copilot' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.470 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.cpptools' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.470 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'redhat.java' wants API proposal 'documentPaste' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.470 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'vscjava.vscode-java-pack' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-12-18 13:21:52.733 [info] Started local extension host with pid 41026.
+2025-12-18 13:21:52.756 [error] Extension 'ms-python.python' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider
+product.json (WINS): contribEditorContentMenu, quickPickSortByLabel, portsAttributes, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, notebookReplDocument
+2025-12-18 13:21:52.756 [error] Extension 'ms-python.vscode-python-envs CANNOT USE these API proposals 'terminalShellEnv'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-12-18 13:21:52.765 [error] [vscode.git]: property `title` is mandatory and must be of type `string` or `object`
+2025-12-18 13:21:52.765 [error] [vscode.git]: property `title` is mandatory and must be of type `string` or `object`
+2025-12-18 13:21:52.767 [error] [google.antigravity]: Menu item references a command `antigravity.importAntigravitySettings` which is not defined in the 'commands' section.
+2025-12-18 13:21:52.768 [error] [google.antigravity]: Menu item references a command `antigravity.importAntigravityExtensions` which is not defined in the 'commands' section.
+2025-12-18 13:21:52.779 [error] Ignoring clangd.onConfigChanged.forceEnable as clangd.onConfigChanged is "prompt"
+2025-12-18 13:21:52.877 [error] Ignoring clangd.onConfigChanged.forceEnable as clangd.onConfigChanged is "prompt"
+2025-12-18 13:21:53.837 [error] [Extension Host] Failed to update user status Error: LanguageServerClient must be initialized first!
+	at B.getInstance (/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/dist/extension.js:2:214787)
+	at a.updateUserStatus (/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/dist/extension.js:2:1241852)
+	at a.restartUpdateLoop (/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/dist/extension.js:2:1242343)
+	at t.activate (/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/dist/extension.js:2:163987)
+	at async Ny.n (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:113:14106)
+	at async Ny.m (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:113:14069)
+	at async Ny.l (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:113:13525)
+2025-12-18 13:23:07.780 [info] Extension host (LocalProcess pid: 41026) is unresponsive.
+2025-12-18 13:23:13.741 [info] Extension host (LocalProcess pid: 41026) is responsive.
+2025-12-18 13:23:52.336 [info] [perf] Render performance baseline is 17ms

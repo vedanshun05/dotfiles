@@ -1,0 +1,181 @@
+INFO 12/12/2025, 6:59:02 AM  23  launch with argv [/usr/share/typora/Typora, --enable-wayland-ime, /home/vedu/Downloads/Hyprlust-master/README.md]
+INFO 12/12/2025, 6:59:02 AM  79  ------------------start------------------
+DEBUG 12/12/2025, 6:59:02 AM  84  before setting 
+DEBUG 12/12/2025, 6:59:02 AM  93  prepDatabase /home/vedu/.config/Typora/profile.data
+DEBUG 12/12/2025, 6:59:02 AM  95  prepDatabase /home/vedu/.config/Typora/history.data
+INFO 12/12/2025, 6:59:02 AM  97  OS is linux 6.17.8-1-cachyos
+INFO 12/12/2025, 6:59:02 AM  97  launchFromDiffVersion, pre version is undefined
+INFO 12/12/2025, 6:59:02 AM  97  start LM in devVersion=false
+INFO 12/12/2025, 6:59:02 AM  103  overwriteThemeFolder
+DEBUG 12/12/2025, 6:59:02 AM  104  after setting 
+INFO 12/12/2025, 6:59:02 AM  104  typora version: 1.12.4
+DEBUG 12/12/2025, 6:59:02 AM  104  app.openFile
+INFO 12/12/2025, 6:59:02 AM  104  addRecentDocument
+DEBUG 12/12/2025, 6:59:02 AM  151  added recovery 1 /home/vedu/Downloads/Hyprlust-master/README.md  (0)
+INFO 12/12/2025, 6:59:02 AM  153  [watch L]
+DEBUG 12/12/2025, 6:59:02 AM  153  prepDatabase /home/vedu/.config/Typora/zvm4RT0WyE
+INFO 12/12/2025, 6:59:02 AM  154  no info
+INFO 12/12/2025, 6:59:02 AM  154  ls put SLicense
+DEBUG 12/12/2025, 6:59:02 AM  155  onUnfillLicense
+DEBUG 12/12/2025, 6:59:02 AM  155  trailRemains is 15
+INFO 12/12/2025, 6:59:02 AM  155  [L] installDate is 12/12/2025, trail remains: 15 days
+DEBUG 12/12/2025, 6:59:02 AM  155  onUnfillLicense
+INFO 12/12/2025, 6:59:02 AM  155  [watch L] hasL: false
+DEBUG 12/12/2025, 6:59:02 AM  194  putAccelerator File -> &File
+DEBUG 12/12/2025, 6:59:02 AM  194  putAccelerator Edit -> &Edit
+DEBUG 12/12/2025, 6:59:02 AM  194  putAccelerator Paragraph -> &Paragraph
+DEBUG 12/12/2025, 6:59:02 AM  195  putAccelerator Format -> F&ormat
+DEBUG 12/12/2025, 6:59:02 AM  195  putAccelerator View -> &View
+DEBUG 12/12/2025, 6:59:02 AM  195  putAccelerator Themes -> &Themes
+DEBUG 12/12/2025, 6:59:02 AM  195  putAccelerator Help -> &Help
+INFO 12/12/2025, 6:59:02 AM  205  synced recovery
+user-dict.json not found
+DEBUG 12/12/2025, 6:59:02 AM  490  onUnfillLicense
+ERROR 12/12/2025, 6:59:02 AM  492  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 12/12/2025, 6:59:02 AM  493  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+INFO 12/12/2025, 6:59:02 AM  494  handle document.loadData
+DEBUG 12/12/2025, 6:59:02 AM  494  document.loadData 0
+INFO 12/12/2025, 6:59:02 AM  515  [RenderProcess 1][Log] [UndoManager] reset commandStack
+INFO 12/12/2025, 6:59:02 AM  515  [RenderProcess 1][Log] reset NodeMap
+INFO 12/12/2025, 6:59:02 AM  515  [RenderProcess 1][Log] readContentFrom /home/vedu/Downloads/Hyprlust-master/README.md
+DEBUG 12/12/2025, 6:59:02 AM  613  added recovery 1 /home/vedu/Downloads/Hyprlust-master/README.md  (0)
+INFO 12/12/2025, 6:59:02 AM  615  synced recovery
+INFO 12/12/2025, 6:59:04 AM  2588  [focus] 1
+INFO 12/12/2025, 6:59:05 AM  3103  [blur] 1
+INFO 12/12/2025, 6:59:05 AM  3103  [win] blur
+INFO 12/12/2025, 6:59:05 AM  3234  [focus] 1
+DEBUG 12/12/2025, 6:59:06 AM  4245  lastSync 2025-12-12T01:29:02.566Z, timestamp 1765502942574, mtime 1753887318000
+INFO 12/12/2025, 6:59:06 AM  4246  [RenderProcess 1][Log] onBecomeActive
+INFO 12/12/2025, 6:59:06 AM  4246  [RenderProcess 1][Log] File.activeWindow = true
+INFO 12/12/2025, 6:59:08 AM  6786  [blur] 1
+INFO 12/12/2025, 6:59:08 AM  6786  [win] blur
+INFO 12/12/2025, 6:59:09 AM  7066  [focus] 1
+INFO 12/12/2025, 6:59:09 AM  7627  synced recovery
+INFO 12/12/2025, 6:59:09 AM  7627  ----------------before-quit-----------------
+INFO 12/12/2025, 6:59:09 AM  7627  ------------------will-quit------------------
+INFO 12/12/2025, 6:59:09 AM  7627  -----------------quit------------------
+INFO 12/12/2025, 6:59:09 AM  7627  closeLogging
+INFO 12/17/2025, 1:40:22 AM  23  launch with argv [/usr/share/typora/Typora, --enable-wayland-ime]
+INFO 12/17/2025, 1:40:22 AM  80  ------------------start------------------
+DEBUG 12/17/2025, 1:40:22 AM  93  before setting 
+DEBUG 12/17/2025, 1:40:22 AM  102  prepDatabase /home/vedu/.config/Typora/profile.data
+DEBUG 12/17/2025, 1:40:22 AM  104  prepDatabase /home/vedu/.config/Typora/history.data
+INFO 12/17/2025, 1:40:22 AM  105  OS is linux 6.18.1-1-cachyos
+INFO 12/17/2025, 1:40:22 AM  105  start LM in devVersion=false
+DEBUG 12/17/2025, 1:40:22 AM  111  after setting 
+INFO 12/17/2025, 1:40:22 AM  111  typora version: 1.12.4
+INFO 12/17/2025, 1:40:22 AM  142  [watch L]
+DEBUG 12/17/2025, 1:40:22 AM  142  prepDatabase /home/vedu/.config/Typora/zvm4RT0WyE
+INFO 12/17/2025, 1:40:22 AM  144  no info
+INFO 12/17/2025, 1:40:22 AM  144  ls put SLicense
+DEBUG 12/17/2025, 1:40:22 AM  144  onUnfillLicense
+DEBUG 12/17/2025, 1:40:22 AM  145  trailRemains is 11
+INFO 12/17/2025, 1:40:22 AM  145  [L] installDate is 12/12/2025, trail remains: 11 days
+DEBUG 12/17/2025, 1:40:22 AM  145  onUnfillLicense
+INFO 12/17/2025, 1:40:22 AM  145  [watch L] hasL: false
+user-dict.json not found
+DEBUG 12/17/2025, 1:40:22 AM  149  app.openFile
+DEBUG 12/17/2025, 1:40:22 AM  150  putAccelerator File -> &File
+DEBUG 12/17/2025, 1:40:22 AM  150  putAccelerator Edit -> &Edit
+DEBUG 12/17/2025, 1:40:22 AM  150  putAccelerator Paragraph -> &Paragraph
+DEBUG 12/17/2025, 1:40:22 AM  150  putAccelerator Format -> F&ormat
+DEBUG 12/17/2025, 1:40:22 AM  150  putAccelerator View -> &View
+DEBUG 12/17/2025, 1:40:22 AM  150  putAccelerator Themes -> &Themes
+DEBUG 12/17/2025, 1:40:22 AM  150  putAccelerator Help -> &Help
+DEBUG 12/17/2025, 1:40:22 AM  191  added recovery 1 null  (0)
+INFO 12/17/2025, 1:40:22 AM  218  synced recovery
+DEBUG 12/17/2025, 1:40:22 AM  509  onUnfillLicense
+ERROR 12/17/2025, 1:40:22 AM  514  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 12/17/2025, 1:40:22 AM  515  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+INFO 12/17/2025, 1:40:22 AM  515  handle document.loadData
+DEBUG 12/17/2025, 1:40:22 AM  515  document.loadData 0
+INFO 12/17/2025, 1:40:22 AM  534  [RenderProcess 1][Log] [UndoManager] reset commandStack
+INFO 12/17/2025, 1:40:22 AM  534  [RenderProcess 1][Log] reset NodeMap
+DEBUG 12/17/2025, 1:40:22 AM  544  added recovery 1   (0)
+INFO 12/17/2025, 1:40:22 AM  545  synced recovery
+INFO 12/17/2025, 1:40:22 AM  610  [RenderProcess 1][Log] onBecomeActive
+INFO 12/17/2025, 1:40:22 AM  610  [RenderProcess 1][Log] File.activeWindow = true
+INFO 12/17/2025, 1:40:24 AM  2067  [focus] 1
+INFO 12/17/2025, 1:40:25 AM  3439  [blur] 1
+INFO 12/17/2025, 1:40:25 AM  3439  [win] blur
+INFO 12/17/2025, 1:40:25 AM  3509  [focus] 1
+INFO 12/17/2025, 1:40:26 AM  4624  synced recovery
+INFO 12/17/2025, 1:40:26 AM  4624  ----------------before-quit-----------------
+INFO 12/17/2025, 1:40:26 AM  4624  ------------------will-quit------------------
+INFO 12/17/2025, 1:40:26 AM  4624  -----------------quit------------------
+INFO 12/17/2025, 1:40:26 AM  4624  closeLogging
+INFO 12/17/2025, 12:49:10 PM  23  launch with argv [/usr/share/typora/Typora, --enable-wayland-ime, /home/vedu/.config/nvim/README.md]
+INFO 12/17/2025, 12:49:10 PM  81  ------------------start------------------
+DEBUG 12/17/2025, 12:49:10 PM  95  before setting 
+DEBUG 12/17/2025, 12:49:10 PM  104  prepDatabase /home/vedu/.config/Typora/profile.data
+DEBUG 12/17/2025, 12:49:10 PM  107  prepDatabase /home/vedu/.config/Typora/history.data
+INFO 12/17/2025, 12:49:10 PM  108  OS is linux 6.18.1-1-cachyos
+INFO 12/17/2025, 12:49:10 PM  108  start LM in devVersion=false
+DEBUG 12/17/2025, 12:49:10 PM  114  after setting 
+INFO 12/17/2025, 12:49:10 PM  114  typora version: 1.12.4
+DEBUG 12/17/2025, 12:49:10 PM  114  app.openFile
+INFO 12/17/2025, 12:49:10 PM  114  addRecentDocument
+DEBUG 12/17/2025, 12:49:10 PM  172  added recovery 1 /home/vedu/.config/nvim/README.md  (0)
+INFO 12/17/2025, 12:49:10 PM  173  [watch L]
+DEBUG 12/17/2025, 12:49:10 PM  173  prepDatabase /home/vedu/.config/Typora/zvm4RT0WyE
+INFO 12/17/2025, 12:49:10 PM  174  no info
+INFO 12/17/2025, 12:49:10 PM  174  ls put SLicense
+DEBUG 12/17/2025, 12:49:10 PM  174  onUnfillLicense
+DEBUG 12/17/2025, 12:49:10 PM  175  trailRemains is 10
+INFO 12/17/2025, 12:49:10 PM  175  [L] installDate is 12/12/2025, trail remains: 10 days
+DEBUG 12/17/2025, 12:49:10 PM  175  onUnfillLicense
+INFO 12/17/2025, 12:49:10 PM  175  [watch L] hasL: false
+user-dict.json not found
+DEBUG 12/17/2025, 12:49:11 PM  216  putAccelerator File -> &File
+DEBUG 12/17/2025, 12:49:11 PM  216  putAccelerator Edit -> &Edit
+DEBUG 12/17/2025, 12:49:11 PM  216  putAccelerator Paragraph -> &Paragraph
+DEBUG 12/17/2025, 12:49:11 PM  216  putAccelerator Format -> F&ormat
+DEBUG 12/17/2025, 12:49:11 PM  216  putAccelerator View -> &View
+DEBUG 12/17/2025, 12:49:11 PM  216  putAccelerator Themes -> &Themes
+DEBUG 12/17/2025, 12:49:11 PM  217  putAccelerator Help -> &Help
+INFO 12/17/2025, 12:49:11 PM  229  synced recovery
+DEBUG 12/17/2025, 12:49:11 PM  494  onUnfillLicense
+ERROR 12/17/2025, 12:49:11 PM  499  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 12/17/2025, 12:49:11 PM  500  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+INFO 12/17/2025, 12:49:11 PM  500  handle document.loadData
+DEBUG 12/17/2025, 12:49:11 PM  500  document.loadData 0
+INFO 12/17/2025, 12:49:11 PM  520  [RenderProcess 1][Log] [UndoManager] reset commandStack
+INFO 12/17/2025, 12:49:11 PM  520  [RenderProcess 1][Log] reset NodeMap
+INFO 12/17/2025, 12:49:11 PM  521  [RenderProcess 1][Log] readContentFrom /home/vedu/.config/nvim/README.md
+DEBUG 12/17/2025, 12:49:11 PM  586  added recovery 1 /home/vedu/.config/nvim/README.md  (0)
+INFO 12/17/2025, 12:49:11 PM  586  synced recovery
+INFO 12/17/2025, 12:49:11 PM  628  [RenderProcess 1][Log] onBecomeActive
+INFO 12/17/2025, 12:49:11 PM  628  [RenderProcess 1][Log] File.activeWindow = true
+INFO 12/17/2025, 12:49:12 PM  2122  [focus] 1
+INFO 12/17/2025, 12:49:12 PM  2152  [blur] 1
+INFO 12/17/2025, 12:49:12 PM  2152  [win] blur
+INFO 12/17/2025, 12:49:12 PM  2152  [focus] 2
+INFO 12/17/2025, 12:49:13 PM  2627  [blur] 2
+INFO 12/17/2025, 12:49:13 PM  2627  [focus] 1
+INFO 12/17/2025, 12:49:13 PM  3105  [blur] 1
+INFO 12/17/2025, 12:49:13 PM  3105  [win] blur
+INFO 12/17/2025, 12:49:13 PM  3106  [focus] 2
+INFO 12/17/2025, 12:49:15 PM  4276  [focus] 1
+INFO 12/17/2025, 12:49:15 PM  4389  [blur] 1
+INFO 12/17/2025, 12:49:15 PM  4389  [win] blur
+INFO 12/17/2025, 12:49:15 PM  4531  [focus] 1
+INFO 12/17/2025, 12:49:15 PM  4701  [blur] 1
+INFO 12/17/2025, 12:49:15 PM  4701  [win] blur
+INFO 12/17/2025, 12:49:15 PM  4714  [focus] 1
+INFO 12/17/2025, 12:49:19 PM  8482  synced recovery
+INFO 12/17/2025, 12:49:19 PM  8482  ----------------before-quit-----------------
+INFO 12/17/2025, 12:49:19 PM  8482  ------------------will-quit------------------
+INFO 12/17/2025, 12:49:19 PM  8482  -----------------quit------------------
+INFO 12/17/2025, 12:49:19 PM  8482  closeLogging

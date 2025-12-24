@@ -1,0 +1,29 @@
+2025-12-24 09:55:59.973 [info] Started local extension host with pid 4756.
+2025-12-24 09:56:00.187 [info] MCP Registry configured: https://api.mcp.github.com
+2025-12-24 09:56:00.327 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-12-24 09:56:00.399 [warning] No search provider registered for scheme: file, waiting
+2025-12-24 09:56:01.055 [error] [Extension Host] (node:4756) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-12-24 09:56:01.056 [error] [Extension Host] (node:4756) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-12-24 09:56:01.463 [error] chatParticipant must be declared in package.json: claude-code
+2025-12-24 09:56:02.333 [error] Failed to fetch MCP registry providers Server returned 404
+2025-12-24 09:56:02.637 [info] [perf] Render performance baseline is 13ms
+2025-12-24 09:56:09.262 [info] Started local extension host with pid 6331.
+2025-12-24 09:56:09.861 [info] MCP Registry configured: https://api.mcp.github.com
+2025-12-24 09:56:09.986 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-12-24 09:56:10.268 [error] [Extension Host] (node:6331) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-12-24 09:56:10.268 [error] [Extension Host] (node:6331) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-12-24 09:56:10.649 [error] chatParticipant must be declared in package.json: claude-code
+2025-12-24 09:56:11.437 [error] Failed to fetch MCP registry providers Server returned 404
+2025-12-24 09:56:11.869 [info] [perf] Render performance baseline is 12ms
+2025-12-24 09:58:01.770 [warning] [backup tracker] suspended, ignoring unregister event file:///home/vedu/.config/gtk-3.0/gtk_transparent.css 
+2025-12-24 09:58:02.259 [info] Started local extension host with pid 7548.
+2025-12-24 09:58:02.861 [info] MCP Registry configured: https://api.mcp.github.com
+2025-12-24 09:58:02.916 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-12-24 09:58:03.231 [error] [Extension Host] (node:7548) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-12-24 09:58:03.231 [error] [Extension Host] (node:7548) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-12-24 09:58:03.584 [error] chatParticipant must be declared in package.json: claude-code
+2025-12-24 09:58:04.882 [info] [perf] Render performance baseline is 12ms
+2025-12-24 09:58:05.168 [error] Failed to fetch MCP registry providers Server returned 404

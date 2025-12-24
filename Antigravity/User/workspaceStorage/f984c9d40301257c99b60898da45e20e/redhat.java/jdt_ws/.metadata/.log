@@ -1,0 +1,1873 @@
+!SESSION 2025-12-18 04:26:31.049 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  --pipe=/run/user/1000/lsp-466b9da2514576adc8a90861ae182862.sock
+Command-line arguments:  -data /home/vedu/.config/Antigravity/User/workspaceStorage/f984c9d40301257c99b60898da45e20e/redhat.java/jdt_ws --pipe=/run/user/1000/lsp-466b9da2514576adc8a90861ae182862.sock
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:33.593
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:33.704
+!MESSAGE Started org.eclipse.buildship.core 92ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:33.704
+!MESSAGE Started org.eclipse.m2e.core 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:33.845
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:33.883
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:33.885
+!MESSAGE Initializing Java Language Server 1.54.0.202511251852
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.481
+!MESSAGE ProjectRegistryRefreshJob finished 776ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.541
+!MESSAGE Setting /usr/lib/jvm/java-25-openjdk as 'JavaSE-25' environment (id:1766012194532)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.543
+!MESSAGE Setting java.home /usr/lib/jvm/java-25-openjdk as default global VM
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.545
+!MESSAGE Default VM Install changed from  1766012194524-/home/vedu/.antigravity/extensions/redhat.java-1.50.0-linux-x64/jre/21.0.9-linux-x86_64 to 1766012194532-/usr/lib/jvm/java-25-openjdk
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.548
+!MESSAGE JVM Runtimes changed, saving new configuration
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.578
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-gradle-3.17.1-universal/server/com.microsoft.gradle.bs.importer-0.5.4.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.605
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/server/com.microsoft.java.debug.plugin-0.53.2.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.639
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-dependency-0.26.3-universal/server/com.microsoft.jdtls.ext.core-0.24.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.651
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-jupiter-api_5.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.663
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-jupiter-engine_5.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.671
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-jupiter-migrationsupport_5.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.702
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-jupiter-params_5.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.713
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-commons_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.743
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-engine_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.774
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-launcher_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.795
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-runner_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.819
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-suite-api_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.906
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-suite-commons_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.914
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-suite-engine_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.932
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-vintage-engine_5.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.951
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/org.apiguardian.api_1.1.2.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.968
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/org.eclipse.jdt.junit4.runtime_1.3.100.v20231214-1952.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:34.990
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/org.eclipse.jdt.junit5.runtime_1.1.300.v20231214-1952.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.004
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/org.opentest4j_1.3.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.038
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/org.jacoco.core_0.8.14.202510111229.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.053
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/com.microsoft.java.test.plugin-0.43.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.070
+!MESSAGE Installed reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-maven-0.44.0-universal/jdtls.ext/com.microsoft.java.maven.plugin/target/com.microsoft.java.maven.plugin-0.39.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.075
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-jupiter-migrationsupport_5.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.078
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/org.jacoco.core_0.8.14.202510111229.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.085
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-gradle-3.17.1-universal/server/com.microsoft.gradle.bs.importer-0.5.4.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.089
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-runner_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.091
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/org.eclipse.jdt.junit4.runtime_1.3.100.v20231214-1952.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.100
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-maven-0.44.0-universal/jdtls.ext/com.microsoft.java.maven.plugin/target/com.microsoft.java.maven.plugin-0.39.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.101
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-jupiter-api_5.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.104
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-jupiter-params_5.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.109
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/org.eclipse.jdt.junit5.runtime_1.1.300.v20231214-1952.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.127
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-dependency-0.26.3-universal/server/com.microsoft.jdtls.ext.core-0.24.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.137
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-debug-0.58.3-universal/server/com.microsoft.java.debug.plugin-0.53.2.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.138
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-suite-commons_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.138
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-commons_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.138
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/org.apiguardian.api_1.1.2.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.139
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-engine_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.139
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-jupiter-engine_5.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.139
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-suite-engine_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.148
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/com.microsoft.java.test.plugin-0.43.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.148
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-vintage-engine_5.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.149
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-launcher_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.149
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/junit-platform-suite-api_1.11.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.149
+!MESSAGE Started reference:file:/home/vedu/.antigravity/extensions/vscjava.vscode-java-test-0.43.2-universal/server/org.opentest4j_1.3.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.154
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.154
+!MESSAGE Non-Static Commands: [java.project.import, java.project.changeImportedProjects, java.navigate.openTypeHierarchy, java.project.resolveStackTraceLocation, java.edit.handlePasteEvent, java.edit.stringFormatting, java.project.getSettings, java.project.resolveWorkspaceSymbol, java.project.upgradeGradle, java.project.createModuleInfo, java.vm.getAllInstalls, java.edit.organizeImports, java.project.refreshDiagnostics, java.project.removeFromSourcePath, java.project.listSourcePaths, java.project.updateSettings, java.project.getAll, java.reloadBundles, java.project.isTestFile, java.project.resolveText, java.project.getClasspaths, java.navigate.resolveTypeHierarchy, java.getTroubleshootingInfo, java.edit.smartSemicolonDetection, java.project.updateSourceAttachment, java.project.updateClassPaths, java.decompile, java.protobuf.generateSources, java.project.resolveSourceAttachment, java.project.updateJdk, java.project.addToSourcePath, java.completion.onDidSelect]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.154
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.154
+!MESSAGE Non-Static Commands: [java.gradle.delegateTest]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.155
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.155
+!MESSAGE Non-Static Commands: [java.maven.initializeSearcher, java.maven.searchArtifact, java.maven.addDependency, java.maven.controlContext]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.155
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.155
+!MESSAGE Non-Static Commands: [java.project.refreshLib, java.project.checkImportStatus, java.project.list, java.project.generateJar, java.project.getMainClasses, java.project.getImportClassContent, java.getPackageData, java.project.getDependencies, java.resolvePath]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.155
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.155
+!MESSAGE Non-Static Commands: [vscode.java.checkProjectSettings, vscode.java.isOnClasspath, vscode.java.fetchUsageData, vscode.java.validateLaunchConfig, vscode.java.resolveInlineVariables, vscode.java.resolveClassFilters, vscode.java.resolveMainMethod, vscode.java.resolveClasspath, vscode.java.resolveBuildFiles, vscode.java.resolveMainClass, vscode.java.updateDebugSettings, vscode.java.resolveSourceUri, vscode.java.fetchPlatformSettings, vscode.java.buildWorkspace, vscode.java.startDebugSession, vscode.java.inferLaunchCommandLength, vscode.java.resolveElementAtSelection, vscode.java.resolveJavaExecutable]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.155
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.156
+!MESSAGE Non-Static Commands: [vscode.java.test.jacoco.getCoverageDetail, vscode.java.test.findJavaProjects, vscode.java.test.findTestPackagesAndTypes, vscode.java.test.findTestTypesAndMethods, vscode.java.test.resolvePath, vscode.java.test.findTestLocation, vscode.java.test.get.testpath, vscode.java.test.findDirectTestChildrenForClass, vscode.java.test.navigateToTestOrTarget, vscode.java.test.junit.argument, vscode.java.test.generateTests]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.165
+!MESSAGE RepositoryRegistryUpdateJob finished 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.171
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:35.430
+!MESSAGE Importing Maven project(s)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:50.431
+!MESSAGE Workspace initialized in 15266ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:50.456
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:51.417
+!MESSAGE >> build jobs finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:51.417
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:26:51.419
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:22.139
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:22.504
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY java-debug 1 0 2025-12-18 04:32:22.827
+!MESSAGE Starting com.microsoft.java.debug.plugin
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:23.175
+!MESSAGE begin problem for /User.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:23.177
+!MESSAGE 0 problems reported for /User.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:23.177
+!MESSAGE Validated 1. Took 23 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:23.806
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:23.807
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:23.817
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:24.279
+!MESSAGE begin problem for /Ride.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:24.279
+!MESSAGE 0 problems reported for /Ride.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:24.280
+!MESSAGE Validated 1. Took 13 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:25.809
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:25.810
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:26.281
+!MESSAGE begin problem for /UserRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:26.281
+!MESSAGE 0 problems reported for /UserRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:26.281
+!MESSAGE Validated 1. Took 22 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:27.157
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:27.619
+!MESSAGE begin problem for /UserRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:27.619
+!MESSAGE 3 problems reported for /UserRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:27.619
+!MESSAGE Validated 1. Took 12 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:27.812
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:27.813
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:28.228
+!MESSAGE begin problem for /RideRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:28.228
+!MESSAGE 0 problems reported for /RideRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:32:28.228
+!MESSAGE Validated 1. Took 15 ms
+
+!ENTRY org.eclipse.jdt.ls.core 4 0 2025-12-18 04:32:31.214
+!MESSAGE Error computing hover
+!STACK 1
+Java Model Exception: Error in Java Model (code 969): User.java [in org.example.rideshare.model [in src/main/java [in vehicle]]] does not exist
+	at org.eclipse.jdt.internal.core.JavaElement.newJavaModelException(JavaElement.java:558)
+	at org.eclipse.jdt.internal.core.Openable.generateInfos(Openable.java:238)
+	at org.eclipse.jdt.internal.core.JavaElement.openWhenClosed(JavaElement.java:571)
+	at org.eclipse.jdt.internal.core.JavaElement.getElementInfo(JavaElement.java:294)
+	at org.eclipse.jdt.internal.core.JavaElement.getElementInfo(JavaElement.java:280)
+	at org.eclipse.jdt.internal.core.Openable.getBuffer(Openable.java:280)
+	at org.eclipse.jdt.ls.core.internal.JDTUtils.findElementsAtSelection(JDTUtils.java:1069)
+	at org.eclipse.jdt.ls.core.internal.HoverInfoProvider.computeHover(HoverInfoProvider.java:104)
+	at org.eclipse.jdt.ls.core.internal.handlers.HoverHandler.computeHover(HoverHandler.java:60)
+	at org.eclipse.jdt.ls.core.internal.handlers.HoverHandler.hover(HoverHandler.java:46)
+	at org.eclipse.jdt.ls.core.internal.handlers.JDTLanguageServer.lambda$5(JDTLanguageServer.java:670)
+	at org.eclipse.jdt.ls.core.internal.BaseJDTLanguageServer.lambda$0(BaseJDTLanguageServer.java:87)
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(Unknown Source)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(Unknown Source)
+!SUBENTRY 1 org.eclipse.jdt.core 4 969 2025-12-18 04:32:31.215
+!MESSAGE User.java [in org.example.rideshare.model [in src/main/java [in vehicle]]] does not exist
+
+!ENTRY org.eclipse.jdt.ls.core 4 0 2025-12-18 04:32:31.938
+!MESSAGE Error computing hover
+!STACK 1
+Java Model Exception: Error in Java Model (code 969): User.java [in org.example.rideshare.model [in src/main/java [in vehicle]]] does not exist
+	at org.eclipse.jdt.internal.core.JavaElement.newJavaModelException(JavaElement.java:558)
+	at org.eclipse.jdt.internal.core.Openable.generateInfos(Openable.java:238)
+	at org.eclipse.jdt.internal.core.JavaElement.openWhenClosed(JavaElement.java:571)
+	at org.eclipse.jdt.internal.core.JavaElement.getElementInfo(JavaElement.java:294)
+	at org.eclipse.jdt.internal.core.JavaElement.getElementInfo(JavaElement.java:280)
+	at org.eclipse.jdt.internal.core.Openable.getBuffer(Openable.java:280)
+	at org.eclipse.jdt.ls.core.internal.JDTUtils.findElementsAtSelection(JDTUtils.java:1069)
+	at org.eclipse.jdt.ls.core.internal.HoverInfoProvider.computeHover(HoverInfoProvider.java:104)
+	at org.eclipse.jdt.ls.core.internal.handlers.HoverHandler.computeHover(HoverHandler.java:60)
+	at org.eclipse.jdt.ls.core.internal.handlers.HoverHandler.hover(HoverHandler.java:46)
+	at org.eclipse.jdt.ls.core.internal.handlers.JDTLanguageServer.lambda$5(JDTLanguageServer.java:670)
+	at org.eclipse.jdt.ls.core.internal.BaseJDTLanguageServer.lambda$0(BaseJDTLanguageServer.java:87)
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(Unknown Source)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(Unknown Source)
+!SUBENTRY 1 org.eclipse.jdt.core 4 969 2025-12-18 04:32:31.938
+!MESSAGE User.java [in org.example.rideshare.model [in src/main/java [in vehicle]]] does not exist
+
+!ENTRY org.eclipse.jdt.ls.core 4 0 2025-12-18 04:32:32.318
+!MESSAGE Error computing hover
+!STACK 1
+Java Model Exception: Error in Java Model (code 969): User.java [in org.example.rideshare.model [in src/main/java [in vehicle]]] does not exist
+	at org.eclipse.jdt.internal.core.JavaElement.newJavaModelException(JavaElement.java:558)
+	at org.eclipse.jdt.internal.core.Openable.generateInfos(Openable.java:238)
+	at org.eclipse.jdt.internal.core.JavaElement.openWhenClosed(JavaElement.java:571)
+	at org.eclipse.jdt.internal.core.JavaElement.getElementInfo(JavaElement.java:294)
+	at org.eclipse.jdt.internal.core.JavaElement.getElementInfo(JavaElement.java:280)
+	at org.eclipse.jdt.internal.core.Openable.getBuffer(Openable.java:280)
+	at org.eclipse.jdt.ls.core.internal.JDTUtils.findElementsAtSelection(JDTUtils.java:1069)
+	at org.eclipse.jdt.ls.core.internal.HoverInfoProvider.computeHover(HoverInfoProvider.java:104)
+	at org.eclipse.jdt.ls.core.internal.handlers.HoverHandler.computeHover(HoverHandler.java:60)
+	at org.eclipse.jdt.ls.core.internal.handlers.HoverHandler.hover(HoverHandler.java:46)
+	at org.eclipse.jdt.ls.core.internal.handlers.JDTLanguageServer.lambda$5(JDTLanguageServer.java:670)
+	at org.eclipse.jdt.ls.core.internal.BaseJDTLanguageServer.lambda$0(BaseJDTLanguageServer.java:87)
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(Unknown Source)
+	at java.base/java.util.concurrent.CompletableFuture$Completion.exec(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(Unknown Source)
+!SUBENTRY 1 org.eclipse.jdt.core 4 969 2025-12-18 04:32:32.318
+!MESSAGE User.java [in org.example.rideshare.model [in src/main/java [in vehicle]]] does not exist
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:33:18.412
+!MESSAGE >> shutdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:33:18.414
+!MESSAGE >> exit
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:33:18.473
+!MESSAGE Shutdown received... waking up main thread
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:33:18.483
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is stopping:
+!SESSION 2025-12-18 04:34:31.607 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  --pipe=/run/user/1000/lsp-63f5740ffcc8821e8953f9bdb5f88ad3.sock
+Command-line arguments:  -data /home/vedu/.config/Antigravity/User/workspaceStorage/f984c9d40301257c99b60898da45e20e/redhat.java/jdt_ws --pipe=/run/user/1000/lsp-63f5740ffcc8821e8953f9bdb5f88ad3.sock
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:33.370
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:33.415
+!MESSAGE Started org.eclipse.buildship.core 33ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:33.416
+!MESSAGE Started org.eclipse.m2e.core 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:33.417
+!MESSAGE ProjectRegistryRefreshJob finished 1ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:33.551
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:33.662
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:33.664
+!MESSAGE Initializing Java Language Server 1.54.0.202511251852
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.344
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.345
+!MESSAGE Non-Static Commands: [java.project.import, java.project.changeImportedProjects, java.navigate.openTypeHierarchy, java.project.resolveStackTraceLocation, java.edit.handlePasteEvent, java.edit.stringFormatting, java.project.getSettings, java.project.resolveWorkspaceSymbol, java.project.upgradeGradle, java.project.createModuleInfo, java.vm.getAllInstalls, java.edit.organizeImports, java.project.refreshDiagnostics, java.project.removeFromSourcePath, java.project.listSourcePaths, java.project.updateSettings, java.project.getAll, java.reloadBundles, java.project.isTestFile, java.project.resolveText, java.project.getClasspaths, java.navigate.resolveTypeHierarchy, java.getTroubleshootingInfo, java.edit.smartSemicolonDetection, java.project.updateSourceAttachment, java.project.updateClassPaths, java.decompile, java.protobuf.generateSources, java.project.resolveSourceAttachment, java.project.updateJdk, java.project.addToSourcePath, java.completion.onDidSelect]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.345
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.346
+!MESSAGE Non-Static Commands: [java.gradle.delegateTest]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.346
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.346
+!MESSAGE Non-Static Commands: [java.maven.initializeSearcher, java.maven.searchArtifact, java.maven.addDependency, java.maven.controlContext]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.347
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.347
+!MESSAGE Non-Static Commands: [java.project.refreshLib, java.project.checkImportStatus, java.project.list, java.project.generateJar, java.project.getMainClasses, java.project.getImportClassContent, java.getPackageData, java.project.getDependencies, java.resolvePath]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.347
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.348
+!MESSAGE Non-Static Commands: [vscode.java.checkProjectSettings, vscode.java.isOnClasspath, vscode.java.fetchUsageData, vscode.java.validateLaunchConfig, vscode.java.resolveInlineVariables, vscode.java.resolveClassFilters, vscode.java.resolveMainMethod, vscode.java.resolveClasspath, vscode.java.resolveBuildFiles, vscode.java.resolveMainClass, vscode.java.updateDebugSettings, vscode.java.resolveSourceUri, vscode.java.fetchPlatformSettings, vscode.java.buildWorkspace, vscode.java.startDebugSession, vscode.java.inferLaunchCommandLength, vscode.java.resolveElementAtSelection, vscode.java.resolveJavaExecutable]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.349
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.349
+!MESSAGE Non-Static Commands: [vscode.java.test.jacoco.getCoverageDetail, vscode.java.test.findJavaProjects, vscode.java.test.findTestPackagesAndTypes, vscode.java.test.findTestTypesAndMethods, vscode.java.test.resolvePath, vscode.java.test.findTestLocation, vscode.java.test.get.testpath, vscode.java.test.findDirectTestChildrenForClass, vscode.java.test.navigateToTestOrTarget, vscode.java.test.junit.argument, vscode.java.test.generateTests]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.374
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.427
+!MESSAGE RepositoryRegistryUpdateJob finished 61ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.459
+!MESSAGE Importing Maven project(s)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.472
+!MESSAGE Workspace initialized in 107ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.476
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.941
+!MESSAGE >> build jobs finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.941
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:34.942
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:35.336
+!MESSAGE Reconciled 3. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:36.058
+!MESSAGE begin problem for /UserRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:36.060
+!MESSAGE 3 problems reported for /UserRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:36.105
+!MESSAGE begin problem for /RideRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:36.105
+!MESSAGE 0 problems reported for /RideRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:36.132
+!MESSAGE begin problem for /Ride.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:36.132
+!MESSAGE 0 problems reported for /Ride.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:34:36.133
+!MESSAGE Validated 3. Took 196 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:21.992
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:22.139
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:22.416
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:22.883
+!MESSAGE begin problem for /UserRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:22.883
+!MESSAGE 0 problems reported for /UserRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:22.894
+!MESSAGE begin problem for /User.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:22.894
+!MESSAGE 0 problems reported for /User.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:22.895
+!MESSAGE Validated 2. Took 28 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:23.301
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:23.763
+!MESSAGE begin problem for /Ride.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:23.764
+!MESSAGE 0 problems reported for /Ride.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:23.764
+!MESSAGE Validated 1. Took 12 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:24.337
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:24.798
+!MESSAGE begin problem for /UserRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:24.798
+!MESSAGE 0 problems reported for /UserRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:24.798
+!MESSAGE Validated 1. Took 11 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:26.351
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:26.761
+!MESSAGE begin problem for /RideRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:26.761
+!MESSAGE 0 problems reported for /RideRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:26.762
+!MESSAGE Validated 1. Took 9 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:45.842
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:46.057
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:46.470
+!MESSAGE begin problem for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:46.470
+!MESSAGE 3 problems reported for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:46.470
+!MESSAGE Validated 1. Took 12 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:48.966
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:49.004
+!MESSAGE Reconciled 1. Took 5 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:49.189
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:49.657
+!MESSAGE begin problem for /JwtFilter.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:49.658
+!MESSAGE 3 problems reported for /JwtFilter.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:49.658
+!MESSAGE Validated 1. Took 18 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:50.998
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:51.420
+!MESSAGE begin problem for /SecurityConfig.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:51.420
+!MESSAGE 0 problems reported for /SecurityConfig.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:37:51.420
+!MESSAGE Validated 1. Took 21 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:03.016
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:03.474
+!MESSAGE begin problem for /AuthRequest.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:03.474
+!MESSAGE 0 problems reported for /AuthRequest.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:03.474
+!MESSAGE Validated 1. Took 7 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:05.071
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:05.322
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:05.788
+!MESSAGE begin problem for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:05.788
+!MESSAGE 1 problems reported for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:05.789
+!MESSAGE Validated 1. Took 16 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:16.929
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:17.171
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:17.633
+!MESSAGE begin problem for /RideService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:17.634
+!MESSAGE 2 problems reported for /RideService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:17.634
+!MESSAGE Validated 1. Took 13 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:18.926
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:18.961
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:19.422
+!MESSAGE begin problem for /RideController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:19.422
+!MESSAGE 0 problems reported for /RideController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:19.422
+!MESSAGE Validated 1. Took 10 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:30.338
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:30.761
+!MESSAGE begin problem for /AnalyticsService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:30.762
+!MESSAGE 0 problems reported for /AnalyticsService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:30.762
+!MESSAGE Validated 1. Took 23 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:32.296
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:32.759
+!MESSAGE begin problem for /AnalyticsController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:32.759
+!MESSAGE 0 problems reported for /AnalyticsController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:32.759
+!MESSAGE Validated 1. Took 13 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:58.874
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:59.123
+!MESSAGE Reconciled 2. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:59.586
+!MESSAGE begin problem for /RideService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:59.587
+!MESSAGE 2 problems reported for /RideService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:59.594
+!MESSAGE begin problem for /Ride.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:59.594
+!MESSAGE 1 problems reported for /Ride.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:38:59.594
+!MESSAGE Validated 2. Took 20 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:00.370
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:00.613
+!MESSAGE Reconciled 2. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:01.076
+!MESSAGE begin problem for /RideService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:01.076
+!MESSAGE 2 problems reported for /RideService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:01.083
+!MESSAGE begin problem for /Ride.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:01.083
+!MESSAGE 0 problems reported for /Ride.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:01.084
+!MESSAGE Validated 2. Took 20 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:18.637
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:18.911
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:19.338
+!MESSAGE begin problem for /RideService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:19.338
+!MESSAGE 13 problems reported for /RideService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:19.338
+!MESSAGE Validated 1. Took 26 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:35.738
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:36.205
+!MESSAGE begin problem for /RideController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:36.205
+!MESSAGE 0 problems reported for /RideController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:36.205
+!MESSAGE Validated 1. Took 17 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:47.823
+!MESSAGE Reconciled 1. Took 3 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:48.091
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:48.568
+!MESSAGE begin problem for /RideService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:48.568
+!MESSAGE 13 problems reported for /RideService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:39:48.568
+!MESSAGE Validated 1. Took 26 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:07.970
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:08.160
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:08.620
+!MESSAGE begin problem for /DriverController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:08.620
+!MESSAGE 0 problems reported for /DriverController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:08.620
+!MESSAGE Validated 1. Took 10 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:20.208
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:20.383
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:20.859
+!MESSAGE begin problem for /AnalyticsService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:20.859
+!MESSAGE 1 problems reported for /AnalyticsService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:20.859
+!MESSAGE Validated 1. Took 26 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:30.306
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:30.769
+!MESSAGE begin problem for /AnalyticsController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:30.769
+!MESSAGE 0 problems reported for /AnalyticsController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:30.769
+!MESSAGE Validated 1. Took 12 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:48.654
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:48.840
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:49.298
+!MESSAGE begin problem for /CreateRideRequest.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:49.298
+!MESSAGE 1 problems reported for /CreateRideRequest.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:49.298
+!MESSAGE Validated 1. Took 8 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:50.089
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:50.548
+!MESSAGE begin problem for /RegisterRequest.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:50.548
+!MESSAGE 0 problems reported for /RegisterRequest.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:50.548
+!MESSAGE Validated 1. Took 9 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:59.013
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:59.471
+!MESSAGE begin problem for /NotFoundException.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:59.471
+!MESSAGE 0 problems reported for /NotFoundException.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:40:59.471
+!MESSAGE Validated 1. Took 8 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:02.785
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:03.241
+!MESSAGE begin problem for /BadRequestException.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:03.241
+!MESSAGE 0 problems reported for /BadRequestException.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:03.242
+!MESSAGE Validated 1. Took 6 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:04.763
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:04.996
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:05.410
+!MESSAGE begin problem for /GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:05.410
+!MESSAGE 1 problems reported for /GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:05.411
+!MESSAGE Validated 1. Took 14 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:21.315
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:21.777
+!MESSAGE begin problem for /RideController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:21.778
+!MESSAGE 0 problems reported for /RideController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:21.778
+!MESSAGE Validated 1. Took 12 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:23.314
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:23.547
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:23.960
+!MESSAGE begin problem for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:23.960
+!MESSAGE 1 problems reported for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:23.960
+!MESSAGE Validated 1. Took 13 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.261
+!MESSAGE Reconciled 10. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.725
+!MESSAGE begin problem for /JwtFilter.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.725
+!MESSAGE 3 problems reported for /JwtFilter.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.733
+!MESSAGE begin problem for /UserRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.733
+!MESSAGE 0 problems reported for /UserRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.737
+!MESSAGE begin problem for /AuthRequest.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.738
+!MESSAGE 0 problems reported for /AuthRequest.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.744
+!MESSAGE begin problem for /RideRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.745
+!MESSAGE 0 problems reported for /RideRepository.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.756
+!MESSAGE begin problem for /AnalyticsController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.756
+!MESSAGE 0 problems reported for /AnalyticsController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.765
+!MESSAGE begin problem for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.765
+!MESSAGE 3 problems reported for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.779
+!MESSAGE begin problem for /SecurityConfig.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.779
+!MESSAGE 0 problems reported for /SecurityConfig.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.802
+!MESSAGE begin problem for /RideService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.802
+!MESSAGE 13 problems reported for /RideService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.809
+!MESSAGE begin problem for /User.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.809
+!MESSAGE 0 problems reported for /User.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.829
+!MESSAGE begin problem for /AnalyticsService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.829
+!MESSAGE 1 problems reported for /AnalyticsService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:41:55.829
+!MESSAGE Validated 10. Took 117 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:42:01.194
+!MESSAGE >> java/validateDocument
+
+!ENTRY java-debug 1 0 2025-12-18 04:42:01.577
+!MESSAGE Starting com.microsoft.java.debug.plugin
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:42:01.652
+!MESSAGE begin problem for /User.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:42:01.652
+!MESSAGE 0 problems reported for /User.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:42:01.652
+!MESSAGE Validated 1. Took 7 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:45:15.636
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:45:15.688
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:45:16.151
+!MESSAGE begin problem for /SecurityConfig.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:45:16.151
+!MESSAGE 0 problems reported for /SecurityConfig.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:45:16.151
+!MESSAGE Validated 1. Took 12 ms
+
+!ENTRY org.eclipse.core.jobs 4 2 2025-12-18 04:47:27.449
+!MESSAGE An internal error occurred during: "Classpath Update Job".
+!STACK 0
+java.lang.IllegalArgumentException: Attempted to endRule: null, does not match most recent begin: R/.  See log for trace information if rule tracing is enabled.
+	at org.eclipse.core.runtime.Assert.isLegal(Assert.java:68)
+	at org.eclipse.core.internal.jobs.ThreadJob.illegalPop(ThreadJob.java:126)
+	at org.eclipse.core.internal.jobs.ThreadJob.pop(ThreadJob.java:391)
+	at org.eclipse.core.internal.jobs.ImplicitJobs.end(ImplicitJobs.java:124)
+	at org.eclipse.core.internal.jobs.JobManager.endRule(JobManager.java:828)
+	at org.eclipse.core.internal.resources.WorkManager.checkOut(WorkManager.java:177)
+	at org.eclipse.core.internal.resources.Workspace.endOperation(Workspace.java:1632)
+	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:51)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.core.jobs 4 1 2025-12-18 04:47:27.451
+!MESSAGE Worker thread ended job: Classpath Update Job(210), but still holds rule: ThreadJob(Classpath Update Job(210),[R/])
+!STACK 0
+java.lang.IllegalStateException: Worker thread ended job: Classpath Update Job(210), but still holds rule: ThreadJob(Classpath Update Job(210),[R/])
+	at org.eclipse.core.internal.jobs.ImplicitJobs.endJob(ImplicitJobs.java:146)
+	at org.eclipse.core.internal.jobs.WorkerPool.endJob(WorkerPool.java:120)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:83)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:47:29.521
+!MESSAGE Projects updated in 7 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:47:29.551
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.core.jobs 4 2 2025-12-18 04:47:44.059
+!MESSAGE An internal error occurred during: "Classpath Update Job".
+!STACK 0
+java.lang.IllegalArgumentException: Attempted to endRule: null, does not match most recent begin: R/.  See log for trace information if rule tracing is enabled.
+	at org.eclipse.core.runtime.Assert.isLegal(Assert.java:68)
+	at org.eclipse.core.internal.jobs.ThreadJob.illegalPop(ThreadJob.java:126)
+	at org.eclipse.core.internal.jobs.ThreadJob.pop(ThreadJob.java:391)
+	at org.eclipse.core.internal.jobs.ImplicitJobs.end(ImplicitJobs.java:124)
+	at org.eclipse.core.internal.jobs.JobManager.endRule(JobManager.java:828)
+	at org.eclipse.core.internal.resources.WorkManager.checkOut(WorkManager.java:177)
+	at org.eclipse.core.internal.resources.Workspace.endOperation(Workspace.java:1632)
+	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:51)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.core.jobs 4 1 2025-12-18 04:47:44.060
+!MESSAGE Worker thread ended job: Classpath Update Job(231), but still holds rule: ThreadJob(Classpath Update Job(231),[R/])
+!STACK 0
+java.lang.IllegalStateException: Worker thread ended job: Classpath Update Job(231), but still holds rule: ThreadJob(Classpath Update Job(231),[R/])
+	at org.eclipse.core.internal.jobs.ImplicitJobs.endJob(ImplicitJobs.java:146)
+	at org.eclipse.core.internal.jobs.WorkerPool.endJob(WorkerPool.java:120)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:83)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:47:46.308
+!MESSAGE Projects updated in 288 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:47:46.450
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:06.776
+!MESSAGE Reconciled 1. Took 3 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:07.237
+!MESSAGE begin problem for /OpenApiConfig.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:07.238
+!MESSAGE 0 problems reported for /OpenApiConfig.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:07.238
+!MESSAGE Validated 1. Took 12 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:20.916
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:21.383
+!MESSAGE begin problem for /SecurityConfig.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:21.383
+!MESSAGE 0 problems reported for /SecurityConfig.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:21.383
+!MESSAGE Validated 1. Took 17 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:33.628
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:33.868
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:34.286
+!MESSAGE begin problem for /GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:34.286
+!MESSAGE 2 problems reported for /GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:34.286
+!MESSAGE Validated 1. Took 18 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:40.251
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:40.541
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:41.005
+!MESSAGE begin problem for /GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:41.005
+!MESSAGE 1 problems reported for /GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:41.005
+!MESSAGE Validated 1. Took 14 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:51.338
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:51.600
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:52.064
+!MESSAGE begin problem for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:52.064
+!MESSAGE 1 problems reported for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:48:52.064
+!MESSAGE Validated 1. Took 14 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:49:02.419
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:49:02.880
+!MESSAGE begin problem for /RideController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:49:02.880
+!MESSAGE 0 problems reported for /RideController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:49:02.880
+!MESSAGE Validated 1. Took 11 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:49:14.284
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:49:14.696
+!MESSAGE begin problem for /DriverController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:49:14.696
+!MESSAGE 0 problems reported for /DriverController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:49:14.696
+!MESSAGE Validated 1. Took 11 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:49:25.861
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:49:26.276
+!MESSAGE begin problem for /AnalyticsController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:49:26.276
+!MESSAGE 0 problems reported for /AnalyticsController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:49:26.277
+!MESSAGE Validated 1. Took 16 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:32.479
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:32.553
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:32.789
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:33.231
+!MESSAGE begin problem for /AuthService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:33.232
+!MESSAGE 1 problems reported for /AuthService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:33.232
+!MESSAGE Validated 1. Took 42 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:34.095
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:34.561
+!MESSAGE begin problem for /AuthService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:34.561
+!MESSAGE 0 problems reported for /AuthService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:34.562
+!MESSAGE Validated 1. Took 17 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:35.274
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:35.690
+!MESSAGE begin problem for /AuthService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:35.690
+!MESSAGE 0 problems reported for /AuthService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:57:35.691
+!MESSAGE Validated 1. Took 17 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:59:52.214
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:59:52.240
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:59:52.469
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:59:52.937
+!MESSAGE begin problem for /JwtAuthenticationFilter.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:59:52.937
+!MESSAGE 3 problems reported for /JwtAuthenticationFilter.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 04:59:52.938
+!MESSAGE Validated 1. Took 18 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:01:11.244
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:01:11.276
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:01:11.493
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:01:11.975
+!MESSAGE begin problem for /AnalyticsService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:01:11.975
+!MESSAGE 0 problems reported for /AnalyticsService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:01:11.975
+!MESSAGE Validated 1. Took 32 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:02:20.085
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:02:20.112
+!MESSAGE >> java/validateDocument
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:02:20.322
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:02:20.782
+!MESSAGE begin problem for /RideResponse.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:02:20.782
+!MESSAGE 0 problems reported for /RideResponse.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:02:20.782
+!MESSAGE Validated 1. Took 10 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:03:54.525
+!MESSAGE Projects updated in 182 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:03:54.637
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:03:54.637
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+!SESSION 2025-12-18 05:24:20.496 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  --pipe=/run/user/1000/lsp-4e590fc9fc207c9fba2a3028aa57310f.sock
+Command-line arguments:  -data /home/vedu/.config/Antigravity/User/workspaceStorage/f984c9d40301257c99b60898da45e20e/redhat.java/jdt_ws --pipe=/run/user/1000/lsp-4e590fc9fc207c9fba2a3028aa57310f.sock
+
+!ENTRY org.eclipse.core.resources 2 10035 2025-12-18 05:24:21.903
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:23.046
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:23.150
+!MESSAGE Started org.eclipse.buildship.core 60ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:23.159
+!MESSAGE Started org.eclipse.m2e.core 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:23.166
+!MESSAGE ProjectRegistryRefreshJob finished 7ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:23.511
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:23.548
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:23.553
+!MESSAGE Initializing Java Language Server 1.54.0.202511251852
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.374
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.374
+!MESSAGE Non-Static Commands: [java.project.import, java.project.changeImportedProjects, java.navigate.openTypeHierarchy, java.project.resolveStackTraceLocation, java.edit.handlePasteEvent, java.edit.stringFormatting, java.project.getSettings, java.project.resolveWorkspaceSymbol, java.project.upgradeGradle, java.project.createModuleInfo, java.vm.getAllInstalls, java.edit.organizeImports, java.project.refreshDiagnostics, java.project.removeFromSourcePath, java.project.listSourcePaths, java.project.updateSettings, java.project.getAll, java.reloadBundles, java.project.isTestFile, java.project.resolveText, java.project.getClasspaths, java.navigate.resolveTypeHierarchy, java.getTroubleshootingInfo, java.edit.smartSemicolonDetection, java.project.updateSourceAttachment, java.project.updateClassPaths, java.decompile, java.protobuf.generateSources, java.project.resolveSourceAttachment, java.project.updateJdk, java.project.addToSourcePath, java.completion.onDidSelect]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.375
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.375
+!MESSAGE Non-Static Commands: [java.gradle.delegateTest]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.376
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.376
+!MESSAGE Non-Static Commands: [java.maven.initializeSearcher, java.maven.searchArtifact, java.maven.addDependency, java.maven.controlContext]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.376
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.376
+!MESSAGE Non-Static Commands: [java.project.refreshLib, java.project.checkImportStatus, java.project.list, java.project.generateJar, java.project.getMainClasses, java.project.getImportClassContent, java.getPackageData, java.project.getDependencies, java.resolvePath]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.376
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.376
+!MESSAGE Non-Static Commands: [vscode.java.checkProjectSettings, vscode.java.isOnClasspath, vscode.java.fetchUsageData, vscode.java.validateLaunchConfig, vscode.java.resolveInlineVariables, vscode.java.resolveClassFilters, vscode.java.resolveMainMethod, vscode.java.resolveClasspath, vscode.java.resolveBuildFiles, vscode.java.resolveMainClass, vscode.java.updateDebugSettings, vscode.java.resolveSourceUri, vscode.java.fetchPlatformSettings, vscode.java.buildWorkspace, vscode.java.startDebugSession, vscode.java.inferLaunchCommandLength, vscode.java.resolveElementAtSelection, vscode.java.resolveJavaExecutable]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.377
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.377
+!MESSAGE Non-Static Commands: [vscode.java.test.jacoco.getCoverageDetail, vscode.java.test.findJavaProjects, vscode.java.test.findTestPackagesAndTypes, vscode.java.test.findTestTypesAndMethods, vscode.java.test.resolvePath, vscode.java.test.findTestLocation, vscode.java.test.get.testpath, vscode.java.test.findDirectTestChildrenForClass, vscode.java.test.navigateToTestOrTarget, vscode.java.test.junit.argument, vscode.java.test.generateTests]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:24.398
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:25.669
+!MESSAGE RepositoryRegistryUpdateJob finished 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:25.737
+!MESSAGE Importing Maven project(s)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:25.752
+!MESSAGE Workspace initialized in 84ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:25.760
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:25.827
+!MESSAGE >> build jobs finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:25.827
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:24:25.831
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:35:36.754
+!MESSAGE Clearing problems for /CustomUserDetailsService.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:35:37.139
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:35:37.828
+!MESSAGE begin problem for /SecurityConfig.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:35:37.829
+!MESSAGE 0 problems reported for /SecurityConfig.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:35:37.829
+!MESSAGE Validated 1. Took 41 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:40:32.379
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:40:32.413
+!MESSAGE Reconciled 1. Took 3 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:40:32.681
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:40:33.153
+!MESSAGE begin problem for /JwtFilter.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:40:33.153
+!MESSAGE 3 problems reported for /JwtFilter.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:40:33.153
+!MESSAGE Validated 1. Took 23 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:40:34.438
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:40:34.699
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:40:35.170
+!MESSAGE begin problem for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:40:35.170
+!MESSAGE 1 problems reported for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:40:35.170
+!MESSAGE Validated 1. Took 21 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:02.814
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:03.016
+!MESSAGE Reconciled 3. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:03.487
+!MESSAGE begin problem for /JwtFilter.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:03.487
+!MESSAGE 3 problems reported for /JwtFilter.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:03.506
+!MESSAGE begin problem for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:03.506
+!MESSAGE 1 problems reported for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:03.518
+!MESSAGE begin problem for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:03.519
+!MESSAGE 2 problems reported for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:03.519
+!MESSAGE Validated 3. Took 53 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:13.593
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:13.844
+!MESSAGE Reconciled 3. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:14.312
+!MESSAGE begin problem for /JwtFilter.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:14.312
+!MESSAGE 3 problems reported for /JwtFilter.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:14.331
+!MESSAGE begin problem for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:14.331
+!MESSAGE 1 problems reported for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:14.346
+!MESSAGE begin problem for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:14.347
+!MESSAGE 0 problems reported for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 05:43:14.347
+!MESSAGE Validated 3. Took 53 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:39.419
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:39.853
+!MESSAGE begin problem for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:39.854
+!MESSAGE 1 problems reported for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:39.854
+!MESSAGE Validated 1. Took 29 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:39.909
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:40.375
+!MESSAGE begin problem for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:40.376
+!MESSAGE 1 problems reported for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:40.376
+!MESSAGE Validated 1. Took 17 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:48.681
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:48.841
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:49.069
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:49.536
+!MESSAGE begin problem for /GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:49.536
+!MESSAGE 1 problems reported for /GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:11:49.536
+!MESSAGE Validated 1. Took 16 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:48.289
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:48.316
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:48.544
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:49.011
+!MESSAGE begin problem for /DataCleanupRunner.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:49.012
+!MESSAGE 1 problems reported for /DataCleanupRunner.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:49.012
+!MESSAGE Validated 1. Took 17 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:57.037
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:57.196
+!MESSAGE Reconciled 2. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:57.662
+!MESSAGE begin problem for /DataCleanupRunner.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:57.662
+!MESSAGE 1 problems reported for /DataCleanupRunner.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:57.680
+!MESSAGE begin problem for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:57.680
+!MESSAGE 1 problems reported for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:57.688
+!MESSAGE begin problem for /User.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:57.689
+!MESSAGE 0 problems reported for /User.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:13:57.689
+!MESSAGE Validated 3. Took 43 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:14:07.690
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:14:07.723
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:14:07.912
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:14:08.377
+!MESSAGE begin problem for /DataCleanupRunner.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:14:08.377
+!MESSAGE 0 problems reported for /DataCleanupRunner.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:14:08.377
+!MESSAGE Validated 1. Took 15 ms
+!SESSION 2025-12-18 06:34:07.532 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  --pipe=/run/user/1000/lsp-03ff66ee79151f6a2948faba45af596c.sock
+Command-line arguments:  -data /home/vedu/.config/Antigravity/User/workspaceStorage/f984c9d40301257c99b60898da45e20e/redhat.java/jdt_ws --pipe=/run/user/1000/lsp-03ff66ee79151f6a2948faba45af596c.sock
+
+!ENTRY org.eclipse.core.resources 2 10035 2025-12-18 06:34:08.298
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:08.881
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:08.919
+!MESSAGE Started org.eclipse.buildship.core 25ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:08.919
+!MESSAGE Started org.eclipse.m2e.core 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:08.920
+!MESSAGE ProjectRegistryRefreshJob finished 1ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.015
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.045
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.046
+!MESSAGE Initializing Java Language Server 1.54.0.202511251852
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.634
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.635
+!MESSAGE Non-Static Commands: [java.project.import, java.project.changeImportedProjects, java.navigate.openTypeHierarchy, java.project.resolveStackTraceLocation, java.edit.handlePasteEvent, java.edit.stringFormatting, java.project.getSettings, java.project.resolveWorkspaceSymbol, java.project.upgradeGradle, java.project.createModuleInfo, java.vm.getAllInstalls, java.edit.organizeImports, java.project.refreshDiagnostics, java.project.removeFromSourcePath, java.project.listSourcePaths, java.project.updateSettings, java.project.getAll, java.reloadBundles, java.project.isTestFile, java.project.resolveText, java.project.getClasspaths, java.navigate.resolveTypeHierarchy, java.getTroubleshootingInfo, java.edit.smartSemicolonDetection, java.project.updateSourceAttachment, java.project.updateClassPaths, java.decompile, java.protobuf.generateSources, java.project.resolveSourceAttachment, java.project.updateJdk, java.project.addToSourcePath, java.completion.onDidSelect]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.635
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.635
+!MESSAGE Non-Static Commands: [java.gradle.delegateTest]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.636
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.637
+!MESSAGE Non-Static Commands: [java.maven.initializeSearcher, java.maven.searchArtifact, java.maven.addDependency, java.maven.controlContext]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.637
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.637
+!MESSAGE Non-Static Commands: [java.project.refreshLib, java.project.checkImportStatus, java.project.list, java.project.generateJar, java.project.getMainClasses, java.project.getImportClassContent, java.getPackageData, java.project.getDependencies, java.resolvePath]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.638
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.638
+!MESSAGE Non-Static Commands: [vscode.java.checkProjectSettings, vscode.java.isOnClasspath, vscode.java.fetchUsageData, vscode.java.validateLaunchConfig, vscode.java.resolveInlineVariables, vscode.java.resolveClassFilters, vscode.java.resolveMainMethod, vscode.java.resolveClasspath, vscode.java.resolveBuildFiles, vscode.java.resolveMainClass, vscode.java.updateDebugSettings, vscode.java.resolveSourceUri, vscode.java.fetchPlatformSettings, vscode.java.buildWorkspace, vscode.java.startDebugSession, vscode.java.inferLaunchCommandLength, vscode.java.resolveElementAtSelection, vscode.java.resolveJavaExecutable]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.639
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.639
+!MESSAGE Non-Static Commands: [vscode.java.test.jacoco.getCoverageDetail, vscode.java.test.findJavaProjects, vscode.java.test.findTestPackagesAndTypes, vscode.java.test.findTestTypesAndMethods, vscode.java.test.resolvePath, vscode.java.test.findTestLocation, vscode.java.test.get.testpath, vscode.java.test.findDirectTestChildrenForClass, vscode.java.test.navigateToTestOrTarget, vscode.java.test.junit.argument, vscode.java.test.generateTests]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:09.664
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:10.624
+!MESSAGE RepositoryRegistryUpdateJob finished 1ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:10.697
+!MESSAGE Importing Maven project(s)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:10.718
+!MESSAGE Workspace initialized in 95ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:10.730
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:10.881
+!MESSAGE >> build jobs finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:10.881
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:10.900
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:11.274
+!MESSAGE Reconciled 5. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:11.908
+!MESSAGE begin problem for /User.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:11.909
+!MESSAGE 0 problems reported for /User.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:11.959
+!MESSAGE begin problem for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:11.959
+!MESSAGE 1 problems reported for /AuthController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:11.986
+!MESSAGE begin problem for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:11.986
+!MESSAGE 0 problems reported for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:12.020
+!MESSAGE begin problem for /DataCleanupRunner.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:12.021
+!MESSAGE 0 problems reported for /DataCleanupRunner.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:12.064
+!MESSAGE begin problem for /GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:12.064
+!MESSAGE 1 problems reported for /GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:34:12.065
+!MESSAGE Validated 5. Took 186 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:36:53.774
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:36:54.216
+!MESSAGE begin problem for /RideController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:36:54.216
+!MESSAGE 0 problems reported for /RideController.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:36:54.217
+!MESSAGE Validated 1. Took 29 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:43:33.803
+!MESSAGE Reconciled 1. Took 2 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:43:34.103
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:43:34.567
+!MESSAGE begin problem for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:43:34.567
+!MESSAGE 1 problems reported for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:43:34.568
+!MESSAGE Validated 1. Took 16 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:43:49.278
+!MESSAGE Reconciled 1. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:43:49.471
+!MESSAGE Reconciled 1. Took 0 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:43:49.936
+!MESSAGE begin problem for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:43:49.936
+!MESSAGE 0 problems reported for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:43:49.936
+!MESSAGE Validated 1. Took 14 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:44:08.025
+!MESSAGE >> java/validateDocument
+
+!ENTRY java-debug 1 0 2025-12-18 06:44:08.358
+!MESSAGE Starting com.microsoft.java.debug.plugin
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:44:08.490
+!MESSAGE begin problem for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:44:08.491
+!MESSAGE 0 problems reported for /JwtUtil.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 06:44:08.491
+!MESSAGE Validated 1. Took 15 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 08:43:59.914
+!MESSAGE >> shutdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 08:43:59.933
+!MESSAGE >> exit
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 08:44:00.228
+!MESSAGE Shutdown received... waking up main thread
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 08:44:00.245
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is stopping:
+!SESSION 2025-12-18 13:21:27.982 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  --pipe=/run/user/1000/lsp-82bbc5b379eaf8c0cff39f0a2a322685.sock
+Command-line arguments:  -data /home/vedu/.config/Antigravity/User/workspaceStorage/f984c9d40301257c99b60898da45e20e/redhat.java/jdt_ws --pipe=/run/user/1000/lsp-82bbc5b379eaf8c0cff39f0a2a322685.sock
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:29.431
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:29.466
+!MESSAGE Started org.eclipse.buildship.core 24ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:29.466
+!MESSAGE Started org.eclipse.m2e.core 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:29.467
+!MESSAGE ProjectRegistryRefreshJob finished 1ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:29.549
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:29.565
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:29.566
+!MESSAGE Initializing Java Language Server 1.54.0.202511251852
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.047
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.048
+!MESSAGE Non-Static Commands: [java.project.import, java.project.changeImportedProjects, java.navigate.openTypeHierarchy, java.project.resolveStackTraceLocation, java.edit.handlePasteEvent, java.edit.stringFormatting, java.project.getSettings, java.project.resolveWorkspaceSymbol, java.project.upgradeGradle, java.project.createModuleInfo, java.vm.getAllInstalls, java.edit.organizeImports, java.project.refreshDiagnostics, java.project.removeFromSourcePath, java.project.listSourcePaths, java.project.updateSettings, java.project.getAll, java.reloadBundles, java.project.isTestFile, java.project.resolveText, java.project.getClasspaths, java.navigate.resolveTypeHierarchy, java.getTroubleshootingInfo, java.edit.smartSemicolonDetection, java.project.updateSourceAttachment, java.project.updateClassPaths, java.decompile, java.protobuf.generateSources, java.project.resolveSourceAttachment, java.project.updateJdk, java.project.addToSourcePath, java.completion.onDidSelect]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.048
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.048
+!MESSAGE Non-Static Commands: [java.gradle.delegateTest]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.048
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.049
+!MESSAGE Non-Static Commands: [java.maven.initializeSearcher, java.maven.searchArtifact, java.maven.addDependency, java.maven.controlContext]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.049
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.049
+!MESSAGE Non-Static Commands: [java.project.refreshLib, java.project.checkImportStatus, java.project.list, java.project.generateJar, java.project.getMainClasses, java.project.getImportClassContent, java.getPackageData, java.project.getDependencies, java.resolvePath]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.049
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.049
+!MESSAGE Non-Static Commands: [vscode.java.checkProjectSettings, vscode.java.isOnClasspath, vscode.java.fetchUsageData, vscode.java.validateLaunchConfig, vscode.java.resolveInlineVariables, vscode.java.resolveClassFilters, vscode.java.resolveMainMethod, vscode.java.resolveClasspath, vscode.java.resolveBuildFiles, vscode.java.resolveMainClass, vscode.java.updateDebugSettings, vscode.java.resolveSourceUri, vscode.java.fetchPlatformSettings, vscode.java.buildWorkspace, vscode.java.startDebugSession, vscode.java.inferLaunchCommandLength, vscode.java.resolveElementAtSelection, vscode.java.resolveJavaExecutable]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.049
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.049
+!MESSAGE Non-Static Commands: [vscode.java.test.jacoco.getCoverageDetail, vscode.java.test.findJavaProjects, vscode.java.test.findTestPackagesAndTypes, vscode.java.test.findTestTypesAndMethods, vscode.java.test.resolvePath, vscode.java.test.findTestLocation, vscode.java.test.get.testpath, vscode.java.test.findDirectTestChildrenForClass, vscode.java.test.navigateToTestOrTarget, vscode.java.test.junit.argument, vscode.java.test.generateTests]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.067
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.146
+!MESSAGE RepositoryRegistryUpdateJob finished 82ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.184
+!MESSAGE Importing Maven project(s)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.196
+!MESSAGE Workspace initialized in 132ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.199
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.228
+!MESSAGE >> build jobs finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.228
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:30.231
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:49.704
+!MESSAGE >> shutdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:49.707
+!MESSAGE >> exit
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:49.783
+!MESSAGE Shutdown received... waking up main thread
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2025-12-18 13:21:49.788
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is stopping:

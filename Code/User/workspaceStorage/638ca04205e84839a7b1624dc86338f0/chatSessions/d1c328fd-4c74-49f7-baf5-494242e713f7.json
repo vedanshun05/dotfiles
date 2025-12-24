@@ -1,0 +1,971 @@
+{
+  "version": 3,
+  "requesterUsername": "vedanshun05",
+  "requesterAvatarIconUri": {
+    "$mid": 1,
+    "path": "/u/162875850",
+    "scheme": "https",
+    "authority": "avatars.githubusercontent.com",
+    "query": "v=4"
+  },
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "request_e3fccf09-6153-47c1-bba3-82532e3daa07",
+      "message": {
+        "text": "real all the files in this directory and guide me how to create an application out of it or run it through terminal, both should work without any errors",
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 152
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 153
+            },
+            "text": "real all the files in this directory and guide me how to create an application out of it or run it through terminal, both should work without any errors",
+            "kind": "text"
+          }
+        ]
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "kind": "progressTaskSerialized",
+          "content": {
+            "value": "Collecting workspace information",
+            "uris": {}
+          },
+          "progress": []
+        },
+        {
+          "kind": "progressTaskSerialized",
+          "content": {
+            "value": "Filtering to most relevant information",
+            "uris": {}
+          },
+          "progress": []
+        },
+        {
+          "value": "# Getting Started with Antigravity\n\nBased on your workspace structure, this appears to be **Google Antigravity** - a code editor built on Electron (similar to VS Code). Here's how to run it:\n\n## Running Through Terminal\n\nThe application is already built and ready to run. Use the launch script in the root directory:\n\n```sh\n./antigravity\n```\n\nOr from the ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Downloads/Antigravity/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/bin/",
+            "external": "file:///home/vedu/Downloads/Antigravity/bin/",
+            "path": "/home/vedu/Downloads/Antigravity/bin/",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": " directory:\n\n```sh\n./bin/antigravity\n```\n\n### Common Issues & Solutions\n\n1. **Permission denied error:**\n   ```sh\n   chmod +x antigravity\n   chmod +x bin/antigravity\n   ./antigravity\n   ```\n\n2. **Missing dependencies:** The application requires certain system libraries. Install them:\n   ```sh\n   # On Ubuntu/Debian\n   sudo apt-get install libgtk-3-0 libnotify4 libnss3 libxss1 libxtst6 xdg-utils libatspi2.0-0 libdrm2 libgbm1 libxcb-dri3-0\n   \n   # On Fedora/RHEL\n   sudo dnf install gtk3 libnotify nss libXScranSaver libXtst xdg-utils at-spi2-atk libdrm mesa-libgbm libxcb\n   ```\n\n3. **Running from any directory:**\n   ```sh\n   # Add to your PATH (in ~/.bashrc or ~/.zshrc)\n   export PATH=\"/home/vedu/Downloads/Antigravity/bin:$PATH\"\n   \n   # Then reload and run\n   source ~/.bashrc\n   antigravity\n   ```\n\n## Opening Files/Folders\n\n```sh\n# Open a specific folder\n./antigravity /path/to/your/project\n\n# Open a file\n./antigravity /path/to/file.js\n\n# Open current directory\n./antigravity .\n```\n\n## Command Line Options\n\nBased on the ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Downloads/Antigravity/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/bin/antigravity",
+            "external": "file:///home/vedu/Downloads/Antigravity/bin/antigravity",
+            "path": "/home/vedu/Downloads/Antigravity/bin/antigravity",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": " script, you can use standard VS Code-style flags:\n\n```sh\n./antigravity --help              # Show help\n./antigravity --version           # Show version\n./antigravity --verbose           # Verbose logging\n./antigravity --disable-gpu       # Disable GPU acceleration\n./antigravity --new-window        # Open in new window\n```\n\n## What's Inside\n\nThis is a complete Electron-based IDE with:\n\n- **Core Application**: The main executable and Chromium/Electron runtime (",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Downloads/Antigravity/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "name": "chrome_*.pak",
+            "kind": 12,
+            "containerName": "",
+            "location": {
+              "range": {
+                "startLineNumber": 1,
+                "startColumn": 1,
+                "endLineNumber": 1,
+                "endColumn": 1
+              },
+              "uri": {
+                "$mid": 1,
+                "fsPath": "/home/vedu/Downloads/Antigravity/chrome_100_percent.pak",
+                "external": "file:///home/vedu/Downloads/Antigravity/chrome_100_percent.pak",
+                "path": "/home/vedu/Downloads/Antigravity/chrome_100_percent.pak",
+                "scheme": "file"
+              }
+            }
+          },
+          "resolveId": "61d19d62-fe6f-433d-bb3f-26758b3810ca"
+        },
+        {
+          "value": ", ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "supportAlertSyntax": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Downloads/Antigravity/",
+            "scheme": "file"
+          },
+          "uris": {}
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "name": "libvulkan.so.1",
+            "kind": 12,
+            "containerName": "",
+            "location": {
+              "range": {
+                "startLineNumber": 1,
+                "startColumn": 1,
+                "endLineNumber": 1,
+                "endColumn": 1
+              },
+              "uri": {
+                "$mid": 1,
+                "fsPath": "/home/vedu/Downloads/Antigravity/libvulkan.so.1",
+                "external": "file:///home/vedu/Downloads/Antigravity/libvulkan.so.1",
+                "path": "/home/vedu/Downloads/Antigravity/libvulkan.so.1",
+                "scheme": "file"
+              }
+            }
+          },
+          "resolveId": "0b141ecc-454a-470b-a0d9-1b16c0373313"
+        },
+        {
+          "value": ")\n- **Extensions**: Built-in extensions in ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Downloads/Antigravity/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "\n  - ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Downloads/Antigravity/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "name": "antigravity",
+            "kind": 12,
+            "containerName": "",
+            "location": {
+              "range": {
+                "startLineNumber": 1,
+                "startColumn": 1,
+                "endLineNumber": 1,
+                "endColumn": 1
+              },
+              "uri": {
+                "$mid": 1,
+                "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/package.json",
+                "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/package.json",
+                "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/package.json",
+                "scheme": "file"
+              }
+            }
+          },
+          "resolveId": "82364fe7-11f4-4566-9662-96d6c0eb09dd"
+        },
+        {
+          "value": " - AI-powered features\n  - ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Downloads/Antigravity/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "name": "git",
+            "kind": 12,
+            "containerName": "",
+            "location": {
+              "range": {
+                "startLineNumber": 1,
+                "startColumn": 1,
+                "endLineNumber": 1,
+                "endColumn": 1
+              },
+              "uri": {
+                "$mid": 1,
+                "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/git/package.json",
+                "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/git/package.json",
+                "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/git/package.json",
+                "scheme": "file"
+              }
+            }
+          },
+          "resolveId": "9d2eced9-f460-4986-b6fb-63c6601028d3"
+        },
+        {
+          "value": " - Git integration\n  - ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Downloads/Antigravity/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "name": "antigravity-remote-openssh",
+            "kind": 12,
+            "containerName": "",
+            "location": {
+              "range": {
+                "startLineNumber": 1,
+                "startColumn": 1,
+                "endLineNumber": 1,
+                "endColumn": 1
+              },
+              "uri": {
+                "$mid": 1,
+                "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/package.json",
+                "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/package.json",
+                "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/package.json",
+                "scheme": "file"
+              }
+            }
+          },
+          "resolveId": "cb8ec1f8-3016-4dda-aea3-c120c75ea164"
+        },
+        {
+          "value": " - SSH remote development\n  - ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Downloads/Antigravity/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "name": "antigravity-dev-containers",
+            "kind": 12,
+            "containerName": "",
+            "location": {
+              "range": {
+                "startLineNumber": 1,
+                "startColumn": 1,
+                "endLineNumber": 1,
+                "endColumn": 1
+              },
+              "uri": {
+                "$mid": 1,
+                "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-dev-containers/package.json",
+                "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-dev-containers/package.json",
+                "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-dev-containers/package.json",
+                "scheme": "file"
+              }
+            }
+          },
+          "resolveId": "aed0d03e-7735-418f-9bf7-0e583f853e59"
+        },
+        {
+          "value": " - Dev containers support\n  - Language support for TypeScript, JSON, Shell scripts, etc.\n\n## Creating a Desktop Application Entry\n\nCreate a `.desktop` file for easy launching:\n\n```sh\ncat > ~/.local/share/applications/antigravity.desktop << 'EOF'\n[Desktop Entry]\nName=Antigravity\nComment=Google Antigravity Code Editor\nExec=/home/vedu/Downloads/Antigravity/antigravity %F\nIcon=/home/vedu/Downloads/Antigravity/resources/app/resources/linux/code.png\nTerminal=false\nType=Application\nCategories=Development;IDE;\nMimeType=text/plain;inode/directory;\nEOF\n\n# Update desktop database\nupdate-desktop-database ~/.local/share/applications/\n```\n\nNow you can launch Antigravity from your application menu or by searching for it.\n\n## Additional Notes\n\n- **License**: Check ",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Downloads/Antigravity/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "inlineReference",
+          "inlineReference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/LICENSE.txt",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/LICENSE.txt",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/LICENSE.txt",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": " for Google Antigravity terms\n- **Configuration**: User settings stored in `~/.antigravity/`\n- **Extensions**: Can be managed through the Extensions view (Ctrl+Shift+X)\n\nIf you encounter any specific errors, please share them and I can help troubleshoot!",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/Downloads/Antigravity/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "responseId": "response_c51b7cfc-6475-48d7-acf1-f02e6ac7315f",
+      "result": {
+        "timings": {
+          "firstProgress": 23816,
+          "totalElapsed": 38099
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "./antigravity\n",
+              "language": "sh",
+              "markdownBeforeBlock": "# Getting Started with Antigravity\n\nBased on your workspace structure, this appears to be **Google Antigravity** - a code editor built on Electron (similar to VS Code). Here's how to run it:\n\n## Running Through Terminal\n\nThe application is already built and ready to run. Use the launch script in the root directory:\n\n"
+            },
+            {
+              "code": "./bin/antigravity\n",
+              "language": "sh",
+              "markdownBeforeBlock": "\nOr from the  directory:\n\n"
+            },
+            {
+              "code": "# Open a specific folder\n./antigravity /path/to/your/project\n\n# Open a file\n./antigravity /path/to/file.js\n\n# Open current directory\n./antigravity .\n",
+              "language": "sh",
+              "markdownBeforeBlock": "\n### Common Issues & Solutions\n\n1. **Permission denied error:**\n   ```sh\n   chmod +x antigravity\n   chmod +x bin/antigravity\n   ./antigravity\n   ```\n\n2. **Missing dependencies:** The application requires certain system libraries. Install them:\n   ```sh\n   # On Ubuntu/Debian\n   sudo apt-get install libgtk-3-0 libnotify4 libnss3 libxss1 libxtst6 xdg-utils libatspi2.0-0 libdrm2 libgbm1 libxcb-dri3-0\n   \n   # On Fedora/RHEL\n   sudo dnf install gtk3 libnotify nss libXScranSaver libXtst xdg-utils at-spi2-atk libdrm mesa-libgbm libxcb\n   ```\n\n3. **Running from any directory:**\n   ```sh\n   # Add to your PATH (in ~/.bashrc or ~/.zshrc)\n   export PATH=\"/home/vedu/Downloads/Antigravity/bin:$PATH\"\n   \n   # Then reload and run\n   source ~/.bashrc\n   antigravity\n   ```\n\n## Opening Files/Folders\n\n"
+            },
+            {
+              "code": "./antigravity --help              # Show help\n./antigravity --version           # Show version\n./antigravity --verbose           # Verbose logging\n./antigravity --disable-gpu       # Disable GPU acceleration\n./antigravity --new-window        # Open in new window\n",
+              "language": "sh",
+              "markdownBeforeBlock": "\n## Command Line Options\n\nBased on the  script, you can use standard VS Code-style flags:\n\n"
+            },
+            {
+              "code": "cat > ~/.local/share/applications/antigravity.desktop << 'EOF'\n[Desktop Entry]\nName=Antigravity\nComment=Google Antigravity Code Editor\nExec=/home/vedu/Downloads/Antigravity/antigravity %F\nIcon=/home/vedu/Downloads/Antigravity/resources/app/resources/linux/code.png\nTerminal=false\nType=Application\nCategories=Development;IDE;\nMimeType=text/plain;inode/directory;\nEOF\n\n# Update desktop database\nupdate-desktop-database ~/.local/share/applications/\n",
+              "language": "sh",
+              "markdownBeforeBlock": "\n## What's Inside\n\nThis is a complete Electron-based IDE with:\n\n- **Core Application**: The main executable and Chromium/Electron runtime (, )\n- **Extensions**: Built-in extensions in \n  -  - AI-powered features\n  -  - Git integration\n  -  - SSH remote development\n  -  - Dev containers support\n  - Language support for TypeScript, JSON, Shell scripts, etc.\n\n## Creating a Desktop Application Entry\n\nCreate a `.desktop` file for easy launching:\n\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "# Getting Started with Antigravity\n\nBased on your workspace structure, this appears to be **Google Antigravity** - a code editor built on Electron (similar to VS Code). Here's how to run it:\n\n## Running Through Terminal\n\nThe application is already built and ready to run. Use the launch script in the root directory:\n\n```sh\n./antigravity\n```\n\nOr from the `bin` directory:\n\n```sh\n./bin/antigravity\n```\n\n### Common Issues & Solutions\n\n1. **Permission denied error:**\n   ```sh\n   chmod +x antigravity\n   chmod +x bin/antigravity\n   ./antigravity\n   ```\n\n2. **Missing dependencies:** The application requires certain system libraries. Install them:\n   ```sh\n   # On Ubuntu/Debian\n   sudo apt-get install libgtk-3-0 libnotify4 libnss3 libxss1 libxtst6 xdg-utils libatspi2.0-0 libdrm2 libgbm1 libxcb-dri3-0\n   \n   # On Fedora/RHEL\n   sudo dnf install gtk3 libnotify nss libXScranSaver libXtst xdg-utils at-spi2-atk libdrm mesa-libgbm libxcb\n   ```\n\n3. **Running from any directory:**\n   ```sh\n   # Add to your PATH (in ~/.bashrc or ~/.zshrc)\n   export PATH=\"/home/vedu/Downloads/Antigravity/bin:$PATH\"\n   \n   # Then reload and run\n   source ~/.bashrc\n   antigravity\n   ```\n\n## Opening Files/Folders\n\n```sh\n# Open a specific folder\n./antigravity /path/to/your/project\n\n# Open a file\n./antigravity /path/to/file.js\n\n# Open current directory\n./antigravity .\n```\n\n## Command Line Options\n\nBased on the [bin/antigravity](bin/antigravity) script, you can use standard VS Code-style flags:\n\n```sh\n./antigravity --help              # Show help\n./antigravity --version           # Show version\n./antigravity --verbose           # Verbose logging\n./antigravity --disable-gpu       # Disable GPU acceleration\n./antigravity --new-window        # Open in new window\n```\n\n## What's Inside\n\nThis is a complete Electron-based IDE with:\n\n- **Core Application**: The main executable and Chromium/Electron runtime ([`chrome_*.pak`](chrome_100_percent.pak), [`libvulkan.so.1`](libvulkan.so.1))\n- **Extensions**: Built-in extensions in [`resources/app/extensions/`](resources/app/extensions/)\n  - [`antigravity`](resources/app/extensions/antigravity/package.json) - AI-powered features\n  - [`git`](resources/app/extensions/git/package.json) - Git integration\n  - [`antigravity-remote-openssh`](resources/app/extensions/antigravity-remote-openssh/package.json) - SSH remote development\n  - [`antigravity-dev-containers`](resources/app/extensions/antigravity-dev-containers/package.json) - Dev containers support\n  - Language support for TypeScript, JSON, Shell scripts, etc.\n\n## Creating a Desktop Application Entry\n\nCreate a `.desktop` file for easy launching:\n\n```sh\ncat > ~/.local/share/applications/antigravity.desktop << 'EOF'\n[Desktop Entry]\nName=Antigravity\nComment=Google Antigravity Code Editor\nExec=/home/vedu/Downloads/Antigravity/antigravity %F\nIcon=/home/vedu/Downloads/Antigravity/resources/app/resources/linux/code.png\nTerminal=false\nType=Application\nCategories=Development;IDE;\nMimeType=text/plain;inode/directory;\nEOF\n\n# Update desktop database\nupdate-desktop-database ~/.local/share/applications/\n```\n\nNow you can launch Antigravity from your application menu or by searching for it.\n\n## Additional Notes\n\n- **License**: Check [`resources/app/LICENSE.txt`](resources/app/LICENSE.txt) for Google Antigravity terms\n- **Configuration**: User settings stored in `~/.antigravity/`\n- **Extensions**: Can be managed through the Extensions view (Ctrl+Shift+X)\n\nIf you encounter any specific errors, please share them and I can help troubleshoot!",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "4aa8b6a7-57a6-4af5-bab2-2873b30b4dbc"
+            }
+          ],
+          "modelMessageId": "34a9fc48-6083-4da1-9aeb-71a3668db16a",
+          "responseId": "41465274-47cb-45aa-b9d3-a99152cebaee",
+          "sessionId": "96cc0d4a-b868-4971-a1ed-14aac369ce5d",
+          "agentId": "github.copilot.workspace"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-3377db31-a39e-4456-9087-26ed557c9b7e"
+        },
+        {
+          "suggestionId": "sgt-208a6e43-beaa-46e3-9ec6-ad924b04125f"
+        },
+        {
+          "suggestionId": "sgt-2c14f555-396c-482f-8b7a-86aecdf911ce"
+        },
+        {
+          "suggestionId": "sgt-fae30993-a7b3-4f53-9835-472a3914d732"
+        },
+        {
+          "suggestionId": "sgt-8180fd1b-2dc5-4184-8483-f8bacd99c157"
+        },
+        {
+          "suggestionId": "sgt-2b9bc36c-0ffb-46e4-b883-79f0d4cd383a"
+        },
+        {
+          "suggestionId": "sgt-9e1ac42d-f8c3-49ec-9b3b-a8638b7dbc49"
+        }
+      ],
+      "followups": [],
+      "isCanceled": false,
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.33.5",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.workspace",
+        "description": "Ask about your workspace",
+        "when": "!github.copilot.interactiveSession.disabled",
+        "metadata": {
+          "sampleRequest": "How do I build this project?",
+          "themeIcon": {
+            "id": "code"
+          },
+          "hasFollowups": false,
+          "supportIssueReporting": false
+        },
+        "name": "workspace",
+        "fullName": "Workspace",
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent",
+          "ask",
+          "edit"
+        ],
+        "slashCommands": [
+          {
+            "name": "explain",
+            "description": "Explain how the code in your active editor works"
+          },
+          {
+            "name": "tests",
+            "description": "Generate unit tests for the selected code",
+            "disambiguation": [
+              {
+                "category": "create_tests",
+                "description": "The user wants to generate unit tests.",
+                "examples": [
+                  "Generate tests for my selection using pytest."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "fix",
+            "description": "Propose a fix for the problems in the selected code",
+            "sampleRequest": "There is a problem in this code. Rewrite the code to show it with the bug fixed."
+          },
+          {
+            "name": "new",
+            "description": "Scaffold code for a new file or project in a workspace",
+            "sampleRequest": "Create a RESTful API server using typescript",
+            "isSticky": true,
+            "disambiguation": [
+              {
+                "category": "create_new_workspace_or_extension",
+                "description": "The user wants to create a complete Visual Studio Code workspace from scratch, such as a new application or a Visual Studio Code extension. Use this category only if the question relates to generating or creating new workspaces in Visual Studio Code. Do not use this category for updating existing code or generating sample code snippets",
+                "examples": [
+                  "Scaffold a Node server.",
+                  "Create a sample project which uses the fileSystemProvider API.",
+                  "react application"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "newNotebook",
+            "description": "Create a new Jupyter Notebook",
+            "sampleRequest": "How do I create a notebook to load data from a csv file?",
+            "disambiguation": [
+              {
+                "category": "create_jupyter_notebook",
+                "description": "The user wants to create a new Jupyter notebook in Visual Studio Code.",
+                "examples": [
+                  "Create a notebook to analyze this CSV file."
+                ]
+              }
+            ]
+          },
+          {
+            "name": "setupTests",
+            "description": "Set up tests in your project (Experimental)",
+            "sampleRequest": "add playwright tests to my project",
+            "when": "config.github.copilot.chat.setupTests.enabled",
+            "disambiguation": [
+              {
+                "category": "set_up_tests",
+                "description": "The user wants to configure project test setup, framework, or test runner. The user does not want to fix their existing tests.",
+                "examples": [
+                  "Set up tests for this project."
+                ]
+              }
+            ]
+          }
+        ],
+        "disambiguation": [
+          {
+            "category": "workspace_project_questions",
+            "description": "The user wants to learn about or update the code or files in their current workspace. Questions in this category may be about understanding what the whole workspace does or locating the implementation of some code. This does not include generating or updating tests.",
+            "examples": [
+              "What does this project do?"
+            ]
+          },
+          {
+            "category": "find_code_in_workspace",
+            "description": "The user wants to locate the implementation of some functionality in their current workspace.",
+            "examples": [
+              "Where is the tree widget implemented?"
+            ]
+          },
+          {
+            "category": "generate_with_workspace_context",
+            "description": "The user wants to generate code based on multiple files in the workspace and did not specify which files to reference.",
+            "examples": [
+              "Create a README for this project."
+            ]
+          }
+        ]
+      },
+      "contentReferences": [
+        {
+          "kind": "reference",
+          "reference": {
+            "uri": {
+              "$mid": 1,
+              "fsPath": "/home/vedu/Downloads/Antigravity/bin/antigravity",
+              "external": "file:///home/vedu/Downloads/Antigravity/bin/antigravity",
+              "path": "/home/vedu/Downloads/Antigravity/bin/antigravity",
+              "scheme": "file"
+            },
+            "range": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 20,
+              "endColumn": 54
+            }
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-browser-launcher/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-browser-launcher/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-browser-launcher/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-code-executor/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-code-executor/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-code-executor/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-dev-containers/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-dev-containers/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-dev-containers/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "uri": {
+              "$mid": 1,
+              "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-dev-containers/scripts/forwarder.js",
+              "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-dev-containers/scripts/forwarder.js",
+              "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-dev-containers/scripts/forwarder.js",
+              "scheme": "file"
+            },
+            "range": {
+              "startLineNumber": 285,
+              "startColumn": 1,
+              "endLineNumber": 314,
+              "endColumn": 9
+            }
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/scripts/launchSSHAskpass.bat",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/scripts/launchSSHAskpass.bat",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/scripts/launchSSHAskpass.bat",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/scripts/launchSSHAskpass.sh",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/scripts/launchSSHAskpass.sh",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/scripts/launchSSHAskpass.sh",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "uri": {
+              "$mid": 1,
+              "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/scripts/sshAskClient.js",
+              "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/scripts/sshAskClient.js",
+              "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-openssh/scripts/sshAskClient.js",
+              "scheme": "file"
+            },
+            "range": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 34,
+              "endColumn": 27
+            }
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-wsl/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-wsl/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity-remote-wsl/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/antigravity/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/configuration-editing/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/configuration-editing/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/configuration-editing/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/emmet/package.nls.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/emmet/package.nls.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/emmet/package.nls.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/git/package.nls.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/git/package.nls.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/git/package.nls.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/json-language-features/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/json-language-features/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/json-language-features/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/json-language-features/server/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/json-language-features/server/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/json-language-features/server/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/json/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/json/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/json/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/notebook-renderers/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/notebook-renderers/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/notebook-renderers/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "uri": {
+              "$mid": 1,
+              "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/notebook-renderers/renderer-out/index.js",
+              "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/notebook-renderers/renderer-out/index.js",
+              "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/notebook-renderers/renderer-out/index.js",
+              "scheme": "file"
+            },
+            "range": {
+              "startLineNumber": 121,
+              "startColumn": 1,
+              "endLineNumber": 121,
+              "endColumn": 1001
+            }
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/npm/package.nls.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/npm/package.nls.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/npm/package.nls.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/shellscript/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/shellscript/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/shellscript/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/extensions/typescript-basics/package.json",
+            "external": "file:///home/vedu/Downloads/Antigravity/resources/app/extensions/typescript-basics/package.json",
+            "path": "/home/vedu/Downloads/Antigravity/resources/app/extensions/typescript-basics/package.json",
+            "scheme": "file"
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "uri": {
+              "$mid": 1,
+              "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/LICENSE.txt",
+              "external": "file:///home/vedu/Downloads/Antigravity/resources/app/LICENSE.txt",
+              "path": "/home/vedu/Downloads/Antigravity/resources/app/LICENSE.txt",
+              "scheme": "file"
+            },
+            "range": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 17,
+              "endColumn": 80
+            }
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "uri": {
+              "$mid": 1,
+              "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/product.json",
+              "external": "file:///home/vedu/Downloads/Antigravity/resources/app/product.json",
+              "path": "/home/vedu/Downloads/Antigravity/resources/app/product.json",
+              "scheme": "file"
+            },
+            "range": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 50,
+              "endColumn": 25
+            }
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "uri": {
+              "$mid": 1,
+              "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/product.json",
+              "external": "file:///home/vedu/Downloads/Antigravity/resources/app/product.json",
+              "path": "/home/vedu/Downloads/Antigravity/resources/app/product.json",
+              "scheme": "file"
+            },
+            "range": {
+              "startLineNumber": 84,
+              "startColumn": 1,
+              "endLineNumber": 102,
+              "endColumn": 55
+            }
+          },
+          "options": {
+            "isFromTool": false
+          }
+        },
+        {
+          "kind": "reference",
+          "reference": {
+            "uri": {
+              "$mid": 1,
+              "fsPath": "/home/vedu/Downloads/Antigravity/resources/app/ThirdPartyNotices.txt",
+              "external": "file:///home/vedu/Downloads/Antigravity/resources/app/ThirdPartyNotices.txt",
+              "path": "/home/vedu/Downloads/Antigravity/resources/app/ThirdPartyNotices.txt",
+              "scheme": "file"
+            },
+            "range": {
+              "startLineNumber": 28856,
+              "startColumn": 1,
+              "endLineNumber": 28891,
+              "endColumn": 47
+            }
+          },
+          "options": {
+            "isFromTool": false
+          }
+        }
+      ],
+      "codeCitations": [],
+      "timestamp": 1765492030480,
+      "modelId": "copilot/claude-sonnet-4.5"
+    }
+  ],
+  "sessionId": "d1c328fd-4c74-49f7-baf5-494242e713f7",
+  "creationDate": 1765491883969,
+  "isImported": false,
+  "lastMessageDate": 1765492030480,
+  "customTitle": "Running Antigravity application from terminal"
+}

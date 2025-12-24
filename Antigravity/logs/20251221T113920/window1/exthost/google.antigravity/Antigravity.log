@@ -1,0 +1,12 @@
+2025-12-21 11:39:28.143 [info] 2025/12/21 11:39:28 maxprocs: Leaving GOMAXPROCS=16: CPU quota undefined
+2025-12-21 11:39:28.180 [info] I1221 11:39:28.179950 527367 server.go:1137] Starting language server process with pid 527367
+2025-12-21 11:39:28.180 [info] I1221 11:39:28.179982 527367 server.go:279] Setting GOMAXPROCS to 4
+2025-12-21 11:39:28.183 [info] I1221 11:39:28.183374 527367 server.go:498] Language server will attempt to listen on host 127.0.0.1
+2025-12-21 11:39:28.183 [info] I1221 11:39:28.183657 527367 server.go:513] Language server listening on random port at 33745 for HTTPS
+2025-12-21 11:39:28.183 [info] I1221 11:39:28.183675 527367 server.go:520] Language server listening on random port at 35085 for HTTP
+2025-12-21 11:39:28.590 [info] I1221 11:39:28.590550 527367 server.go:491] Created extension server client at port 39005
+2025-12-21 11:39:28.607 [info] W1221 11:39:28.604340 527367 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-12-21 11:39:28.733 [info] W1221 11:39:28.619941 527367 log_context.go:106] Cache(userInfo): Singleflight refresh failed: You are not logged into Antigravity.
+2025-12-21 11:39:28.787 [info] (Antigravity) 2025-12-21 11:39:28.787 [INFO]: Language server started
+2025-12-21 11:39:28.793 [info] I1221 11:39:28.792203 527367 server.go:1465] initialized server successfully
+2025-12-21 11:39:28.813 [info] (Antigravity) 2025-12-21 11:39:28.813 [ERROR]: LS startLanguageServer error: Canceled

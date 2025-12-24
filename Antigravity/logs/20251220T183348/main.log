@@ -1,0 +1,14 @@
+2025-12-20 18:33:49.018 [info] Using Cloud Code URL: https://daily-cloudcode-pa.sandbox.googleapis.com
+2025-12-20 18:33:49.018 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2025-12-20 18:33:49.018 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:45221
+2025-12-20 18:33:49.018 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9101/antigravity
+2025-12-20 18:33:49.018 [info] update#setState disabled
+2025-12-20 18:33:49.018 [info] update#ctor - updates are disabled by user preference
+2025-12-20 18:33:50.780 [info] AntigravityAuthMainService initialized
+2025-12-20 18:33:53.961 [info] Extension host with pid 6764 exited with code: 0, signal: unknown.
+2025-12-20 18:33:54.961 [error] Extension host with pid 6764 still exists, forcefully killing it...
+2025-12-20 18:33:55.540 [info] Extension host with pid 7140 exited with code: 0, signal: unknown.
+2025-12-20 18:33:56.540 [error] Extension host with pid 7140 still exists, forcefully killing it...
+2025-12-20 18:34:19.137 [warning] [storage main] detected slow close() operation: Time: 23651ms, DB size: 36864b, Large Keys: terminal.integrated.bufferState:15287, __$__targetStorageMarker:1433, workbench.view.debug.state:584, workbench.activity.viewletsWorkspaceState:527, workbench.explorer.views.state:459
+2025-12-20 18:34:19.198 [warning] [storage main] detected slow close() operation: Time: 23712ms, DB size: 548864b, Large Keys: iconThemeData:188628, jetskiStateSync.agentManagerInitState:47984, colorThemeData:14256, antigravity.profileUrl:6758, workbench.activity.placeholderViewlets:4746
+2025-12-22 04:16:57.678 [error] [UtilityProcess type: ptyHost, pid: 7025]: crashed with code 15 and reason 'killed'

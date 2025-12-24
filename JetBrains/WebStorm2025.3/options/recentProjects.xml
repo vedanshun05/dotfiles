@@ -1,0 +1,37 @@
+<application>
+  <component name="RecentProjectsManager">
+    <option name="additionalInfo">
+      <map>
+        <entry key="$USER_HOME$/Downloads/Antigravity">
+          <value>
+            <RecentProjectMetaInfo displayName="Antigravity">
+              <option name="buildTimestamp" value="1765240537000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="7" />
+              </option>
+              <option name="projectOpenTimestamp" value="1765240537000" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/WebstormProjects/onboarding-project">
+          <value>
+            <RecentProjectMetaInfo frameTitle="onboarding-project – main.ts" opened="true" projectWorkspaceId="36izm97DKCvSVaY6baEUcXhwFDB">
+              <option name="activationTimestamp" value="1765504381490" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="WS-253.28294.332" />
+              <option name="buildTimestamp" value="1764921180000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="8" />
+              </option>
+              <frame x="6" y="45" width="1906" height="1028" />
+              <option name="productionCode" value="WS" />
+              <option name="projectOpenTimestamp" value="1765504336982" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="lastOpenedProject" value="$USER_HOME$/WebstormProjects/onboarding-project" />
+    <option name="lastProjectLocation" value="$USER_HOME$/WebstormProjects" />
+  </component>
+</application>

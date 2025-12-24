@@ -1,0 +1,28 @@
+# RideShare Backend Implementation
+
+- [ ] Project Setup
+    - [x] Check dependencies in pom.xml <!-- id: 0 -->
+    - [ ] Create/Verify Entity Models <!-- id: 1 -->
+        - [ ] User.java <!-- id: 2 -->
+        - [ ] Ride.java <!-- id: 3 -->
+    - [ ] Create/Verify Repositories <!-- id: 4 -->
+        - [ ] UserRepository.java <!-- id: 5 -->
+        - [ ] RideRepository.java <!-- id: 6 -->
+- [ ] Security & JWT Implementation <!-- id: 7 -->
+    - [ ] JwtUtil.java <!-- id: 8 -->
+    - [ ] UserService.java (UserDetailsService) <!-- id: 9 -->
+    - [ ] JwtFilter.java <!-- id: 10 -->
+    - [ ] SecurityConfig.java <!-- id: 11 -->
+    - [ ] AuthController.java <!-- id: 12 -->
+- [ ] Core Features Implementation <!-- id: 13 -->
+    - [ ] RideService.java <!-- id: 14 -->
+    - [ ] RideController.java <!-- id: 15 -->
+- [ ] Analytics & Advanced Features <!-- id: 16 -->
+    - [ ] AnalyticsService.java <!-- id: 17 -->
+    - [ ] AnalyticsController.java <!-- id: 18 -->
+- [ ] Exception Handling & Validation <!-- id: 19 -->
+    - [ ] GlobalExceptionHandler.java <!-- id: 20 -->
+    - [ ] Validation in DTOs/Entities <!-- id: 21 -->
+- [ ] Advanced Search APIs (as per Master Table) <!-- id: 22 -->
+    - [ ] Implement Search/Filter in Services <!-- id: 23 -->
+    - [ ] Implement Endpoints in Controllers <!-- id: 24 -->

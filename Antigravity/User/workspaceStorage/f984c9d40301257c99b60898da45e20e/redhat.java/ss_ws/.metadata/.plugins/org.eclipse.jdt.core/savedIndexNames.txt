@@ -1,0 +1,1 @@
+INDEX VERSION 1.134+/home/vedu/.config/Antigravity/User/workspaceStorage/f984c9d40301257c99b60898da45e20e/redhat.java/ss_ws/.metadata/.plugins/org.eclipse.jdt.core

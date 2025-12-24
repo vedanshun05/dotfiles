@@ -1,0 +1,22 @@
+{
+	"games": [
+		{
+			"runner": "sideload",
+			"app_name": "4eAkCQWgpsvCrMeTuZAAKz",
+			"title": "Dispatch",
+			"install": {
+				"executable": "/home/vedu/Games/Dispatch-AnkerGames/Dispatch/Dispatch.exe",
+				"platform": "Windows",
+				"is_dlc": false
+			},
+			"folder_name": "/home/vedu/Games/Dispatch-AnkerGames/Dispatch",
+			"art_cover": "https://cdn2.steamgriddb.com/grid/8f8eb8565dfba2837e0c495cd63888fb.jpg",
+			"is_installed": true,
+			"art_square": "https://cdn2.steamgriddb.com/grid/8f8eb8565dfba2837e0c495cd63888fb.jpg",
+			"canRunOffline": true,
+			"browserUrl": "",
+			"customUserAgent": "",
+			"launchFullScreen": false
+		}
+	]
+}

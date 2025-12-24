@@ -1,0 +1,18 @@
+2025/12/14-13:33:41.531 179e Reusing MANIFEST /home/vedu/.config/chromium/Default/IndexedDB/https_www.perplexity.ai_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/14-13:33:41.531 179e Recovering log #26
+2025/12/14-13:33:41.537 179e Reusing old log /home/vedu/.config/chromium/Default/IndexedDB/https_www.perplexity.ai_0.indexeddb.leveldb/000026.log 
+2025/12/14-13:33:44.085 1783 Compacting 1@1 + 1@2 files
+2025/12/14-13:33:44.098 1783 Generated table #29@1: 146 keys, 129858 bytes
+2025/12/14-13:33:44.098 1783 Compacted 1@1 + 1@2 files => 129858 bytes
+2025/12/14-13:33:44.112 1783 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/12/14-13:33:44.112 1783 Delete type=2 #25
+2025/12/14-13:33:44.112 1783 Delete type=2 #27
+2025/12/14-13:47:15.590 1790 Level-0 table #31: started
+2025/12/14-13:47:15.615 1790 Level-0 table #31: 2856869 bytes OK
+2025/12/14-13:47:15.629 1790 Delete type=0 #26
+2025/12/14-13:54:14.798 1785 Compacting 1@1 + 1@2 files
+2025/12/14-13:54:14.854 1785 Generated table #32@1: 142 keys, 118408 bytes
+2025/12/14-13:54:14.854 1785 Compacted 1@1 + 1@2 files => 118408 bytes
+2025/12/14-13:54:14.869 1785 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/12/14-13:54:14.869 1785 Delete type=2 #29
+2025/12/14-13:54:14.869 1785 Delete type=2 #31

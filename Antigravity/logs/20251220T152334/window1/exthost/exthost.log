@@ -1,0 +1,40 @@
+2025-12-20 15:23:36.145 [info] Extension host with pid 52453 started
+2025-12-20 15:23:36.145 [info] Skipping acquiring lock for /home/vedu/.config/Antigravity/User/workspaceStorage/45185297c892e7a77f901e791b2b092e.
+2025-12-20 15:23:36.160 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: google.antigravity
+2025-12-20 15:23:36.218 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*', root cause: google.antigravity
+2025-12-20 15:23:36.251 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-12-20 15:23:36.296 [info] ExtensionService#_doActivateExtension google.antigravity, startup: true, activationEvent: '*'
+2025-12-20 15:23:36.811 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-12-20 15:23:37.718 [info] Extension host terminating: renderer closed the MessagePort
+2025-12-20 15:23:37.725 [error] ProxyResolver#addCertificatesV1 Canceled: Canceled
+	at new VJ (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:117663)
+	at LR.U (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:122274)
+	at r.<computed>.s.charCodeAt.r.<computed> (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:119768)
+	at Ay.loadCertificates (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:110:74722)
+	at Object.loadAdditionalCertificates (file:///home/vedu/Downloads/Antigravity/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:203:23221)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:723:53
+	at Generator.next (<anonymous>)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:35:71
+	at new Promise (<anonymous>)
+	at __awaiter (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:31:12)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:722:43
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:724:16
+	at Generator.next (<anonymous>)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:35:71
+	at new Promise (<anonymous>)
+	at __awaiter (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:31:12)
+	at getOrLoadAdditionalCertificates (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:720:12)
+	at addCertificatesToOptionsV1 (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:699:9)
+	at resolveProxyWithRequest (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:114:9)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:346:77
+	at new Promise (<anonymous>)
+	at PacProxyAgent.resolveP [as resolver] (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/index.js:346:54)
+	at PacProxyAgent.<anonymous> (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/agent.js:74:37)
+	at Generator.next (<anonymous>)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/agent.js:8:71
+	at new Promise (<anonymous>)
+	at __awaiter (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/agent.js:4:12)
+	at PacProxyAgent.connect (/home/vedu/Downloads/Antigravity/resources/app/node_modules/@vscode/proxy-agent/out/agent.js:56:16)
+	at /home/vedu/Downloads/Antigravity/resources/app/node_modules/agent-base/dist/index.js:132:30
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-20 15:23:37.725 [info] Extension host with pid 52453 exiting with code 0

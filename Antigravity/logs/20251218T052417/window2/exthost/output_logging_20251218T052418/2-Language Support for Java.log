@@ -1,0 +1,4 @@
+Dec 18, 2025 5:24:21 AM org.apache.aries.spifly.BaseActivator log
+INFO: Registered provider ch.qos.logback.classic.spi.LogbackServiceProvider of service org.slf4j.spi.SLF4JServiceProvider in bundle ch.qos.logback.classic
+[Warn  - 5:24:23 AM] Dec 18, 2025, 5:24:21 AM The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+null

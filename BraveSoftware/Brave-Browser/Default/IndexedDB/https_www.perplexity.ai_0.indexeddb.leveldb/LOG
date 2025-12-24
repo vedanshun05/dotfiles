@@ -1,0 +1,10 @@
+2025/12/24-10:21:09.930 cf3 Reusing MANIFEST /home/vedu/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.perplexity.ai_0.indexeddb.leveldb/MANIFEST-000001
+2025/12/24-10:21:09.931 cf3 Recovering log #528
+2025/12/24-10:21:09.938 cf3 Reusing old log /home/vedu/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.perplexity.ai_0.indexeddb.leveldb/000528.log 
+2025/12/24-10:21:14.023 ce6 Compacting 2@0 + 1@1 files
+2025/12/24-10:21:14.034 ce6 Generated table #531@0: 3344 keys, 370829 bytes
+2025/12/24-10:21:14.034 ce6 Compacted 2@0 + 1@1 files => 370829 bytes
+2025/12/24-10:21:14.047 ce6 compacted to: files[ 0 1 2 0 0 0 0 ]
+2025/12/24-10:21:14.047 ce6 Delete type=2 #526
+2025/12/24-10:21:14.047 ce6 Delete type=2 #527
+2025/12/24-10:21:14.047 ce6 Delete type=2 #529

@@ -1,0 +1,77 @@
+{
+	"userHome": "/home/vedu",
+	"language": "en",
+	"settings": {
+		"analyticsOptIn": false,
+		"checkUpdatesInterval": 10,
+		"enableUpdates": false,
+		"addDesktopShortcuts": false,
+		"addStartMenuShortcuts": false,
+		"autoInstallDxvk": true,
+		"autoInstallVkd3d": true,
+		"autoInstallDxvkNvapi": true,
+		"addSteamShortcuts": false,
+		"preferSystemLibs": false,
+		"checkForUpdatesOnStartup": true,
+		"autoUpdateGames": false,
+		"customWinePaths": [],
+		"defaultInstallPath": "/home/vedu/Games/Heroic",
+		"libraryTopSection": "disabled",
+		"defaultSteamPath": "/home/vedu/.steam/steam",
+		"defaultWinePrefix": "/home/vedu/Games/Heroic/Prefixes/default",
+		"hideChangelogsOnStartup": false,
+		"language": "en",
+		"maxWorkers": 0,
+		"minimizeOnLaunch": false,
+		"nvidiaPrime": false,
+		"enviromentOptions": [],
+		"wrapperOptions": [],
+		"showFps": false,
+		"useGameMode": false,
+		"wineCrossoverBottle": "Heroic",
+		"winePrefix": "/home/vedu/Games/Heroic/Prefixes/default",
+		"wineVersion": {
+			"bin": "/usr/bin/wine",
+			"name": "Wine Default - wine-10.19",
+			"type": "wine",
+			"wineserver": "/usr/bin/wineserver"
+		},
+		"enableEsync": true,
+		"enableFsync": true,
+		"enableMsync": false,
+		"enableWineWayland": false,
+		"enableHDR": false,
+		"enableWoW64": false,
+		"eacRuntime": true,
+		"battlEyeRuntime": true,
+		"framelessWindow": false,
+		"beforeLaunchScriptPath": "",
+		"afterLaunchScriptPath": "",
+		"disableUMU": false,
+		"verboseLogs": true,
+		"downloadProtonToSteam": false,
+		"advertiseAvxForRosetta": false,
+		"noTrayIcon": false,
+		"showValveProton": false
+	},
+	"window-props": {
+		"x": 0,
+		"y": 0,
+		"width": 1428,
+		"height": 769,
+		"maximized": true
+	},
+	"userInfo": {
+		"account_id": "04fd2e70626242e2a07553486c37f535",
+		"displayName": "vedu_05",
+		"user": "vedu"
+	},
+	"games": {
+		"recent": [
+			{
+				"appName": "a5faf668dbaf499c8dc2917bf1c346e5",
+				"title": "Wuthering Waves"
+			}
+		]
+	}
+}

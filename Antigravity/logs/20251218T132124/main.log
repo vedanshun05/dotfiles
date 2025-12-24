@@ -1,0 +1,24 @@
+2025-12-18 13:21:24.596 [info] Using Cloud Code URL: https://daily-cloudcode-pa.sandbox.googleapis.com
+2025-12-18 13:21:24.596 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2025-12-18 13:21:24.596 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:36639
+2025-12-18 13:21:24.596 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9101/antigravity
+2025-12-18 13:21:24.596 [info] update#setState disabled
+2025-12-18 13:21:24.596 [info] update#ctor - updates are disabled by user preference
+2025-12-18 13:21:27.504 [info] AntigravityAuthMainService initialized
+2025-12-18 13:21:28.390 [info] Pruning 0 of 5 trajectory summaries
+2025-12-18 13:21:32.960 [info] [AgentClientServer] Cascade initializing for worksapce file:///home/vedu/Work/Term%206/Intro%20To%20Spring%20Boot/SpringBoot-RideShare
+2025-12-18 13:21:32.960 [info] [AgentClientServer] Starting server
+2025-12-18 13:21:32.963 [info] [AgentClientServer] Read HTML file, length: 127
+2025-12-18 13:21:32.963 [info] [AgentClientServer] Cascade server started on http://localhost:9092
+2025-12-18 13:21:32.963 [info] [AgentClientServer] Cascade server started on port 9092
+2025-12-18 13:21:50.697 [info] Extension host with pid 39214 exited with code: 0, signal: unknown.
+2025-12-18 13:21:51.698 [error] Extension host with pid 39214 still exists, forcefully killing it...
+2025-12-18 13:21:52.213 [info] Extension host with pid 40829 exited with code: 0, signal: unknown.
+2025-12-18 13:21:53.213 [error] Extension host with pid 40829 still exists, forcefully killing it...
+2025-12-18 13:21:54.202 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 40819]: crashed with code 9 and reason 'killed'
+2025-12-18 13:21:54.820 [info] Pruning 0 of 5 trajectory summaries
+2025-12-18 13:21:59.653 [info] [AgentClientServer] Cascade initializing for worksapce file:///home/vedu/Backgrounds
+2025-12-18 13:21:59.653 [info] [AgentClientServer] Starting server
+2025-12-18 13:21:59.657 [info] [AgentClientServer] Read HTML file, length: 127
+2025-12-18 13:21:59.659 [info] [AgentClientServer] Cascade server started on http://localhost:9090
+2025-12-18 13:21:59.659 [info] [AgentClientServer] Cascade server started on port 9090

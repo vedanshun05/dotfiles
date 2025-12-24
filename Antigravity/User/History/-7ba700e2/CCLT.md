@@ -1,0 +1,8 @@
+- [x] Debug silent authentication failure for `gui_user` <!-- id: 0 -->
+    - [x] Check `GlobalExceptionHandler` for exception swallowing <!-- id: 1 -->
+    - [x] Add try-catch with error logging to `AuthController.login` <!-- id: 2 -->
+    - [x] Verify `UserService` and Password Encoder match <!-- id: 3 -->
+- [ ] Fix Duplicate User Data <!-- id: 4 -->
+    - [ ] Create a cleanup script/runner to remove duplicate users <!-- id: 5 -->
+    - [ ] Add unique index constraint to `username` in `User` entity to prevent recurrence <!-- id: 6 -->
+- [ ] Verify login works for `gui_user` <!-- id: 7 -->

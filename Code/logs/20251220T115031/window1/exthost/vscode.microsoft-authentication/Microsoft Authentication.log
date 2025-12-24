@@ -1,0 +1,42 @@
+2025-12-20 11:50:34.136 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2025-12-20 11:50:34.144 [info] [getSessions] [all] starting
+2025-12-20 11:50:34.144 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:34.144 [info] [getSessions] [all] starting
+2025-12-20 11:50:34.144 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:34.144 [info] [getSessions] [all] starting
+2025-12-20 11:50:34.144 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:34.145 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-12-20 11:50:34.145 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2025-12-20 11:50:34.150 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-12-20 11:50:34.588 [info] [getSessions] [all] starting
+2025-12-20 11:50:34.588 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:35.242 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-12-20 11:50:35.242 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-12-20 11:50:35.509 [info] [getSessions] [all] starting
+2025-12-20 11:50:35.509 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:35.539 [info] [getSessions] [all] starting
+2025-12-20 11:50:35.539 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:51.359 [info] [getSessions] [all] starting
+2025-12-20 11:50:51.359 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:51.605 [info] [getSessions] [all] starting
+2025-12-20 11:50:51.605 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:55.280 [info] Microsoft Authentication is deactivating...
+2025-12-20 11:50:56.821 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2025-12-20 11:50:56.835 [info] [getSessions] [all] starting
+2025-12-20 11:50:56.835 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:56.835 [info] [getSessions] [all] starting
+2025-12-20 11:50:56.835 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:56.835 [info] [getSessions] [all] starting
+2025-12-20 11:50:56.835 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:56.835 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-12-20 11:50:56.835 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2025-12-20 11:50:56.836 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-12-20 11:50:57.166 [info] [getSessions] [all] starting
+2025-12-20 11:50:57.166 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:57.655 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-12-20 11:50:57.656 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-12-20 11:50:58.221 [info] [getSessions] [all] starting
+2025-12-20 11:50:58.221 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:50:58.293 [info] [getSessions] [all] starting
+2025-12-20 11:50:58.293 [info] [getSessions] [all] returned 0 session(s)
+2025-12-20 11:52:09.848 [info] Microsoft Authentication is deactivating...

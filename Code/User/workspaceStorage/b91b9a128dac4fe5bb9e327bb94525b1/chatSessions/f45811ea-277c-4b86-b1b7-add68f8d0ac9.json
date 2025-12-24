@@ -1,0 +1,294 @@
+{
+  "version": 3,
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "request_3b178170-4bce-4f72-89b5-15215b9390c1",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 48
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 49
+            },
+            "text": "i want to make it more cooler than already it is",
+            "kind": "text"
+          }
+        ],
+        "text": "i want to make it more cooler than already it is"
+      },
+      "variableData": {
+        "variables": [
+          {
+            "kind": "file",
+            "id": "vscode.implicit.file",
+            "name": "file:hyprlock.conf",
+            "value": {
+              "$mid": 1,
+              "fsPath": "/home/vedu/.config/hypr/hyprlock.conf",
+              "external": "file:///home/vedu/.config/hypr/hyprlock.conf",
+              "path": "/home/vedu/.config/hypr/hyprlock.conf",
+              "scheme": "file"
+            },
+            "modelDescription": "User's active file"
+          }
+        ]
+      },
+      "response": [
+        {
+          "kind": "mcpServersStarting",
+          "didStartServerIds": []
+        },
+        {
+          "value": "I can help make your hyprlock configuration even cooler! Here are some enhancement suggestions:\n\n````hyprlock\n",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/hypr/",
+            "scheme": "file"
+          }
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/hypr/hyprlock.conf",
+            "external": "file:///home/vedu/.config/hypr/hyprlock.conf",
+            "path": "/home/vedu/.config/hypr/hyprlock.conf",
+            "scheme": "file"
+          }
+        },
+        {
+          "value": "source = ~/.config/omarchy/current/theme/hyprlock.conf\n \ngeneral {\n    ignore_empty_input = true\n    grace = 2\n}\n\nbackground {\n    monitor =\n    color = $color\n    path = ~/.config/omarchy/current/background\n    blur_passes = 3\n    blur_size = 7\n    brightness = 0.5\n    vibrancy = 0.2\n}\n\nanimations {\n    enabled = true\n    bezier = smoothOut, 0.36, 0, 0.66, -0.56\n    bezier = smoothIn, 0.25, 1, 0.5, 1\n    animation = fadeIn, 1, 3, smoothIn\n    animation = fadeOut, 1, 2, smoothOut\n}\n\nauth {\n    fingerprint:enabled = true\n}\n\n# Hours\nlabel {\n    monitor =\n    text = cmd[update:1000] echo \"<b><big> $(date +\"%H\") </big></b>\"\n    color = $on_secondary_container\n    font_size = 112\n    font_family = JetBrainsMono Nerd Font Propo\n    shadow_passes = 3\n    shadow_size = 8\n    shadow_color = rgba(0, 0, 0, 0.5)\n\n    position = 0, 220\n    halign = center\n    valign = center\n}\n\n# Minutes\nlabel {\n    monitor =\n    text = cmd[update:1000] echo \"<b><big> $(date +\"%M\") </big></b>\"\n    color = $on_secondary_container\n    font_size = 112\n    font_family = JetBrainsMono Nerd Font Propo\n    shadow_passes = 3\n    shadow_size = 8\n    shadow_color = rgba(0, 0, 0, 0.5)\n\n    position = 0, 80\n    halign = center\n    valign = center\n}\n\n# Seconds (subtle)\nlabel {\n    monitor =\n    text = cmd[update:1000] echo \"<span foreground='#88888888'>$(date +\"%S\")</span>\"\n    color = rgba(255, 255, 255, 0.4)\n    font_size = 24\n    font_family = JetBrainsMono Nerd Font Propo\n\n    position = 0, 30\n    halign = center\n    valign = center\n}\n\n# Today\nlabel {\n    monitor =\n    text = cmd[update:18000000] echo \"<b><big> \"$(date +'%A')\" </big></b>\"\n    color = $secondary\n    font_size = 22\n    font_family = JetBrainsMono Nerd Font Propo\n    shadow_passes = 1\n    shadow_size = 3\n\n    position = 0, -15\n    halign = center\n    valign = center\n}\n\n# Week\nlabel {\n    monitor =\n    text = cmd[update:18000000] echo \"<b> \"$(date +'%d %b %Y')\" </b>\"\n    color = $secondary\n    font_size = 16\n    font_family = JetBrainsMono Nerd Font Propo\n\n    position = 0, -45\n    halign = center\n    valign = center\n}\n\n# Weather widget (requires script)\nlabel {\n    monitor =\n    text = cmd[update:1800000] echo \"$(curl -s 'wttr.in/?format=%c+%t' 2>/dev/null || echo '🌡️')\"\n    color = rgba(255, 255, 255, 0.7)\n    font_size = 18\n    font_family = JetBrainsMono Nerd Font Propo\n\n    position = -30, 30\n    halign = right\n    valign = top\n}\n\n# Battery indicator\nlabel {\n    monitor =\n    text = cmd[update:5000] echo \"$(cat /sys/class/power_supply/BAT*/capacity 2>/dev/null | head -1)%\"\n    color = rgba(255, 255, 255, 0.6)\n    font_size = 14\n    font_family = JetBrainsMono Nerd Font Propo\n\n    position = 30, 30\n    halign = left\n    valign = top\n}\n\ninput-field {\n    monitor =\n    size = 300, 60\n    outline_thickness = 4\n\n    dots_size = 0.30\n    dots_spacing = 0.20\n    dots_center = true\n    dots_rounding = -1\n\n    rounding = 25\n    outer_color = $source_color\n    inner_color = rgba(30, 30, 30, 0.4)\n    font_color = rgb(255, 255, 255)\n    fade_on_empty = true\n    fade_timeout = 1000\n    placeholder_text = <span foreground=\"##cdd6f4\">🔐 Enter Password</span>\n    check_color = rgb(204, 136, 34)\n    fail_color = rgb(204, 34, 34)\n\n    position = 0, 120\n    halign = center\n    valign = bottom\n}\n\n# SPOTIFY NOW PLAYING\nlabel {\n    monitor =\n    text = cmd[update:1000] echo \"♫  $(bash ~/.config/hypr/lockscripts/spotify_lock.sh)\"\n    color = rgba(255, 255, 255, 0.75)\n    font_size = 15\n    font_family = JetBrainsMono Nerd Font Propo\n    shadow_passes = 1\n    shadow_size = 2\n\n    position = 0, -110\n    halign = center\n}\n\n# GLOWING DIVIDER\nshape {\n    monitor =\n    color = rgba(255, 255, 255, 0.25)\n    size = 200, 3\n    rounding = 99\n\n    position = 0, 10\n    halign = center\n}\n\n# System info\nlabel {\n    text = cmd[update:5000] echo \"   $(uptime -p | sed 's/up //')\"\n    color = rgba(255, 255, 255, 0.5)\n    font_size = 11\n    font_family = JetBrainsMono Nerd Font Propo\n    position = 0, -190\n    halign = center\n}\n\n# Animated logo\nlabel {\n    text = \"󰣇\"\n    color = rgba(255, 255, 255, 0.35)\n    font_size = 28\n    font_family = JetBrainsMono Nerd Font Propo\n    position = 0, -270\n    halign = center\n}\n````\n\n**Key improvements:**\n- ✨ Enabled smooth animations with custom bezier curves\n- 🎨 Enhanced background blur and vibrancy\n- 🕐 Added subtle seconds display\n- 🌤️ Weather widget (updates every 30 min)\n- 🔋 Battery indicator\n- 💫 Better shadows and glowing effects\n- 🎯 Improved input field with fade effects and status colors\n- 📊 System uptime display\n- 🎭 Better visual hierarchy with adjusted sizing\n\nThe lock screen will now feel more dynamic and informative!",
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "baseUri": {
+            "$mid": 1,
+            "path": "/home/vedu/.config/hypr/",
+            "scheme": "file"
+          }
+        }
+      ],
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.35.2",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.default",
+        "description": "Ask or edit in context",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "helpTextPrefix": "You can ask me general programming questions, or chat with the following participants which have specialized expertise and can perform actions:",
+          "helpTextPostfix": {
+            "value": "To have a great conversation, ask me questions as if I was a real programmer:\n\n* **Show me the code** you want to talk about by having the files open and selecting the most important lines.\n* **Make refinements** by asking me follow-up questions, adding clarifications, providing errors, etc.\n* **Review my suggested code** and tell me about issues or improvements, so I can iterate on it.\n\nYou can also ask me questions about your editor selection by [starting an inline chat session](command:inlineChat.start).\n\nLearn more about [GitHub Copilot](https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted) in [Visual Studio Code](https://code.visualstudio.com/docs/copilot/overview). Or explore the [Copilot walkthrough](command:github.copilot.open.walkthrough).",
+            "isTrusted": {
+              "enabledCommands": [
+                "inlineChat.start",
+                "github.copilot.open.walkthrough"
+              ]
+            },
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false,
+            "uris": {
+              "command:inlineChat.start": {
+                "$mid": 1,
+                "path": "inlineChat.start",
+                "scheme": "command"
+              },
+              "https://docs.github.com/copilot/using-github-copilot/getting-started-with-github-copilot?tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted": {
+                "$mid": 1,
+                "path": "/copilot/using-github-copilot/getting-started-with-github-copilot",
+                "scheme": "https",
+                "authority": "docs.github.com",
+                "query": "tool=vscode&utm_source=editor&utm_medium=chat-panel&utm_campaign=2024q3-em-MSFT-getstarted"
+              },
+              "https://code.visualstudio.com/docs/copilot/overview": {
+                "$mid": 1,
+                "path": "/docs/copilot/overview",
+                "scheme": "https",
+                "authority": "code.visualstudio.com"
+              },
+              "command:github.copilot.open.walkthrough": {
+                "$mid": 1,
+                "path": "github.copilot.open.walkthrough",
+                "scheme": "command"
+              }
+            }
+          },
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "ask"
+        ],
+        "slashCommands": [],
+        "disambiguation": [
+          {
+            "category": "generate_code_sample",
+            "description": "The user wants to generate code snippets without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Write an example of computing a SHA256 hash."
+            ]
+          },
+          {
+            "category": "add_feature_to_file",
+            "description": "The user wants to change code in a file that is provided in their request, without referencing the contents of the current workspace. This category does not include generating entire projects.",
+            "examples": [
+              "Add a refresh button to the table widget."
+            ]
+          },
+          {
+            "category": "question_about_specific_files",
+            "description": "The user has a question about a specific file or code snippet that they have provided as part of their query, and the question does not require additional workspace context to answer.",
+            "examples": [
+              "What does this file do?"
+            ]
+          }
+        ]
+      },
+      "timestamp": 1766414831560,
+      "modelId": "copilot/claude-sonnet-4.5",
+      "responseId": "response_24ed32fc-155c-4e6a-94e0-4e0303759a26",
+      "result": {
+        "timings": {
+          "firstProgress": 1935,
+          "totalElapsed": 21371
+        },
+        "metadata": {
+          "codeBlocks": [
+            {
+              "code": "source = ~/.config/omarchy/current/theme/hyprlock.conf\n \ngeneral {\n    ignore_empty_input = true\n    grace = 2\n}\n\nbackground {\n    monitor =\n    color = $color\n    path = ~/.config/omarchy/current/background\n    blur_passes = 3\n    blur_size = 7\n    brightness = 0.5\n    vibrancy = 0.2\n}\n\nanimations {\n    enabled = true\n    bezier = smoothOut, 0.36, 0, 0.66, -0.56\n    bezier = smoothIn, 0.25, 1, 0.5, 1\n    animation = fadeIn, 1, 3, smoothIn\n    animation = fadeOut, 1, 2, smoothOut\n}\n\nauth {\n    fingerprint:enabled = true\n}\n\n# Hours\nlabel {\n    monitor =\n    text = cmd[update:1000] echo \"<b><big> $(date +\"%H\") </big></b>\"\n    color = $on_secondary_container\n    font_size = 112\n    font_family = JetBrainsMono Nerd Font Propo\n    shadow_passes = 3\n    shadow_size = 8\n    shadow_color = rgba(0, 0, 0, 0.5)\n\n    position = 0, 220\n    halign = center\n    valign = center\n}\n\n# Minutes\nlabel {\n    monitor =\n    text = cmd[update:1000] echo \"<b><big> $(date +\"%M\") </big></b>\"\n    color = $on_secondary_container\n    font_size = 112\n    font_family = JetBrainsMono Nerd Font Propo\n    shadow_passes = 3\n    shadow_size = 8\n    shadow_color = rgba(0, 0, 0, 0.5)\n\n    position = 0, 80\n    halign = center\n    valign = center\n}\n\n# Seconds (subtle)\nlabel {\n    monitor =\n    text = cmd[update:1000] echo \"<span foreground='#88888888'>$(date +\"%S\")</span>\"\n    color = rgba(255, 255, 255, 0.4)\n    font_size = 24\n    font_family = JetBrainsMono Nerd Font Propo\n\n    position = 0, 30\n    halign = center\n    valign = center\n}\n\n# Today\nlabel {\n    monitor =\n    text = cmd[update:18000000] echo \"<b><big> \"$(date +'%A')\" </big></b>\"\n    color = $secondary\n    font_size = 22\n    font_family = JetBrainsMono Nerd Font Propo\n    shadow_passes = 1\n    shadow_size = 3\n\n    position = 0, -15\n    halign = center\n    valign = center\n}\n\n# Week\nlabel {\n    monitor =\n    text = cmd[update:18000000] echo \"<b> \"$(date +'%d %b %Y')\" </b>\"\n    color = $secondary\n    font_size = 16\n    font_family = JetBrainsMono Nerd Font Propo\n\n    position = 0, -45\n    halign = center\n    valign = center\n}\n\n# Weather widget (requires script)\nlabel {\n    monitor =\n    text = cmd[update:1800000] echo \"$(curl -s 'wttr.in/?format=%c+%t' 2>/dev/null || echo '🌡️')\"\n    color = rgba(255, 255, 255, 0.7)\n    font_size = 18\n    font_family = JetBrainsMono Nerd Font Propo\n\n    position = -30, 30\n    halign = right\n    valign = top\n}\n\n# Battery indicator\nlabel {\n    monitor =\n    text = cmd[update:5000] echo \"$(cat /sys/class/power_supply/BAT*/capacity 2>/dev/null | head -1)%\"\n    color = rgba(255, 255, 255, 0.6)\n    font_size = 14\n    font_family = JetBrainsMono Nerd Font Propo\n\n    position = 30, 30\n    halign = left\n    valign = top\n}\n\ninput-field {\n    monitor =\n    size = 300, 60\n    outline_thickness = 4\n\n    dots_size = 0.30\n    dots_spacing = 0.20\n    dots_center = true\n    dots_rounding = -1\n\n    rounding = 25\n    outer_color = $source_color\n    inner_color = rgba(30, 30, 30, 0.4)\n    font_color = rgb(255, 255, 255)\n    fade_on_empty = true\n    fade_timeout = 1000\n    placeholder_text = <span foreground=\"##cdd6f4\">🔐 Enter Password</span>\n    check_color = rgb(204, 136, 34)\n    fail_color = rgb(204, 34, 34)\n\n    position = 0, 120\n    halign = center\n    valign = bottom\n}\n\n# SPOTIFY NOW PLAYING\nlabel {\n    monitor =\n    text = cmd[update:1000] echo \"♫  $(bash ~/.config/hypr/lockscripts/spotify_lock.sh)\"\n    color = rgba(255, 255, 255, 0.75)\n    font_size = 15\n    font_family = JetBrainsMono Nerd Font Propo\n    shadow_passes = 1\n    shadow_size = 2\n\n    position = 0, -110\n    halign = center\n}\n\n# GLOWING DIVIDER\nshape {\n    monitor =\n    color = rgba(255, 255, 255, 0.25)\n    size = 200, 3\n    rounding = 99\n\n    position = 0, 10\n    halign = center\n}\n\n# System info\nlabel {\n    text = cmd[update:5000] echo \"   $(uptime -p | sed 's/up //')\"\n    color = rgba(255, 255, 255, 0.5)\n    font_size = 11\n    font_family = JetBrainsMono Nerd Font Propo\n    position = 0, -190\n    halign = center\n}\n\n# Animated logo\nlabel {\n    text = \"󰣇\"\n    color = rgba(255, 255, 255, 0.35)\n    font_size = 28\n    font_family = JetBrainsMono Nerd Font Propo\n    position = 0, -270\n    halign = center\n}\n",
+              "resource": {
+                "$mid": 1,
+                "path": "/home/vedu/.config/hypr/hyprlock.conf",
+                "scheme": "file"
+              },
+              "language": "hyprlock",
+              "markdownBeforeBlock": "I can help make your hyprlock configuration even cooler! Here are some enhancement suggestions:\n\n"
+            }
+          ],
+          "toolCallRounds": [
+            {
+              "response": "I can help make your hyprlock configuration even cooler! Here are some enhancement suggestions:\n\n````hyprlock\n// filepath: /home/vedu/.config/hypr/hyprlock.conf\nsource = ~/.config/omarchy/current/theme/hyprlock.conf\n \ngeneral {\n    ignore_empty_input = true\n    grace = 2\n}\n\nbackground {\n    monitor =\n    color = $color\n    path = ~/.config/omarchy/current/background\n    blur_passes = 3\n    blur_size = 7\n    brightness = 0.5\n    vibrancy = 0.2\n}\n\nanimations {\n    enabled = true\n    bezier = smoothOut, 0.36, 0, 0.66, -0.56\n    bezier = smoothIn, 0.25, 1, 0.5, 1\n    animation = fadeIn, 1, 3, smoothIn\n    animation = fadeOut, 1, 2, smoothOut\n}\n\nauth {\n    fingerprint:enabled = true\n}\n\n# Hours\nlabel {\n    monitor =\n    text = cmd[update:1000] echo \"<b><big> $(date +\"%H\") </big></b>\"\n    color = $on_secondary_container\n    font_size = 112\n    font_family = JetBrainsMono Nerd Font Propo\n    shadow_passes = 3\n    shadow_size = 8\n    shadow_color = rgba(0, 0, 0, 0.5)\n\n    position = 0, 220\n    halign = center\n    valign = center\n}\n\n# Minutes\nlabel {\n    monitor =\n    text = cmd[update:1000] echo \"<b><big> $(date +\"%M\") </big></b>\"\n    color = $on_secondary_container\n    font_size = 112\n    font_family = JetBrainsMono Nerd Font Propo\n    shadow_passes = 3\n    shadow_size = 8\n    shadow_color = rgba(0, 0, 0, 0.5)\n\n    position = 0, 80\n    halign = center\n    valign = center\n}\n\n# Seconds (subtle)\nlabel {\n    monitor =\n    text = cmd[update:1000] echo \"<span foreground='#88888888'>$(date +\"%S\")</span>\"\n    color = rgba(255, 255, 255, 0.4)\n    font_size = 24\n    font_family = JetBrainsMono Nerd Font Propo\n\n    position = 0, 30\n    halign = center\n    valign = center\n}\n\n# Today\nlabel {\n    monitor =\n    text = cmd[update:18000000] echo \"<b><big> \"$(date +'%A')\" </big></b>\"\n    color = $secondary\n    font_size = 22\n    font_family = JetBrainsMono Nerd Font Propo\n    shadow_passes = 1\n    shadow_size = 3\n\n    position = 0, -15\n    halign = center\n    valign = center\n}\n\n# Week\nlabel {\n    monitor =\n    text = cmd[update:18000000] echo \"<b> \"$(date +'%d %b %Y')\" </b>\"\n    color = $secondary\n    font_size = 16\n    font_family = JetBrainsMono Nerd Font Propo\n\n    position = 0, -45\n    halign = center\n    valign = center\n}\n\n# Weather widget (requires script)\nlabel {\n    monitor =\n    text = cmd[update:1800000] echo \"$(curl -s 'wttr.in/?format=%c+%t' 2>/dev/null || echo '🌡️')\"\n    color = rgba(255, 255, 255, 0.7)\n    font_size = 18\n    font_family = JetBrainsMono Nerd Font Propo\n\n    position = -30, 30\n    halign = right\n    valign = top\n}\n\n# Battery indicator\nlabel {\n    monitor =\n    text = cmd[update:5000] echo \"$(cat /sys/class/power_supply/BAT*/capacity 2>/dev/null | head -1)%\"\n    color = rgba(255, 255, 255, 0.6)\n    font_size = 14\n    font_family = JetBrainsMono Nerd Font Propo\n\n    position = 30, 30\n    halign = left\n    valign = top\n}\n\ninput-field {\n    monitor =\n    size = 300, 60\n    outline_thickness = 4\n\n    dots_size = 0.30\n    dots_spacing = 0.20\n    dots_center = true\n    dots_rounding = -1\n\n    rounding = 25\n    outer_color = $source_color\n    inner_color = rgba(30, 30, 30, 0.4)\n    font_color = rgb(255, 255, 255)\n    fade_on_empty = true\n    fade_timeout = 1000\n    placeholder_text = <span foreground=\"##cdd6f4\">🔐 Enter Password</span>\n    check_color = rgb(204, 136, 34)\n    fail_color = rgb(204, 34, 34)\n\n    position = 0, 120\n    halign = center\n    valign = bottom\n}\n\n# SPOTIFY NOW PLAYING\nlabel {\n    monitor =\n    text = cmd[update:1000] echo \"♫  $(bash ~/.config/hypr/lockscripts/spotify_lock.sh)\"\n    color = rgba(255, 255, 255, 0.75)\n    font_size = 15\n    font_family = JetBrainsMono Nerd Font Propo\n    shadow_passes = 1\n    shadow_size = 2\n\n    position = 0, -110\n    halign = center\n}\n\n# GLOWING DIVIDER\nshape {\n    monitor =\n    color = rgba(255, 255, 255, 0.25)\n    size = 200, 3\n    rounding = 99\n\n    position = 0, 10\n    halign = center\n}\n\n# System info\nlabel {\n    text = cmd[update:5000] echo \"   $(uptime -p | sed 's/up //')\"\n    color = rgba(255, 255, 255, 0.5)\n    font_size = 11\n    font_family = JetBrainsMono Nerd Font Propo\n    position = 0, -190\n    halign = center\n}\n\n# Animated logo\nlabel {\n    text = \"󰣇\"\n    color = rgba(255, 255, 255, 0.35)\n    font_size = 28\n    font_family = JetBrainsMono Nerd Font Propo\n    position = 0, -270\n    halign = center\n}\n````\n\n**Key improvements:**\n- ✨ Enabled smooth animations with custom bezier curves\n- 🎨 Enhanced background blur and vibrancy\n- 🕐 Added subtle seconds display\n- 🌤️ Weather widget (updates every 30 min)\n- 🔋 Battery indicator\n- 💫 Better shadows and glowing effects\n- 🎯 Improved input field with fade effects and status colors\n- 📊 System uptime display\n- 🎭 Better visual hierarchy with adjusted sizing\n\nThe lock screen will now feel more dynamic and informative!",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "19503120-0a2c-460c-873c-b8753d0fe8a3"
+            }
+          ],
+          "modelMessageId": "1fef12cc-bb49-4b6e-a674-04d07b204581",
+          "responseId": "f8512716-182c-4f5c-b782-e404d566850d",
+          "sessionId": "b7858020-013e-4bed-a932-b2a90dc639ab",
+          "agentId": "github.copilot.default"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [
+        {
+          "suggestionId": "sgt-58388eef-19c5-4f32-b080-c1ad7c4a041c"
+        }
+      ],
+      "followups": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1766414855450
+      },
+      "contentReferences": [
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/home/vedu/.config/hypr/hyprlock.conf",
+            "external": "file:///home/vedu/.config/hypr/hyprlock.conf",
+            "path": "/home/vedu/.config/hypr/hyprlock.conf",
+            "scheme": "file"
+          }
+        }
+      ],
+      "codeCitations": [],
+      "timeSpentWaiting": 0
+    }
+  ],
+  "sessionId": "f45811ea-277c-4b86-b1b7-add68f8d0ac9",
+  "creationDate": 1766414786325,
+  "lastMessageDate": 1766414831561,
+  "customTitle": "Enhancing hyprlock configuration for better aesthetics",
+  "hasPendingEdits": false,
+  "contrib": {
+    "chatDynamicVariableModel": []
+  },
+  "attachments": [],
+  "mode": {
+    "id": "ask",
+    "kind": "ask"
+  },
+  "selectedModel": {
+    "identifier": "copilot/claude-sonnet-4.5",
+    "metadata": {
+      "extension": {
+        "value": "GitHub.copilot-chat",
+        "_lower": "github.copilot-chat"
+      },
+      "id": "claude-sonnet-4.5",
+      "vendor": "copilot",
+      "name": "Claude Sonnet 4.5",
+      "family": "claude-sonnet-4.5",
+      "detail": "1x",
+      "tooltip": "Claude Sonnet 4.5 (claude-sonnet-4.5) is counted at a 1x rate.",
+      "version": "claude-sonnet-4.5",
+      "maxInputTokens": 127805,
+      "maxOutputTokens": 16000,
+      "auth": {
+        "providerLabel": "GitHub Copilot Chat",
+        "accountLabel": "vedanshun05"
+      },
+      "isDefault": false,
+      "isUserSelectable": true,
+      "modelPickerCategory": {
+        "label": "Premium Models",
+        "order": 1
+      },
+      "capabilities": {
+        "vision": true,
+        "toolCalling": true,
+        "agentMode": true
+      }
+    }
+  },
+  "inputText": "",
+  "selections": [
+    {
+      "startLineNumber": 1,
+      "startColumn": 1,
+      "endLineNumber": 1,
+      "endColumn": 1,
+      "selectionStartLineNumber": 1,
+      "selectionStartColumn": 1,
+      "positionLineNumber": 1,
+      "positionColumn": 1
+    }
+  ]
+}

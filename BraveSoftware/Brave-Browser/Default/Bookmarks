@@ -1,0 +1,47 @@
+{
+   "checksum": "7e5a3ff8f299588b0e7ea89d5fc68308",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13410494673806131",
+            "date_last_used": "0",
+            "guid": "3bec38d3-a7e0-4b7a-bd23-a16dcb498541",
+            "id": "5",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "adsovetzky/Adsovetzky-Omarchy-s-Waybar: Adsovetzky, Omarchy Waybar, yep",
+            "type": "url",
+            "url": "https://github.com/adsovetzky/Adsovetzky-Omarchy-s-Waybar"
+         } ],
+         "date_added": "13410489370803399",
+         "date_last_used": "0",
+         "date_modified": "13410494673806131",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13410489370803399",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13410489370803399",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

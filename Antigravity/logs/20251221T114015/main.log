@@ -1,0 +1,17 @@
+2025-12-21 11:40:15.901 [info] Using Cloud Code URL: https://daily-cloudcode-pa.sandbox.googleapis.com
+2025-12-21 11:40:15.901 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2025-12-21 11:40:15.902 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:33235
+2025-12-21 11:40:15.902 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9103/antigravity
+2025-12-21 11:40:15.902 [info] update#setState disabled
+2025-12-21 11:40:15.902 [info] update#ctor - updates are disabled by user preference
+2025-12-21 11:40:17.543 [info] AntigravityAuthMainService initialized
+2025-12-21 11:40:22.802 [info] Pruning 0 of 5 trajectory summaries
+2025-12-21 11:40:25.340 [info] [AgentClientServer] Cascade initializing for worksapce file:///home/vedu/.local/share/Steam/steamapps
+2025-12-21 11:40:25.341 [info] [AgentClientServer] Starting server
+2025-12-21 11:40:25.347 [info] [AgentClientServer] Read HTML file, length: 127
+2025-12-21 11:40:25.348 [info] [AgentClientServer] Cascade server started on http://localhost:9092
+2025-12-21 11:40:25.349 [info] [AgentClientServer] Cascade server started on port 9092
+2025-12-21 11:40:27.247 [info] Extension host with pid 528180 exited with code: 0, signal: unknown.
+2025-12-21 11:40:28.248 [error] Extension host with pid 528180 still exists, forcefully killing it...
+2025-12-21 11:40:31.037 [warning] [storage main] detected slow close() operation: Time: 3775ms, DB size: 40960b, Large Keys: terminal.integrated.bufferState:17791, __$__targetStorageMarker:1508, terminal.integrated.environmentVariableCollectionsV2:1175, workbench.explorer.views.state:701, workbench.view.debug.state:584
+2025-12-21 11:40:31.055 [warning] [storage main] detected slow close() operation: Time: 3793ms, DB size: 548864b, Large Keys: iconThemeData:188628, jetskiStateSync.agentManagerInitState:47984, colorThemeData:14256, antigravity.profileUrl:6758, workbench.activity.placeholderViewlets:4746

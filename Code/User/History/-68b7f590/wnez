@@ -1,0 +1,60 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+APP_NAME="Next Wallpaper"
+
+# Use Backgrounds directory
+WALLPAPER_DIR="$HOME/Backgrounds"
+
+if [ ! -d "$WALLPAPER_DIR" ]; then
+    echo "ERROR: Backgrounds directory not found at $WALLPAPER_DIR"
+    exit 1
+fi
+
+# Cache file to track current wallpaper index
+CACHE_FILE="$HOME/.cache/swww-current-wallpaper"
+mkdir -p "$(dirname "$CACHE_FILE")"
+
+# Get sorted list of all image files
+WALLPAPERS=($(find "$WALLPAPER_DIR" -type f \( -iname "*.png" -o -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.webp" -o -iname "*.gif" -o -iname "*.bmp" \) | sort))
+
+if [ ${#WALLPAPERS[@]} -eq 0 ]; then
+    echo "ERROR: No wallpaper images found in $WALLPAPER_DIR"
+    exit 1
+fi
+
+# Read current index or start at 0
+CURRENT_INDEX=0
+if [ -f "$CACHE_FILE" ]; then
+    CURRENT_INDEX=$(cat "$CACHE_FILE")
+fi
+
+# Move to next wallpaper (loop back to 0 if at end)
+NEXT_INDEX=$(( (CURRENT_INDEX + 1) % ${#WALLPAPERS[@]} ))
+
+# Get the wallpaper path
+NEXT_WALL="${WALLPAPERS[$NEXT_INDEX]}"
+
+# Save new index
+echo "$NEXT_INDEX" > "$CACHE_FILE"
+
+# Initialize daemon if needed
+if ! pgrep -x "swww-daemon" >/dev/null 2>&1; then
+    swww-daemon &
+    sleep 0.5
+fi
+
+# Set wallpaper with high performance transition settings
+swww img "$NEXT_WALL" \
+    --transition-type "any" \
+    --transition-fps 144 \
+    --transition-step 255
+
+echo "Next wallpaper set ($((NEXT_INDEX + 1))/${#WALLPAPERS[@]}): $(basename "$NEXT_WALL")"
+
+# kill cava
+pkill -9 cava
+
+# Matugen
+omarchy-hook custom-hook.sh "$NEXT_WALL"

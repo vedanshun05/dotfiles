@@ -1,0 +1,6 @@
+- [/] Investigate 403 Forbidden error on `/api/auth/login` <!-- id: 0 -->
+    - [/] Add logging to `AuthController` to see if request reaches it <!-- id: 1 -->
+    - [/] Add logging to `JwtFilter` <!-- id: 2 -->
+    - [ ] Verify `UserService` loads user correctly <!-- id: 3 -->
+- [ ] Fix Security Configuration or Authentication flow <!-- id: 4 -->
+- [ ] Verify login works <!-- id: 5 -->

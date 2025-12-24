@@ -1,0 +1,11 @@
+2025-12-20 15:23:34.621 [info] Using Cloud Code URL: https://daily-cloudcode-pa.sandbox.googleapis.com
+2025-12-20 15:23:34.621 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2025-12-20 15:23:34.621 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:41027
+2025-12-20 15:23:34.621 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9101/antigravity
+2025-12-20 15:23:34.621 [info] update#setState disabled
+2025-12-20 15:23:34.621 [info] update#ctor - updates are disabled by user preference
+2025-12-20 15:23:36.281 [info] AntigravityAuthMainService initialized
+2025-12-20 15:23:37.324 [info] Pruning 0 of 5 trajectory summaries
+2025-12-20 15:23:37.731 [info] Extension host with pid 52453 exited with code: 0, signal: unknown.
+2025-12-20 15:23:38.731 [error] Extension host with pid 52453 still exists, forcefully killing it...
+2025-12-20 17:18:00.114 [error] [UtilityProcess type: ptyHost, pid: 52454]: crashed with code 15 and reason 'killed'

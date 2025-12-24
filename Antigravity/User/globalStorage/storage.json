@@ -1,0 +1,107 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "3c95681f1e27cae2a71e92a7d780d3e50969b6b7768e9763266bf06da85a677e",
+    "telemetry.devDeviceId": "9a1b38e8-11d8-4722-8a78-4faae19a036b",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/vedu/.local/share/Steam/steamapps"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/vedu/Downloads/28%20All%20Day": "__default__profile__",
+            "file:///home/vedu/Work": "__default__profile__",
+            "file:///home/vedu/Work/Term%206/Intro%20To%20Spring%20Boot/SpringBoot-RideShare": "__default__profile__",
+            "file:///home/vedu/Work/Term%206/Intro%20To%20Spring%20Boot/SpringBoot-Swagger": "__default__profile__",
+            "file:///home/vedu/Backgrounds": "__default__profile__",
+            "file:///home/vedu/Dropbox": "__default__profile__",
+            "file:///home/vedu/.local/share/Steam/steamapps": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "right",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 0,
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 300,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/vedu/.local/share/Steam/steamapps",
+            "backupPath": "/home/vedu/.config/Antigravity/Backups/38d37216576739d161ea25e3b629ddcd",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 720,
+                "height": 781
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "8c5663ba72b438db896fb07367ad0544": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "020d58d05f1694d3e887626380e59163": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "f984c9d40301257c99b60898da45e20e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "364e591eee4c05794aa1b1a2427a5720": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "45185297c892e7a77f901e791b2b092e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "b6ed52149e3fbd98de79ea5388efaf7c": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "d51f5a1a8831bc96254b8b93fe4074be": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                }
+            }
+        }
+    }
+}

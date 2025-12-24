@@ -1,0 +1,58 @@
+2025-12-24 10:27:52.018 [info] Extension host with pid 3296 started
+2025-12-24 10:27:52.018 [info] Skipping acquiring lock for /home/vedu/.config/Code/User/workspaceStorage/f267cf22e187789dc466b81d6e96467e.
+2025-12-24 10:27:52.139 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-12-24 10:27:52.155 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-12-24 10:27:52.166 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatParticipant:github.copilot.editsAgent'
+2025-12-24 10:27:52.684 [info] ExtensionService#_doActivateExtension vscode.css-language-features, startup: false, activationEvent: 'onLanguage:css'
+2025-12-24 10:27:52.754 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: 'api', root cause: GitHub.copilot-chat
+2025-12-24 10:27:52.768 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2025-12-24 10:27:52.799 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: GitHub.copilot-chat
+2025-12-24 10:27:53.007 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at PXt.$registerAgent (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:517:9858)
+2025-12-24 10:27:53.127 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-12-24 10:27:53.329 [info] Eager extensions activated
+2025-12-24 10:27:53.330 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-12-24 10:27:53.332 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-12-24 10:27:53.341 [info] ExtensionService#_doActivateExtension Catppuccin.catppuccin-vsc, startup: false, activationEvent: 'onStartupFinished'
+2025-12-24 10:27:53.344 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-containers, startup: false, activationEvent: 'onStartupFinished'
+2025-12-24 10:27:58.544 [info] Extension host terminating: renderer closed the MessagePort
+2025-12-24 10:27:58.557 [info] Extension host with pid 3296 exiting with code 0
+2025-12-24 10:27:59.146 [info] Extension host with pid 4973 started
+2025-12-24 10:27:59.146 [info] Skipping acquiring lock for /home/vedu/.config/Code/User/workspaceStorage/058aba9d9973b8afeb506e138ac1e19f.
+2025-12-24 10:27:59.295 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-12-24 10:27:59.310 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-12-24 10:27:59.320 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatParticipant:github.copilot.editsAgent'
+2025-12-24 10:27:59.883 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: 'api', root cause: GitHub.copilot-chat
+2025-12-24 10:27:59.895 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-12-24 10:27:59.935 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2025-12-24 10:27:59.978 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: GitHub.copilot-chat
+2025-12-24 10:28:00.156 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at PXt.$registerAgent (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:517:9858)
+2025-12-24 10:28:00.236 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-12-24 10:28:00.284 [info] Eager extensions activated
+2025-12-24 10:28:00.290 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-12-24 10:28:00.291 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-12-24 10:28:00.301 [info] ExtensionService#_doActivateExtension Catppuccin.catppuccin-vsc, startup: false, activationEvent: 'onStartupFinished'
+2025-12-24 10:28:00.304 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-containers, startup: false, activationEvent: 'onStartupFinished'
+2025-12-24 10:28:01.356 [error] Error: e is not iterable
+
+TypeError: e is not iterable
+	at g0e.setItems (/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/dist/extension.js:937:17214)
+	at Kc._computeFn (/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/dist/extension.js:937:16945)
+	at Kc._recompute (/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/dist/extension.js:937:9193)
+	at Kc.get (/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/dist/extension.js:937:8527)
+	at Kc.reportChanges (/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/dist/extension.js:937:497)
+	at A0e.endUpdate (/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/dist/extension.js:937:16727)
+	at jkt (/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/dist/extension.js:937:16445)
+	at Kc.recomputeInitiallyAndOnChange (/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/dist/extension.js:937:1092)
+	at Cv.init (/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/dist/extension.js:2514:1822)
+	at Timeout._onTimeout (/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/dist/extension.js:899:12)
+	at listOnTimeout (node:internal/timers:588:17)
+	at process.processTimers (node:internal/timers:523:7)
+2025-12-24 10:28:58.219 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10000
+2025-12-24 10:28:58.790 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10000
+2025-12-24 10:29:21.256 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2025-12-24 10:29:26.306 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2025-12-24 10:29:26.348 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2025-12-24 10:29:26.355 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2025-12-24 10:29:29.925 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10001

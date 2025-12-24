@@ -1,0 +1,68 @@
+{
+	"e97659b501af4e3981d5430dad170911": {
+		"about": {
+			"image": {
+				"src": "https://cdn2.unrealengine.com/egs-hogwartslegacy-avalanchesoftware-s2-1200x1600-cc116194e2fe.jpg",
+				"_type": "Diesel Image"
+			},
+			"developerAttribution": "Avalanche Software",
+			"_type": "Diesel Product About",
+			"publisherAttribution": "Warner Bros. Games",
+			"description": "\n![EN_EGS-HolidaySale-FreeGame-FN-GWP-breaker-asset](https://cdn2.unrealengine.com/en-egs-holidaysale-freegame-fn-gwp-breaker-asset-1920x1080-1608ac1568d8.jpg)\n\n\nHogwarts Legacy is an open-world action RPG set in the world first introduced in the Harry Potter books. Embark on a journey through familiar and new locations as you explore and discover magical beasts, customize your character and craft potions, master spell casting, upgrade talents and become the wizard you want to be.\n\nExperience Hogwarts in the 1800s. Your character is a student who holds the key to an ancient secret that threatens to tear the wizarding world apart. Make allies, battle Dark wizards, and ultimately decide the fate of the wizarding world. Your legacy is what you make of it. Live the Unwritten.\n\nIncludes Haunted Hogsmeade Shop Quest which grants access to an additional dungeon, Shopkeeper’s Cosmetic Set, and in-game Hogsmeade shop.\n\nNew Features Include:\n- Photo Mode\n- Talent Resets \n\nNew cosmetic items now available to all players: The Glasses That Lived, Azkaban Prisoner Uniform and Coat, Onyx Hippogriff Mount, Felix Felicis Potion Recipe, Dark Wizard Brooms (2)",
+			"shortDescription": "Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
+			"title": "Hogwarts Legacy",
+			"developerLogo": {
+				"_type": "Diesel Image"
+			}
+		},
+		"reqs": [
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "OS",
+				"minimum": "Windows 10",
+				"recommended": "Windows 10"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Processor",
+				"minimum": "Intel Core i5-8400 OR AMD Ryzen 5 2600",
+				"recommended": "Intel Core i7-8700 OR AMD Ryzen 5 3600"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Memory",
+				"minimum": "16 GB",
+				"recommended": "16 GB"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Storage",
+				"minimum": "85 GB",
+				"recommended": "85 GB"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Direct X",
+				"minimum": "DX 12",
+				"recommended": "DX 12"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Graphics",
+				"minimum": "NVIDIA GeForce GTX 1070 or AMD RX Vega 56",
+				"recommended": "NVIDIA GeForce 1080 Ti or AMD RX 5700 XT"
+			},
+			{
+				"_type": "Diesel System Detail Item",
+				"title": "Other",
+				"minimum": "SDD(Preferred), HDD (Supported), 1080p/60 fps, Low Quality Settings, Upscale Performance Setting",
+				"recommended": "SSD, 1080p/60 fps, High Quality Settings, Upscale Quality Setting"
+			}
+		],
+		"releaseDate": "2023-02-10T16:00:00",
+		"storeUrl": "https://www.epicgames.com/store/product/hogwarts-legacy"
+	},
+	"__timestamp": {
+		"e97659b501af4e3981d5430dad170911": "Tue Dec 16 2025 17:29:07 GMT+0530 (India Standard Time)"
+	}
+}

@@ -1,0 +1,199 @@
+2025-12-22 20:09:29.628 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-12-22 20:09:29.628 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-12-22 20:09:29.628 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-12-22 20:09:29.628 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-12-22 20:09:29.698 [info] Logged in as vedanshun05
+2025-12-22 20:09:29.702 [info] Using the Electron fetcher.
+2025-12-22 20:09:29.750 [error] Copilot extension not found
+2025-12-22 20:09:29.779 [info] Creating node-pty shim: source=/opt/visual-studio-code/resources/app/node_modules/node-pty/build/Release, dest=/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/prebuilds/linux-x64
+2025-12-22 20:09:29.779 [info] Creating ripgrep shim: source=/opt/visual-studio-code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2025-12-22 20:09:29.905 [info] Found 1 entries to copy: pty.node
+2025-12-22 20:09:29.905 [info] Found 1 entries to copy: rg
+2025-12-22 20:09:30.336 [info] Got Copilot token for vedanshun05
+2025-12-22 20:09:30.336 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-22 20:09:30.343 [info] activationBlocker from 'languageModelAccess' took for 610ms
+2025-12-22 20:09:30.415 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-22 20:09:30.415 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-12-22 20:09:30.425 [info] Registering default platform agent...
+2025-12-22 20:09:30.426 [info] [code-referencing] Public code references are enabled.
+2025-12-22 20:09:30.426 [info] activationBlocker from 'conversationFeature' took for 696ms
+2025-12-22 20:09:30.432 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2025-12-22 20:09:30.435 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2025-12-22 20:09:30.453 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-12-22 20:09:31.206 [info] Fetched model metadata in 1464ms 6ac8611d-fecd-4e65-ad40-30be3c028918
+2025-12-22 20:09:31.981 [info] Latest entry: ccreq:latest.copilotmd
+2025-12-22 20:09:31.982 [info] ccreq:98876eb7.copilotmd | markdown
+2025-12-22 20:16:27.717 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-12-22 20:16:27.728 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-12-22 20:16:27.728 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-12-22 20:16:27.728 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-12-22 20:16:27.860 [error] Copilot extension not found
+2025-12-22 20:16:27.911 [info] Creating node-pty shim: source=/opt/visual-studio-code/resources/app/node_modules/node-pty/build/Release, dest=/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/prebuilds/linux-x64
+2025-12-22 20:16:27.911 [info] Creating ripgrep shim: source=/opt/visual-studio-code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/vedu/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2025-12-22 20:16:27.943 [info] Found 1 entries to copy: rg
+2025-12-22 20:16:27.943 [info] Found 1 entries to copy: pty.node
+2025-12-22 20:16:27.990 [info] Logged in as vedanshun05
+2025-12-22 20:16:27.992 [info] Using the Electron fetcher.
+2025-12-22 20:16:28.623 [info] Got Copilot token for vedanshun05
+2025-12-22 20:16:28.623 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-22 20:16:28.631 [info] activationBlocker from 'languageModelAccess' took for 790ms
+2025-12-22 20:16:28.671 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-22 20:16:28.672 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-12-22 20:16:28.680 [info] Registering default platform agent...
+2025-12-22 20:16:28.681 [info] [code-referencing] Public code references are enabled.
+2025-12-22 20:16:28.681 [info] activationBlocker from 'conversationFeature' took for 843ms
+2025-12-22 20:16:28.691 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2025-12-22 20:16:28.694 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2025-12-22 20:16:28.763 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-12-22 20:16:29.547 [info] Fetched model metadata in 1697ms 013590f0-bc1e-47ce-91cc-42e04db53096
+2025-12-22 20:16:29.809 [info] Latest entry: ccreq:latest.copilotmd
+2025-12-22 20:16:29.810 [info] ccreq:02533b64.copilotmd | markdown
+2025-12-22 20:17:13.589 [info] message 0 returned. finish reason: [stop]
+2025-12-22 20:17:13.590 [info] request done: requestId: [f7e8bd35-22f8-47af-bbeb-cb13ac547cc3] model deployment ID: []
+2025-12-22 20:17:13.591 [info] ccreq:d18caf7b.copilotmd | success | gpt-4o-mini-2024-07-18 | 1794ms | [intentDetection]
+2025-12-22 20:17:35.276 [info] message 0 returned. finish reason: [stop]
+2025-12-22 20:17:35.276 [info] request done: requestId: [f8512716-182c-4f5c-b782-e404d566850d] model deployment ID: []
+2025-12-22 20:17:35.277 [info] ccreq:7d405ab4.copilotmd | success | claude-sonnet-4.5 | 21172ms | [panel/unknown]
+2025-12-22 20:17:36.056 [info] message 0 returned. finish reason: [stop]
+2025-12-22 20:17:36.056 [info] request done: requestId: [8c60816c-3ad8-467d-87ec-e96f8d91f301] model deployment ID: []
+2025-12-22 20:17:36.056 [info] ccreq:01395d86.copilotmd | success | gpt-4o-mini-2024-07-18 | 555ms | [title]
+2025-12-22 20:18:34.272 [warning] [relatedFiles] unknown language properties
+2025-12-22 20:18:34.891 [info] [fetchCompletions] Request 12e4c270-83c4-4e52-9c9f-1b8d3c240947 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 603.5842699999921ms
+2025-12-22 20:18:34.961 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-12-22 20:18:37.244 [info] message 0 returned. finish reason: [stop]
+2025-12-22 20:18:37.244 [info] request done: requestId: [b57ab97e-d7df-433a-8eb7-c45229683a7c] model deployment ID: []
+2025-12-22 20:18:37.245 [info] ccreq:ad617f0a.copilotmd | success | copilot-nes-oct | 1251ms | [XtabProvider]
+2025-12-22 20:18:37.757 [info] ccreq:318a76a5.copilotmd | markdown
+2025-12-22 21:11:30.002 [info] Logged in as vedanshun05
+2025-12-22 21:11:30.481 [info] Got Copilot token for vedanshun05
+2025-12-22 21:11:30.481 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-22 21:11:30.495 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-22 21:11:30.495 [info] [code-referencing] Public code references are enabled.
+2025-12-22 21:11:31.469 [info] Fetched model metadata in 975ms d2129039-9ad8-4516-84b2-8260540b0e77
+2025-12-22 21:11:31.722 [info] ccreq:39886deb.copilotmd | markdown
+2025-12-22 22:06:31.003 [info] Logged in as vedanshun05
+2025-12-22 22:06:32.108 [info] Got Copilot token for vedanshun05
+2025-12-22 22:06:32.108 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-22 22:06:32.113 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-22 22:06:32.113 [info] [code-referencing] Public code references are enabled.
+2025-12-22 22:06:33.074 [info] Fetched model metadata in 961ms 7d703990-34bf-4b6a-b1c6-6b3fc1ba40f4
+2025-12-22 22:06:33.370 [info] ccreq:59a5a889.copilotmd | markdown
+2025-12-22 23:01:33.004 [info] Logged in as vedanshun05
+2025-12-22 23:01:33.981 [info] Got Copilot token for vedanshun05
+2025-12-22 23:01:33.981 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-22 23:01:33.988 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-22 23:01:33.988 [info] [code-referencing] Public code references are enabled.
+2025-12-22 23:01:34.921 [info] Fetched model metadata in 934ms e16815d3-4b85-4611-bc6a-b04189ad9397
+2025-12-22 23:01:35.206 [info] ccreq:9821a105.copilotmd | markdown
+2025-12-22 23:56:35.003 [info] Logged in as vedanshun05
+2025-12-22 23:56:36.038 [info] Got Copilot token for vedanshun05
+2025-12-22 23:56:36.038 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-22 23:56:36.043 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-22 23:56:36.043 [info] [code-referencing] Public code references are enabled.
+2025-12-22 23:56:37.019 [info] Fetched model metadata in 976ms b812328b-de7d-410c-ac22-e10f6158d9a5
+2025-12-22 23:56:37.279 [info] ccreq:51d6db4e.copilotmd | markdown
+2025-12-23 00:51:37.002 [info] Logged in as vedanshun05
+2025-12-23 00:51:37.984 [info] Got Copilot token for vedanshun05
+2025-12-23 00:51:37.984 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 00:51:37.990 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 00:51:37.990 [info] [code-referencing] Public code references are enabled.
+2025-12-23 00:51:38.941 [info] Fetched model metadata in 952ms 89611846-1e5b-4119-891b-8a0df7b1654a
+2025-12-23 00:51:39.257 [info] ccreq:9372055b.copilotmd | markdown
+2025-12-23 01:46:39.006 [info] Logged in as vedanshun05
+2025-12-23 01:46:39.501 [info] Got Copilot token for vedanshun05
+2025-12-23 01:46:39.501 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 01:46:39.511 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 01:46:39.511 [info] [code-referencing] Public code references are enabled.
+2025-12-23 01:46:40.442 [info] Fetched model metadata in 931ms 728f58a5-8995-438c-aebc-2df797d99617
+2025-12-23 01:46:40.688 [info] ccreq:24a14194.copilotmd | markdown
+2025-12-23 02:41:40.041 [info] Logged in as vedanshun05
+2025-12-23 02:41:40.665 [info] Got Copilot token for vedanshun05
+2025-12-23 02:41:40.665 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 02:41:40.674 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 02:41:40.674 [info] [code-referencing] Public code references are enabled.
+2025-12-23 02:41:41.631 [info] Fetched model metadata in 957ms dc194ed0-07a8-487c-80b2-7277ada87a9f
+2025-12-23 02:41:41.882 [info] ccreq:0d7de879.copilotmd | markdown
+2025-12-23 03:36:42.042 [info] Logged in as vedanshun05
+2025-12-23 03:36:42.477 [info] Got Copilot token for vedanshun05
+2025-12-23 03:36:42.477 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 03:36:42.488 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 03:36:42.488 [info] [code-referencing] Public code references are enabled.
+2025-12-23 03:36:43.330 [info] Fetched model metadata in 843ms 5020b32a-fb67-4194-a0c6-da37ee35732b
+2025-12-23 03:36:43.573 [info] ccreq:a43256ce.copilotmd | markdown
+2025-12-23 04:31:43.004 [info] Logged in as vedanshun05
+2025-12-23 04:31:43.603 [info] Got Copilot token for vedanshun05
+2025-12-23 04:31:43.603 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 04:31:43.608 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 04:31:43.608 [info] [code-referencing] Public code references are enabled.
+2025-12-23 04:31:44.530 [info] Fetched model metadata in 922ms 6bc8a26a-7d34-42fb-983f-c803870f8972
+2025-12-23 04:31:44.770 [info] ccreq:16df31c3.copilotmd | markdown
+2025-12-23 05:26:45.007 [info] Logged in as vedanshun05
+2025-12-23 05:26:46.095 [info] Got Copilot token for vedanshun05
+2025-12-23 05:26:46.095 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 05:26:46.105 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 05:26:46.105 [info] [code-referencing] Public code references are enabled.
+2025-12-23 05:26:47.073 [info] Fetched model metadata in 969ms 5005c27b-c9dd-4f8e-94d3-f20469772b1a
+2025-12-23 05:26:47.364 [info] ccreq:7177c5ca.copilotmd | markdown
+2025-12-23 06:21:47.003 [info] Logged in as vedanshun05
+2025-12-23 06:21:48.020 [info] Got Copilot token for vedanshun05
+2025-12-23 06:21:48.020 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 06:21:48.026 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 06:21:48.026 [info] [code-referencing] Public code references are enabled.
+2025-12-23 06:21:49.092 [info] Fetched model metadata in 1066ms 9efbe461-5e39-4df5-9e86-cda49a08fcd6
+2025-12-23 06:21:49.420 [info] ccreq:bbf876b5.copilotmd | markdown
+2025-12-23 07:16:49.040 [info] Logged in as vedanshun05
+2025-12-23 07:16:49.566 [info] Got Copilot token for vedanshun05
+2025-12-23 07:16:49.566 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 07:16:49.575 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 07:16:49.575 [info] [code-referencing] Public code references are enabled.
+2025-12-23 07:16:50.455 [info] Fetched model metadata in 880ms f0fc726a-21c2-434f-addc-34f95c9d5916
+2025-12-23 07:16:50.698 [info] ccreq:e3e9455e.copilotmd | markdown
+2025-12-23 08:11:50.002 [info] Logged in as vedanshun05
+2025-12-23 08:11:51.122 [info] Got Copilot token for vedanshun05
+2025-12-23 08:11:51.122 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 08:11:51.129 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 08:11:51.129 [info] [code-referencing] Public code references are enabled.
+2025-12-23 08:11:52.030 [info] Fetched model metadata in 902ms 02cb4360-2d1a-4463-bf8d-5abc9ce1b2b9
+2025-12-23 08:11:52.263 [info] ccreq:2a1dd14f.copilotmd | markdown
+2025-12-23 09:06:52.041 [info] Logged in as vedanshun05
+2025-12-23 09:06:52.472 [info] Got Copilot token for vedanshun05
+2025-12-23 09:06:52.472 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 09:06:52.482 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 09:06:52.482 [info] [code-referencing] Public code references are enabled.
+2025-12-23 09:06:53.404 [info] Fetched model metadata in 923ms 038b6d0d-94cb-4a66-b3a3-44c251cb5867
+2025-12-23 09:06:53.665 [info] ccreq:4d8b0191.copilotmd | markdown
+2025-12-23 10:01:53.002 [info] Logged in as vedanshun05
+2025-12-23 10:01:53.580 [info] Got Copilot token for vedanshun05
+2025-12-23 10:01:53.580 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 10:01:53.585 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 10:01:53.585 [info] [code-referencing] Public code references are enabled.
+2025-12-23 10:01:54.615 [info] Fetched model metadata in 1030ms a6c85cdd-2039-4589-b9d7-0d99eb5d1b27
+2025-12-23 10:01:54.977 [info] ccreq:0d96181a.copilotmd | markdown
+2025-12-23 10:56:55.041 [info] Logged in as vedanshun05
+2025-12-23 10:56:55.723 [info] Got Copilot token for vedanshun05
+2025-12-23 10:56:55.723 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 10:56:55.732 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 10:56:55.732 [info] [code-referencing] Public code references are enabled.
+2025-12-23 10:56:56.681 [info] Fetched model metadata in 949ms a5652564-d04d-477a-a3ce-4ac8b752297b
+2025-12-23 10:56:56.971 [info] ccreq:5b793c10.copilotmd | markdown
+2025-12-23 11:51:57.003 [info] Logged in as vedanshun05
+2025-12-23 11:51:57.509 [info] Got Copilot token for vedanshun05
+2025-12-23 11:51:57.509 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 11:51:57.515 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 11:51:57.515 [info] [code-referencing] Public code references are enabled.
+2025-12-23 11:51:58.365 [info] Fetched model metadata in 851ms 6db4c473-13f2-4234-8f88-064c5552f2bd
+2025-12-23 11:51:58.603 [info] ccreq:b3951b07.copilotmd | markdown
+2025-12-23 12:46:58.007 [info] Logged in as vedanshun05
+2025-12-23 12:46:58.493 [info] Got Copilot token for vedanshun05
+2025-12-23 12:46:58.493 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 12:46:58.503 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 12:46:58.503 [info] [code-referencing] Public code references are enabled.
+2025-12-23 12:46:59.431 [info] Fetched model metadata in 928ms 1798aec7-3e3a-4244-944c-1ff83fb0e15e
+2025-12-23 12:46:59.785 [info] ccreq:72c4a2eb.copilotmd | markdown
+2025-12-23 13:41:59.007 [info] Logged in as vedanshun05
+2025-12-23 13:41:59.469 [info] Got Copilot token for vedanshun05
+2025-12-23 13:41:59.469 [info] Copilot Chat: 0.35.2, VS Code: 1.107.0
+2025-12-23 13:41:59.477 [info] copilot token chat_enabled: true, sku: free_educational_quota
+2025-12-23 13:41:59.477 [info] [code-referencing] Public code references are enabled.
+2025-12-23 13:42:00.401 [info] Fetched model metadata in 924ms 4e5185cb-ecd8-4aba-a9b3-44d7630ce9b3
+2025-12-23 13:42:00.650 [info] ccreq:db1a3c0f.copilotmd | markdown

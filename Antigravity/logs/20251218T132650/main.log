@@ -1,0 +1,23 @@
+2025-12-18 13:26:50.223 [info] Using Cloud Code URL: https://daily-cloudcode-pa.sandbox.googleapis.com
+2025-12-18 13:26:50.225 [info] [BrowserOnboardingClientMainService] Starting browser onboarding server
+2025-12-18 13:26:50.226 [info] [BrowserOnboardingClientServer] Browser onboarding server started on http://localhost:36215
+2025-12-18 13:26:50.226 [info] [CascadeMonitoringServer] Monitoring server started on http://localhost:9101/antigravity
+2025-12-18 13:26:50.261 [info] update#setState disabled
+2025-12-18 13:26:50.261 [info] update#ctor - updates are disabled by user preference
+2025-12-18 13:26:52.876 [info] AntigravityAuthMainService initialized
+2025-12-18 13:26:53.506 [info] Pruning 0 of 5 trajectory summaries
+2025-12-18 13:26:55.285 [info] [AgentClientServer] Cascade initializing for worksapce file:///home/vedu/Backgrounds
+2025-12-18 13:26:55.285 [info] [AgentClientServer] Starting server
+2025-12-18 13:26:55.287 [info] [AgentClientServer] Read HTML file, length: 127
+2025-12-18 13:26:55.288 [info] [AgentClientServer] Cascade server started on http://localhost:9092
+2025-12-18 13:26:55.288 [info] [AgentClientServer] Cascade server started on port 9092
+2025-12-18 13:36:24.655 [info] Extension host with pid 43868 exited with code: 0, signal: unknown.
+2025-12-18 13:36:25.656 [error] Extension host with pid 43868 still exists, forcefully killing it...
+2025-12-18 14:16:54.074 [error] [uncaught exception in main]: Error: HTTP error: 429
+2025-12-18 14:16:54.081 [error] Error: HTTP error: 429
+    at KLe.s (file:///home/vedu/Downloads/Antigravity/resources/app/out/main.js:235:244350)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async KLe.getUserAccountSettings (file:///home/vedu/Downloads/Antigravity/resources/app/out/main.js:235:245788)
+    at async Promise.all (index 2)
+    at async ILe.refreshUserStatus (file:///home/vedu/Downloads/Antigravity/resources/app/out/main.js:235:11221)
+2025-12-18 14:33:44.055 [error] [UtilityProcess type: ptyHost, pid: 44082]: crashed with code 15 and reason 'killed'

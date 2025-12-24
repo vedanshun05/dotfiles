@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 2
+    },
+    "auditLog": "/home/vedu/.config/Antigravity/User/workspaceStorage/f984c9d40301257c99b60898da45e20e/redhat.java/.67061128f374f68fa72b109b6fff92358005747f-audit.json",
+    "files": [
+        {
+            "date": 1766012190275,
+            "name": "/home/vedu/.config/Antigravity/User/workspaceStorage/f984c9d40301257c99b60898da45e20e/redhat.java/client.log.2025-12-18",
+            "hash": "609565919740327757905afa25a6eaa33a77254ffb3dca8b045ae2e99d2817a1"
+        }
+    ],
+    "hashType": "sha256"
+}

@@ -1,0 +1,25 @@
+services:
+  windows:
+    image: dockurr/windows
+    container_name: omarchy-windows
+    environment:
+      VERSION: "11"
+      RAM_SIZE: "8G"
+      CPU_CORES: "8"
+      DISK_SIZE: "128G"
+      USERNAME: "windows"
+      PASSWORD: "vedu"
+    devices:
+      - /dev/kvm
+      - /dev/net/tun
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - 8006:8006
+      - 3389:3389/tcp
+      - 3389:3389/udp
+    volumes:
+      - /home/vedu/.windows:/storage
+      - /home/vedu/Windows:/shared
+    restart: always
+    stop_grace_period: 2m

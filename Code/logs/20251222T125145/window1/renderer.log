@@ -1,0 +1,29 @@
+2025-12-22 12:51:46.735 [info] Started local extension host with pid 22807.
+2025-12-22 12:51:47.579 [info] MCP Registry configured: https://api.mcp.github.com
+2025-12-22 12:51:47.620 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-12-22 12:51:47.874 [error] [Extension Host] (node:22807) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-12-22 12:51:47.875 [error] [Extension Host] (node:22807) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-12-22 12:51:48.224 [error] chatParticipant must be declared in package.json: claude-code
+2025-12-22 12:51:49.130 [error] Failed to fetch MCP registry providers Server returned 404
+2025-12-22 12:51:49.379 [info] [perf] Render performance baseline is 12ms
+2025-12-22 12:51:55.361 [info] Started local extension host with pid 24928.
+2025-12-22 12:51:56.054 [info] MCP Registry configured: https://api.mcp.github.com
+2025-12-22 12:51:56.173 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-12-22 12:51:56.472 [error] [Extension Host] (node:24928) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-12-22 12:51:56.472 [error] [Extension Host] (node:24928) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-12-22 12:51:56.858 [error] chatParticipant must be declared in package.json: claude-code
+2025-12-22 12:51:57.667 [error] Failed to fetch MCP registry providers Server returned 404
+2025-12-22 12:51:58.051 [info] [perf] Render performance baseline is 12ms
+2025-12-22 12:52:13.608 [error] Make sure the ref is set before accessing the element. Maybe wrong initialization order?: Error: Make sure the ref is set before accessing the element. Maybe wrong initialization order?
+    at o.get (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:35:22039)
+    at qge.triggerAnimation (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:480:98720)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:480:100587
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:31:20858
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:31:20759
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:31:20667
+    at N8._runFn (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:31:7689)
+    at N8.k (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:31:5808)
+    at N8.endUpdate (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:31:6222)
+    at Nb.endUpdate (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:31:10953)

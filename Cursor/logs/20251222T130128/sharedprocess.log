@@ -1,0 +1,8 @@
+2025-12-22 13:01:32.661 [info] Getting extensions control
+2025-12-22 13:01:38.612 [info] Getting Manifest... tintedtheming.base16-tinted-themes
+2025-12-22 13:01:39.753 [info] Installing extension: tintedtheming.base16-tinted-themes {"productVersion":{"version":"2.2.29","date":"2025-12-17T03:49:27.355Z","vscodeVersion":"1.105.1"},"donotVerifySignature":true,"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/vedu/.cursor/extensions/extensions.json","path":"/home/vedu/.cursor/extensions/extensions.json","scheme":"vscode-userdata"},"installOnlyNewlyAddedFromExtensionPack":true}
+2025-12-22 13:01:39.765 [info] Started downloading extension: tintedtheming.base16-tinted-themes 0.31.0 file:///home/vedu/.config/Cursor/CachedExtensionVSIXs/tintedtheming.base16-tinted-themes-0.31.0-universal
+2025-12-22 13:01:41.799 [info] Extracted extension to file:///home/vedu/.cursor/extensions/tintedtheming.base16-tinted-themes-0.31.0-universal: tintedtheming.base16-tinted-themes
+2025-12-22 13:01:41.828 [info] Renamed to /home/vedu/.cursor/extensions/tintedtheming.base16-tinted-themes-0.31.0-universal
+2025-12-22 13:01:41.842 [info] Marked extension as removed tintedtheming.base16-tinted-themes-0.30.0-universal
+2025-12-22 13:01:41.843 [info] Extension installed successfully: tintedtheming.base16-tinted-themes vscode-userdata:/home/vedu/.cursor/extensions/extensions.json

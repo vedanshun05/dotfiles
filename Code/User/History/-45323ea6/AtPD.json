@@ -1,0 +1,19 @@
+{
+  "name": "tui-background-picker",
+  "version": "1.0.0",
+  "description": "A TUI for picking backgrounds",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "tsc && node dist/main.js"
+  },
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "@types/blessed": "^0.1.25"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

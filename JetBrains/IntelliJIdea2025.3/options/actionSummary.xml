@@ -1,0 +1,79 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$Copy">
+      <i c="10" l="1766020517352" />
+    </e>
+    <e n="$SelectAll">
+      <i c="3" l="1766014314617" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="19" l="1766014098671" />
+    </e>
+    <e n="EditorCopy">
+      <i c="9" l="1766018440285" />
+    </e>
+    <e n="Maven.Reimport">
+      <i c="23" l="1766020586502" />
+    </e>
+    <e n="Maven.SyncAllSplitAction">
+      <i c="47" l="1766020585735" />
+    </e>
+    <e n="Maven.SyncIncrementally">
+      <i c="16" l="1766020462104" />
+    </e>
+    <e n="Maven.UpdateFolders">
+      <i c="2" l="1766018755268" />
+    </e>
+    <e n="MoreRunToolbarActions">
+      <i c="1" l="1766019836001" />
+    </e>
+    <e n="Run">
+      <i c="24" l="1766020589970" />
+    </e>
+    <e n="SettingsEntryPoint">
+      <i c="3" l="1765504311743" />
+    </e>
+    <e n="Stop">
+      <i c="14" l="1766020579303" />
+    </e>
+    <e n="TrialStateWidget">
+      <i c="2" l="1765504290332" />
+    </e>
+    <e n="WelcomeScreen.OpenProject">
+      <i c="1" l="1766013627152" />
+    </e>
+    <e n="WelcomeScreen.Settings">
+      <i c="1" l="1765504222688" />
+    </e>
+    <e n="com.intellij.ide.plugins.PluginManagerMain$3">
+      <i c="1" l="1765504272532" />
+    </e>
+    <e n="com.intellij.ide.startup.importSettings.chooser.productChooser.ExpChooserAction">
+      <i c="1" l="1765504203462" />
+    </e>
+    <e n="com.intellij.notification.NotificationAction$Simple">
+      <i c="1" l="1766013875981" />
+    </e>
+    <e n="com.intellij.openapi.fileEditor.impl.tabActions.CloseTab">
+      <i c="10" l="1766020298232" />
+    </e>
+    <e n="com.intellij.openapi.updateSettings.impl.UpdateSettingsEntryPointActionProvider$3">
+      <i c="1" l="1765504249898" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
+      <i c="9" l="1766020396920" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.customFrameDecorations.header.toolbar.MainMenuButton$ShowMenuAction">
+      <i c="1" l="1765504267750" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.welcomeScreen.WelcomeScreenComponentFactory$4">
+      <i c="1" l="1765504218729" />
+    </e>
+    <e n="com.intellij.profiler.ui.ExpandablePanel$MyCollapseAction">
+      <i c="1" l="1766014375961" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$HideAction">
+      <i c="4" l="1766018277937" />
+    </e>
+  </component>
+</application>
