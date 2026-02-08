@@ -1,0 +1,30 @@
+@define-color background-color rgba(30, 30, 30, 0.3);
+@define-color border-color rgba(128, 128, 128, 0.3);
+@define-color label #ffffff;
+@define-color image #ffffff;
+@define-color progress #ffffff;
+
+window {
+  border-radius: 5px;
+  border: 2px solid @border-color;
+  background: rgba(30, 30, 30, 0.3);
+}
+
+label {
+  font-family: 'JetBrainsMonoNL Nerd Font';
+  font-size: 11pt;
+
+  color: @label;
+}
+
+image {
+  color: @image;
+}
+
+progressbar {
+  border-radius: 0;
+}
+
+progress {
+  background-color: @progress;
+}

@@ -1,0 +1,16 @@
+{
+  "banner": "never",
+  "last_logged_in_user": {
+    "host": "https://github.com",
+    "login": "vedanshun05"
+  },
+  "logged_in_users": [
+    {
+      "host": "https://github.com",
+      "login": "vedanshun05"
+    }
+  ],
+  "render_markdown": true,
+  "model": "gpt-5-mini",
+  "reasoning_effort": "medium"
+}

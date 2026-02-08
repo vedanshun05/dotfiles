@@ -1,0 +1,26 @@
+/* Glassmorphism for GTK 3.0 */
+window {
+    background-color: rgba(30, 30, 30, 0.8);
+}
+
+headerbar {
+    background-color: rgba(30, 30, 30, 0.8);
+    background-image: none;
+    box-shadow: none;
+}
+
+.titlebar {
+    background-color: rgba(30, 30, 30, 0.8);
+    background-image: none;
+    box-shadow: none;
+}
+
+/* Optional: Make some widgets transparent if desired */
+/* 
+viewport, 
+grid, 
+list, 
+row {
+    background-color: transparent;
+} 
+*/

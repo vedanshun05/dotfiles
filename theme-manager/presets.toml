@@ -1,0 +1,9 @@
+[preset.damn]
+theme = "miasma"
+
+[preset.damn.waybar]
+mode = "none"
+
+[preset.damn.starship]
+mode = "preset"
+preset = "gruvbox-rainbow"

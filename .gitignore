@@ -1,0 +1,32 @@
+# Browser-specific folders
+BraveSoftware/
+chromium/
+chromium-notion/
+chromium-whatsapp/
+google-chrome/
+Antigravity/
+
+# IDE-specific folders
+Code/
+
+# Other common config and cache folders (optional, can be removed if needed)
+.btop/
+.btop/themes/
+.btop/btop.conf
+btop/
+btop/themes/
+btop/btop.conf
+
+# System and session folders
+Crash Reports/
+logs/
+
+# Editor/IDE config
+.vscode/
+.idea/
+
+# Miscellaneous
+*.swp
+*.swo
+*.bak
+*.tmp
